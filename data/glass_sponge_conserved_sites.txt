@@ -1,0 +1,24 @@
+NC_024511.2 | Drosophila melanogaster | columns 3359 | ATA: M30 L17 F8 G2 ; AGA: S13 Y2 N2 D2 ; AGG:  ; AAA: K21 V1 Q1 L1 ; AAG: K3 Y1 ; TGA: W47 F5 Y3 L2 ; CGA: R35
+NC_006990.1 | Geodia neptuni | columns 3634 | ATA: I15 L13 V6 M2 ; AGA: R20 ; AGG: R9 ; AAA: K22 R3 F1 D1 ; AAG: K3 G1 R1 ; TGA: W44 L1 ; CGA: R10 E1
+NC_001453.1 | Strongylocentrotus purpuratus | columns 3198 | ATA: I16 L8 F2 V2 ; AGA: S8 G3 T1 A1 ; AGG: S2 T2 N1 H1 ; AAA: N12 G4 Y2 H2 ; AAG: K22 E2 R2 T1 ; TGA: W35 F5 L3 Y2 ; CGA: R27 K1 F1
+OZ404895.1 | Acanthascus dawsoni | columns 3505 | ATA: I42 L34 V17 F9 ; AGA: S21 G16 N3 A3 ; AGG: F1 ; AAA: K24 G5 R4 P2 ; AAG:  ; TGA: W49 F2 Y1 G1 ; CGA: R40
+OY725507.1 | Aphrocallistes beatrix | columns 3323 | ATA: I34 L29 V14 F4 ; AGA: G24 S18 N3 A3 ; AGG: A1 L1 ; AAA: K24 R4 N2 Y2 ; AAG:  ; TGA: W47 F3 ; CGA: R35
+OZ478363.1 | Vazella cf. pourtalesii | columns 2694 | ATA: I31 L26 V12 F5 ; AGA: S19 G13 A5 N2 ; AGG: P1 ; AAA: K19 G4 R2 S2 ; AAG: G1 ; TGA: W39 F1 ; CGA: R30
+OZ256922.1 | Corbitella plagiariorum | columns 3167 | ATA: I41 V24 L24 F8 ; AGA: S21 G9 A5 L3 ; AGG: N1 S1 Y1 ; AAA: K22 G3 R2 S2 ; AAG: K3 ; TGA: W46 F2 ; CGA: R30
+OZ220118.1 | Asconema megaatrialia | columns 3420 | ATA: I37 L28 V15 F6 ; AGA: S23 G14 A5 N3 ; AGG: Y1 ; AAA: K24 G7 R3 W1 ; AAG:  ; TGA: W50 F2 ; CGA: R38
+OZ177758.1 | Bolosoma cyanae | columns 3230 | ATA: I44 L42 V34 F7 ; AGA: S25 G15 A6 N3 ; AGG:  ; AAA: K24 S4 G3 R2 ; AAG: K1 G1 ; TGA: W48 F2 L1 ; CGA: R39
+NC_072601.1 | Caulophacus iocasicus | columns 3442 | ATA: I34 V21 L20 F6 ; AGA: S22 G17 A5 N3 ; AGG: S2 ; AAA: K25 R3 G2 P2 ; AAG:  ; TGA: W49 F2 ; CGA: R31
+NC_028054.1 | Vazella pourtalesii | columns 3511 | ATA: I38 L37 V18 F8 ; AGA: S23 G19 F4 A4 ; AGG: A1 D1 P1 ; AAA: K24 R3 D2 G2 ; AAG: G1 ; TGA: W51 F2 Y1 ; CGA: R39
+NC_027419.1 | Oopsacas minuta | columns 3520 | ATA: I40 L36 V23 F6 ; AGA: S24 G18 A5 N2 ; AGG: H1 ; AAA: K24 R3 P3 W2 ; AAG: K1 ; TGA: W51 F2 ; CGA: R38
+NC_010769.1 | Aphrocallistes vastus | columns 3488 | ATA: I31 L25 V18 F4 ; AGA: G23 S20 N4 A3 ; AGG: A1 ; AAA: K24 G6 R4 Y2 ; AAG: E1 S1 ; TGA: W50 F2 ; CGA: R33
+KM035411.1 | Lophophysema eversa | columns 3431 | ATA: I37 L18 V14 F6 ; AGA: S21 G9 T2 P2 ; AGG: S3 ; AAA: K24 G5 P3 R3 ; AAG: S1 ; TGA: W47 F1 L1 G1 ; CGA: R25
+EF537577.1 | Sympagella nux | columns 3335 | ATA: L25 I23 V22 F6 ; AGA: S24 G18 A7 P2 ; AGG: S1 ; AAA: K23 G4 R3 N1 ; AAG: K1 ; TGA: W49 F2 ; CGA: R38
+EF537576.1 | Iphiteon panicea | columns 3134 | ATA: I38 L27 V25 F6 ; AGA: S20 G14 A6 F4 ; AGG:  ; AAA: K23 R3 P2 G2 ; AAG: K1 ; TGA: W52 F2 ; CGA: R40
+KM580074.1 | Tabachnickia sp. DVL-2014 | columns 3385 | ATA: I32 L22 V19 F3 ; AGA: S23 G16 P3 T2 ; AGG: S1 ; AAA: K25 L3 R3 F2 ; AAG: S1 ; TGA: W50 F1 H1 ; CGA: R31
+KM580073.1 | Rossellidae sp. DVL-2014 | columns 3337 | ATA: I35 L26 V17 F6 ; AGA: S22 G12 A5 N2 ; AGG:  ; AAA: K24 R4 G3 L1 ; AAG:  ; TGA: W49 F2 Y1 ; CGA: R36
+KM580072.1 | Oopsacas minuta | columns 3304 | ATA: I39 L33 V23 F6 ; AGA: S23 G16 A5 N2 ; AGG: H1 ; AAA: K23 R3 P3 W2 ; AAG: K1 ; TGA: W50 F2 ; CGA: R36
+KM580071.1 | Hertwigia falcifera | columns 3136 | ATA: I45 L34 V26 F7 ; AGA: S18 G13 A7 N2 ; AGG: S2 ; AAA: K21 G3 R2 S2 ; AAG: K3 ; TGA: W48 F2 ; CGA: R37
+KM580070.1 | Euretidae gen. sp. DVL-2014 | columns 2913 | ATA: I36 L24 V17 F7 ; AGA: S18 G15 A6 N3 ; AGG: G1 S1 ; AAA: K20 G4 P3 R2 ; AAG: K1 E1 ; TGA: W47 F3 ; CGA: R29
+KM580069.1 | Aphrocallistes beatrix | columns 3118 | ATA: I29 L27 V13 F4 ; AGA: G24 S17 N3 A3 ; AGG: A1 L1 ; AAA: K21 N3 R3 G2 ; AAG:  ; TGA: W46 F2 G1 ; CGA: R33 L1
+KJ634156.1 | Docosaccus maculatus | columns 3266 | ATA: I47 L34 V28 F10 ; AGA: S23 G13 A7 N2 ; AGG:  ; AAA: K24 S3 R2 L2 ; AAG: G1 K1 ; TGA: W47 F2 ; CGA: R36 L1 V1
+KJ634155.1 | Bathydorus laniger | columns 3403 | ATA: I37 L30 V13 F6 ; AGA: S23 G15 A3 N2 ; AGG: H1 N1 ; AAA: K22 G4 R3 L2 ; AAG: G1 ; TGA: W50 F2 Y1 ; CGA: R41

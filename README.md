@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Two findings about mitochondrial genetic codes, with the data and code behind them.
+Three findings about mitochondrial genetic codes, with the data and code behind them.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -30,6 +30,14 @@ In every genetic code NCBI lists, AAG means lysine. In the mitochondria of six g
 
 ![AAG sits at methionine positions](figures/fig1_aag_sites.png)
 
+## 3. Glass sponges have no code table that fits
+
+None of NCBI's 27 tables matches how glass sponge mitochondria read DNA. Of the 170 records we found that include a protein, 161 carry the resulting errors and three more have a single slip. The biology was published in 2007; the new part is the missing table and the list.
+
+**Confidence: high**, though no protein was measured.
+
+[Read the note](paper/3_glass_sponges_have_no_code_table.md) · [Every record](data/glass_sponge_records.tsv)
+
 ## A lead, not a claim
 
 In the amoeba *Nuclearia simplex* (NC_020369), CTG sits at 7 conserved methionine positions and 1 leucine position. At the five of its CTG positions we could read in the relative *N. thermophila*, that species has ATG. This rests on one *N. simplex* genome and needs a second one.
@@ -40,7 +48,7 @@ In the amoeba *Nuclearia simplex* (NC_020369), CTG sits at 7 conserved methionin
 
 ## Folders
 
-- `paper/` the two write-ups
+- `paper/` the three write-ups
 - `data/` tables and corrected sequences
 - `figures/` the figure
 - `code/` the scripts, as run. Set the paths before using them.

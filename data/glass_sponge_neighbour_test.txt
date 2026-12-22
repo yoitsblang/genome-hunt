@@ -1,0 +1,17 @@
+observed swaps / expected by chance, for every codon one letter away
+AGA the question | AGG(R) 12.0 [467]  AGT(S) 10.5 [1135]  AGC(S) 10.5 [1566]  GGA(G) 0.9 [1264]  ACA(T) 0.8 [1732]  AAA(K) 0.8 [1005]  ATA(I) 0.3 [1280]  TGA(*) 0.1 [61]  CGA(R) 0.0 [3]
+ATA Ile or Met? | ATT(I) 3.7 [11361]  ATC(I) 3.7 [8402]  GTA(V) 1.4 [2280]  TTA(L) 0.8 [4252]  CTA(L) 0.8 [5497]  ACA(T) 0.8 [4813]  ATG(M) 0.6 [1042]  AGA(R) 0.3 [1280]  AAA(K) 0.3 [1118]
+TGA known Trp | TGG(W) 43.4 [519]  TGT(C) 0.3 [24]  CGA(R) 0.2 [49]  TTA(L) 0.1 [97]  AGA(R) 0.1 [61]  TCA(S) 0.0 [15]  GGA(G) 0.0 [24]  TAA(*) 0.0 [0]  TGC(C) 0.0 [0]
+CGA known Arg | CGG(R) 57.9 [237]  CGT(R) 51.6 [771]  CGC(R) 51.2 [742]  CAA(Q) 0.8 [200]  TGA(*) 0.2 [49]  CCA(P) 0.0 [7]  CTA(L) 0.0 [19]  AGA(R) 0.0 [3]  GGA(G) 0.0 [0]
+AAA known Lys | AAG(K) 17.0 [796]  AAT(N) 1.6 [1246]  AAC(N) 1.4 [1290]  CAA(Q) 1.3 [924]  GAA(E) 0.8 [724]  AGA(R) 0.8 [1005]  TAA(*) 0.7 [2]  ACA(T) 0.7 [1332]  ATA(I) 0.3 [1118]
+GGA known Gly | GGG(G) 17.5 [1281]  GGC(G) 16.4 [3292]  GGT(G) 16.1 [2730]  AGA(R) 0.9 [1264]  GCA(A) 0.4 [384]  GAA(E) 0.1 [72]  TGA(*) 0.0 [24]  GTA(V) 0.0 [11]  CGA(R) 0.0 [0]
+CAA known Gln | CAG(Q) 27.6 [382]  TAA(*) 1.9 [3]  CAC(H) 1.4 [555]  AAA(K) 1.3 [924]  CAT(H) 1.2 [206]  CGA(R) 0.8 [200]  GAA(E) 0.7 [370]  CCA(P) 0.2 [65]  CTA(L) 0.2 [203]
+GAA known Glu | GAG(E) 28.1 [660]  GAC(D) 2.0 [514]  GAT(D) 1.4 [270]  AAA(K) 0.8 [724]  CAA(Q) 0.7 [370]  GGA(G) 0.1 [72]  GTA(V) 0.0 [10]  GCA(A) 0.0 [2]  TAA(*) 0.0 [0]
+60 resamples, best partner: {'Ser(AGY)': 60} | Ser/Gly ratio 95% range 8.6 to 14.4
+share of codons at >80%-conserved Gly and Ser positions (distinct positions):
+   AGA {'G': 22, 'S': 21, 'N': 3, 'P': 2, 'A': 2} total 55
+   AGT/AGC {'S': 11, 'G': 10, 'N': 1, 'A': 1} total 23
+   TCA/TCT/TCC/TCG {'S': 43, 'A': 6, 'G': 4, 'L': 3, 'T': 2} total 64
+   GCA/GCT/GCC {'A': 47, 'G': 9, 'S': 4, 'T': 2, 'P': 2} total 67
+   AAA {'K': 15, 'G': 5, 'P': 2, 'N': 2, 'S': 1} total 26
+   ACA {'T': 45, 'S': 4, 'V': 4, 'G': 4, 'A': 3} total 68
