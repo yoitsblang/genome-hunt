@@ -1,0 +1,63 @@
+comb jelly records with a protein 716 [('Bolinopsidae', 341), ('Beroidae', 129), ('Coeloplanidae', 58), ('Pleurobrachiidae', 32), ('Ctenophora', 30), ('Benthoplanidae', 29), ('Eurhamphaeidae', 16), ('Ocyropsidae', 16), ('Haeckeliidae', 11), ('Cestidae', 9), ('Lampoctenidae', 9), ('Bathocyroidae', 8)]
+reference species [('Euplokamis sp.', 11), ('Vallicula multiformis', 11), ('Beroe cucumis', 11), ('Lyrocteis imperatoris', 11), ('Benthoplana meteoris', 11), ('Tjalfiella sp.', 11), ('Pleurobrachia globosa', 9), ('Hormiphora californensis', 14), ('Beroe forskalii', 13), ('Mnemiopsis leidyi', 11), ('Coeloplana yulianicorum', 11), ('Coeloplana loyai', 11), ('Pleurobrachia bachei', 9)]
+
+opposite TGA in other families:
+   Benthoplanidae {'other': 232, 'Trp': 55, 'Ser': 10}
+   Bolinopsidae {'other': 109, 'Trp': 83}
+   Coeloplanidae {'other': 767, 'Trp': 164, 'Ser': 5}
+   Euplokamidae {'Ser': 1, 'other': 50, 'Trp': 6}
+   Beroidae {'other': 188, 'Ser': 2, 'Trp': 120}
+   Lyroctenidae {'other': 207, 'Trp': 46}
+   Pleurobrachiidae {'Ser': 1030, 'other': 1087}
+   Cydippida {'other': 21, 'Trp': 3}
+   Tjalfiellidae {'other': 212, 'Trp': 34, 'Ser': 2}
+   Cestidae {'other': 38, 'Trp': 34}
+   Haeckeliidae {'Trp': 41, 'other': 111}
+   Ctenophora {'Trp': 77, 'other': 187}
+   Eurhamphaeidae {'other': 95, 'Trp': 79}
+   Thalassocalycidae {'other': 23, 'Trp': 17}
+   Ocyropsidae {'other': 113, 'Trp': 87}
+   Leucotheidae {'other': 26, 'Trp': 22}
+   Lampoctenidae {'other': 67, 'Trp': 53}
+   Lampeidae {'other': 12, 'Trp': 4}
+   Dryodoridae {'Trp': 40, 'other': 40}
+   Mertensiidae {'other': 52, 'Trp': 28}
+   Bathyctenidae {'other': 24, 'Trp': 16}
+   Bathocyroidae {'other': 60, 'Trp': 60}
+controls {'AGT': {'Ser': 3988, 'other': 3557, 'Trp': 8}, 'TCA': {'Ser': 2759, 'other': 1930, 'Trp': 1}, 'TGG': {'Trp': 660, 'other': 2110, 'Ser': 34}}
+deposited TGA residue by family {'Benthoplanidae': {'W': 670}, 'Bolinopsidae': {'W': 803}, 'Coeloplanidae': {'W': 328}, 'Euplokamidae': {'W': 8}, 'Beroidae': {'W': 487}, 'Lyroctenidae': {'W': 34}, 'Pleurobrachiidae': {'W': 359}, 'Cydippida': {'W': 3}, 'Tjalfiellidae': {'W': 76}, 'Cestidae': {'W': 42}, 'Haeckeliidae': {'W': 49}, 'Ctenophora': {'W': 87}, 'Eurhamphaeidae': {'W': 85}, 'Thalassocalycidae': {'W': 16}, 'Ocyropsidae': {'W': 74}, 'Leucotheidae': {'W': 15}, 'Lampoctenidae': {'W': 48}, 'Lampeidae': {'W': 8}, 'Dryodoridae': {'W': 10}, 'Mertensiidae': {'W': 10}, 'Bathyctenidae': {'W': 7}, 'Bathocyroidae': {'W': 32}}
+
+Pleurobrachiidae records
+   OR917932.1 Pleurobrachia pileus 932 TGA shown as {'W': 5} opposite {'Ser': 36, 'other': 4} exceptions 0 31-DEC-2024
+   OR917931.1 Pleurobrachia pileus 681 TGA shown as {'W': 4} opposite None exceptions 0 31-DEC-2024
+   MW735819.1 Hormiphora californensis 748 TGA shown as {'W': 1} opposite {'Ser': 4, 'other': 4} exceptions 0 24-SEP-2024
+   PP135466.1 Pleurobrachia globosa 16343 TGA shown as {'W': 44} opposite {'Ser': 164, 'other': 175} exceptions 0 13-MAY-2024
+   PP329435.1 Pleurobrachia globosa 16292 TGA shown as {'W': 45} opposite {'Ser': 164, 'other': 181} exceptions 0 11-MAY-2024
+   NC_045864.1 Hormiphora californensis 12564 TGA shown as {'W': 56} opposite {'Ser': 173, 'other': 195} exceptions 0 03-APR-2023
+   MW735824.1 Pleurobrachia pileus 750 TGA shown as {'W': 4} opposite None exceptions 0 16-JUL-2021
+   MW735823.1 Pleurobrachia pileus 750 TGA shown as {'W': 4} opposite None exceptions 0 16-JUL-2021
+   MW735822.1 Pleurobrachia bachei 750 TGA shown as {'W': 2} opposite {'Ser': 7, 'other': 9} exceptions 0 16-JUL-2021
+   MW735821.1 Pleurobrachia bachei 750 TGA shown as {'W': 2} opposite None exceptions 0 16-JUL-2021
+   MW735820.1 Pleurobrachia bachei 719 TGA shown as {'W': 2} opposite None exceptions 0 16-JUL-2021
+   MW735781.1 Hormiphora sp. LMC-2021 751 TGA shown as {'W': 2} opposite {'Ser': 12, 'other': 4} exceptions 0 16-JUL-2021
+   MW735780.1 Hormiphora sp. LMC-2021 751 TGA shown as {'W': 2} opposite None exceptions 0 16-JUL-2021
+   MW735779.1 Hormiphora sp. LMC-2021 568 TGA shown as {'W': 6} opposite None exceptions 0 16-JUL-2021
+   MW735778.1 Hormiphora californensis 748 TGA shown as {'W': 1} opposite None exceptions 0 16-JUL-2021
+   MW735777.1 Hormiphora californensis 748 TGA shown as {'W': 1} opposite None exceptions 0 16-JUL-2021
+   MW735776.1 Hormiphora californensis 748 TGA shown as {'W': 1} opposite None exceptions 0 16-JUL-2021
+   MW080735.1 Pleurobrachia globosa 664 TGA shown as {'W': 2} opposite None exceptions 0 13-OCT-2020
+   MW080734.1 Pleurobrachia globosa 664 TGA shown as {'W': 2} opposite None exceptions 0 13-OCT-2020
+   MW080733.1 Pleurobrachia globosa 664 TGA shown as {'W': 2} opposite None exceptions 0 13-OCT-2020
+   MW080732.1 Pleurobrachia globosa 664 TGA shown as {'W': 2} opposite None exceptions 0 13-OCT-2020
+   MW080731.1 Pleurobrachia globosa 664 TGA shown as {'W': 2} opposite None exceptions 0 13-OCT-2020
+   MN544301.1 Hormiphora californensis 12555 TGA shown as {'W': 55} opposite {'Ser': 170, 'other': 200} exceptions 0 19-FEB-2020
+   MN544300.1 Hormiphora californensis 12564 TGA shown as {'W': 56} opposite {'Ser': 173, 'other': 195} exceptions 0 19-FEB-2020
+   MH688180.1 Pleurobrachia pileus 683 TGA shown as {'W': 2} opposite None exceptions 0 01-OCT-2018
+   MH688179.1 Pleurobrachia pileus 683 TGA shown as {'W': 2} opposite None exceptions 0 01-OCT-2018
+   MH688178.1 Pleurobrachia pileus 683 TGA shown as {'W': 2} opposite None exceptions 0 01-OCT-2018
+   MH688177.1 Pleurobrachia pileus 683 TGA shown as {'W': 2} opposite None exceptions 0 01-OCT-2018
+   MH688176.1 Pleurobrachia pileus 683 TGA shown as {'W': 2} opposite None exceptions 0 01-OCT-2018
+   HM053522.1 Pleurobrachia globosa 976 TGA shown as {'W': 6} opposite None exceptions 0 25-JUL-2016
+   JN392469.1 Pleurobrachia bachei 11016 TGA shown as {'W': 33} opposite {'Ser': 127, 'other': 120} exceptions 0 06-JUL-2012
+   JF760211.1 Pleurobrachia pileus 1533 TGA shown as {'W': 7} opposite None exceptions 0 01-DEC-2011
+{'records': 32, 'with TGA as W': 32, 'W residues': 359, 'S residues': 0}

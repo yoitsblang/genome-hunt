@@ -1,0 +1,21 @@
+{'Terramyces_JEL0728': 2187, 'Boothiomyces_JEL0838': 3422, 'Globomyces_JEL0801': 3395, 'Boothiomyces_PLAUS21': 3295, 'Kappamyces_JEL0680': 3435, 'Kappamyces_JEL0829': 1296, 'Polyrhizophydium': 261, 'Homolaphlyctis': 3193, 'Parvularia_AMOEBA': 3775, 'Boothiomyces_JEL0866': 155}
+AAG total pairs 1006 same 360 (36%) | when different: {'ATG': '216 (33%)', 'Leu': '180 (28%)', 'ATT': '50 (8%)', 'TTT': '47 (7%)', 'ATA': '22 (3%)', 'TAT': '19 (3%)'}
+ATG total pairs 1146 same 534 (47%) | when different: {'AAG': '216 (35%)', 'Leu': '126 (21%)', 'ATT': '53 (9%)', 'TTT': '49 (8%)', 'ATA': '33 (5%)', 'TAT': '19 (3%)'}
+Leu total pairs 10404 same 7538 (72%) | when different: {'ATT': '605 (21%)', 'ATA': '422 (15%)', 'TTT': '361 (13%)', 'TAG': '262 (9%)', 'AAG': '180 (6%)', 'ATG': '126 (4%)'}
+opposite AAG : any Leu codon 17.9% | AAG or ATG 57.3%
+opposite ATG : any Leu codon 11.0% | AAG or ATG 65.4%
+opposite Leu : any Leu codon 72.5% | AAG or ATG 2.9%
+per pair of genera, share of AAG facing Leu vs true Leu facing Leu:
+   Terramyces_JEL0728 Boothiomyces_JEL0838 AAG 0% ATG 0% Leu 91%
+   Terramyces_JEL0728 Globomyces_JEL0801 AAG 27% ATG 27% Leu 60%
+   Terramyces_JEL0728 Boothiomyces_PLAUS21 AAG 0% ATG 0% Leu 90%
+   Terramyces_JEL0728 Kappamyces_JEL0680 AAG 26% ATG 11% Leu 64%
+   Terramyces_JEL0728 Kappamyces_JEL0829 AAG 22% ATG 16% Leu 66%
+   Boothiomyces_JEL0838 Globomyces_JEL0801 AAG 26% ATG 24% Leu 61%
+   Boothiomyces_JEL0838 Kappamyces_JEL0680 AAG 18% ATG 8% Leu 67%
+   Boothiomyces_JEL0838 Kappamyces_JEL0829 AAG 17% ATG 8% Leu 70%
+   Globomyces_JEL0801 Boothiomyces_PLAUS21 AAG 24% ATG 23% Leu 60%
+   Globomyces_JEL0801 Kappamyces_JEL0680 AAG 25% ATG 19% Leu 62%
+   Globomyces_JEL0801 Kappamyces_JEL0829 AAG 21% ATG 9% Leu 64%
+   Boothiomyces_PLAUS21 Kappamyces_JEL0680 AAG 20% ATG 9% Leu 67%
+   Boothiomyces_PLAUS21 Kappamyces_JEL0829 AAG 20% ATG 9% Leu 71%

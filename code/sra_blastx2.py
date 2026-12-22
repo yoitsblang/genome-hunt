@@ -3,14 +3,15 @@ usage: sra_blastx.py run target_acc out.pkl start:lenMB ...   (seed: 5 exact ami
 import sys,pickle,subprocess,time,re,numpy as np,collections as C
 from numba import njit
 run,acc,dst=sys.argv[1:4]; rng=[tuple(int(v) for v in x.split(':')) for x in sys.argv[4:]]; url=f'https://sra-pub-run-odp.s3.amazonaws.com/sra/{run}/{run}'
+import os.path; url=f'file:///F:/GenomeHunt/data/sra/{run}.sra' if os.path.exists(f'F:/GenomeHunt/data/sra/{run}.sra') else url
 import os; MASKC=os.environ.get('MASKC','CTG'); AA='ARNDCQEGHILKMFPSTWYV'; NC='TCAG'; COD=[a+b+c for a in NC for b in NC for c in NC]; STD='FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'
 import os.path,gc
-CP=f'work/data/target_{acc}_{MASKC}.pkl'
+CP=f'F:/GenomeHunt/data/target_{acc}_{MASKC}.pkl'
 if os.path.exists(CP): T,S=pickle.load(open(CP,'rb'))
 else:
-    G,F=pickle.load(open('work/data/mito_codons.pkl','rb')); gi=[i for i,g in enumerate(G) if g['acc'].split('.')[0]==acc][0]
+    G,F=pickle.load(open('F:/GenomeHunt/data/mito_codons.pkl','rb')); gi=[i for i,g in enumerate(G) if g['acc'].split('.')[0]==acc][0]
     res={}
-    for x in 'ABC': res.update(pickle.load(open(f'work/data/mito_aln_{x}.pkl','rb')))
+    for x in 'ABC': res.update(pickle.load(open(f'F:/GenomeHunt/data/mito_aln_{x}.pkl','rb')))
     T=[21]*12; S=[None]*12
     for f,r in res.items():
         k=np.nonzero(r['idx']==gi)[0]

@@ -1,0 +1,56 @@
+record table differs from taxonomy: {(3, 4): 56, (4, 1): 4, (1, 4): 3, (9, 14): 1, (14, 9): 1, (3, 1): 1}
+
+ Arthropoda 553
+    NC_026113 Isognathotermes ugandensis record 5 taxonomy 5 better [24, 33] {'AGG': {'K': 5, 'E': 1, 'P': 1}}
+    NC_042666 Isophya major record 5 taxonomy 5 better [24, 33] {'AGG': {'K': 3, 'L': 1}}
+    NC_071819 Hypoderma sinense record 5 taxonomy 5 better [24, 33] {'AGG': {'K': 2, 'E': 1, 'L': 1}}
+
+ Fungi 49
+    NC_057617 Metschnikowia bicuspidata record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050375 Metschnikowia sp. 13-106.1 record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050376 Metschnikowia borealis record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050379 Metschnikowia santaceciliae record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050380 [Candida] ipomoeae record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050381 Metschnikowia matae var. maris record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050301 Metschnikowia hamakuensis record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050303 Metschnikowia mauinuiana record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050304 Metschnikowia arizonensis record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050305 Metschnikowia cubensis record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050338 Metschnikowia drakensbergensis record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050339 Metschnikowia proteae record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050340 Metschnikowia hawaiiensis record 3 taxonomy 4 better [4, 27, 28, 31] {}
+    NC_050341 Metschnikowia continentalis record 3 taxonomy 4 better [4, 27, 28, 31] {}
+
+ Mollusca 5
+    NC_069984 Opisthoteuthis californiana record 5 taxonomy 5 better [13] {'AGA': {'S': 12, 'T': 5, 'G': 4}, 'AGG': {'G': 4, 'A': 1, 'N': 1}}
+    NC_023257 Cistopus taiwanicus record 5 taxonomy 5 better [13] {'AGA': {'S': 8, 'G': 5, 'A': 4}, 'AGG': {'G': 4, 'S': 1, 'T': 1}}
+    NC_006162 Graptacme eborea record 5 taxonomy 5 better [13] {'AGA': {'S': 10, 'G': 4, 'A': 3}, 'AGG': {'G': 3, 'A': 1, 'S': 1}}
+    NC_065091 Glossodoris acosti record 5 taxonomy 5 better [13] {'AGA': {'S': 13, 'N': 4, 'L': 4}, 'AGG': {'G': 2, 'Q': 1, 'L': 1}}
+    NC_084003 Phyllidiopsis shireenae record 5 taxonomy 5 better [13] {'AGA': {'S': 15, 'A': 4, 'G': 4}, 'AGG': {'G': 2, 'N': 1, 'S': 1}}
+
+ Platyhelminthes 2
+    NC_046395 Echinostoma revolutum record 9 taxonomy 14 better [13] {'AAA': {'N': 4, 'A': 2, 'E': 1}, 'AGA': {'G': 3, 'A': 1, 'F': 1}, 'AGG': {'A': 4, 'S': 3, 'R': 1}}
+    NC_086718 Creptotrematina aguirrepequenoi record 5 taxonomy 5 better [9, 14, 21] {'AAA': {'N': 3, 'A': 1, 'F': 1}}
+
+ Chlorophyta 2
+    NC_013935 Pycnococcus provasolii record 1 taxonomy 1 better [4, 27, 28, 31] {'TGA': {'W': 24, 'P': 1}}
+    NC_079587 Limnomonas spitsbergensis record 1 taxonomy 1 better [2, 4, 5, 13] {'TGA': {'W': 10}}
+
+ Annelida 2
+    NC_069205 Paracanthobdella livanowi record 5 taxonomy 5 better [13] {'AGA': {'S': 15, 'A': 4, 'N': 2}, 'AGG': {'G': 4, 'L': 1, 'S': 1}}
+    NC_084115 Siboglinum plumosum record 5 taxonomy 5 better [13] {'AGA': {'S': 9, 'G': 8, 'A': 5}, 'AGG': {'G': 7, 'L': 1, 'F': 1}}
+
+ Metazoa 1
+    NC_026983 Gnathostomula armata record 5 taxonomy 5 better [13] {'AGA': {'S': 13, 'A': 5, 'G': 5}, 'AGG': {'G': 3, 'S': 2, 'P': 1}}
+
+ Echinodermata 1
+    NC_023254 Ophiacantha linea record 9 taxonomy 9 better [13] {'AAA': {'N': 14, 'S': 6, 'G': 5}, 'AGA': {'S': 7, 'G': 4, 'Y': 3}, 'AGG': {'G': 3, 'E': 2, 'S': 1}}
+
+ Hemichordata 1
+    NC_007438 Saccoglossus kowalevskii record 9 taxonomy 9 better [2, 4, 5, 13] {'AAA': {'K': 17, 'R': 1, 'E': 1}}
+
+ Nematoda 1
+    NC_028624 Strongyloides stercoralis record 5 taxonomy 5 better [13] {'AGA': {'G': 2, 'S': 1, 'T': 1}}
+
+ Rhodophyta 1
+    NC_085549 Bostrychia tenuissima record 3 taxonomy 3 better [4, 27, 28, 31] {}

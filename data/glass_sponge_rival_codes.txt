@@ -1,0 +1,71 @@
+genomes 24 glass sponge 21
+
+all glass sponges, distinct positions
+  ATA (1309, [('I', 0.0), ('L', -109.4), ('T', -194.3), ('M', -225.9)], {'I': 1000})
+  AGA (563, [('S', 0.0), ('T', -27.0), ('N', -78.3), ('C', -81.0)], {'S': 999, 'T': 1})
+  AGG (59, [('S', 0.0), ('T', -11.5), ('N', -12.6), ('A', -15.4)], {'S': 1000})
+  AAA (449, [('K', 0.0), ('N', -21.7), ('Q', -24.5), ('T', -98.9)], {'K': 980, 'N': 20})
+  TGA (118, [('W', 0.0), ('Y', -110.9), ('F', -117.4), ('C', -132.8)], {'W': 1000})
+  AAG (62, [('K', 0.0), ('Q', -2.6), ('N', -7.2), ('T', -17.9)], {'K': 852, 'Q': 142, 'N': 6})
+  CGA (75, [('R', 0.0), ('K', -89.6), ('Q', -94.2), ('N', -130.2)], {'R': 1000})
+  ATG (157, [('L', 0.0), ('I', -3.8), ('T', -34.6), ('C', -37.5)], {'L': 938, 'I': 62})
+  AGT (117, [('S', 0.0), ('A', -17.6), ('T', -22.9), ('N', -28.3)], {'S': 1000})
+  AAT (436, [('N', 0.0), ('Q', -70.1), ('K', -112.2), ('H', -129.8)], {'N': 1000})
+
+ Amphidiscophora > Amphidiscosida 2 ['Lophophysema eversa', 'Tabachnickia sp. DVL-2014']
+     ATA (502, [('I', 0.0), ('L', -94.1), ('V', -136.6), ('T', -188.6)], {'I': 1000})
+     AGA (157, [('S', 0.0), ('T', -37.3), ('A', -41.5), ('N', -71.6)], {'S': 1000})
+     AGG (7, [('S', 0.0), ('T', -3.7), ('A', -4.5), ('N', -5.6)], {'S': 974, 'T': 15, 'A': 11})
+     AAA (163, [('K', 0.0), ('N', -35.6), ('Q', -45.6), ('T', -80.8)], {'K': 1000})
+     TGA (79, [('W', 0.0), ('K', -96.5), ('F', -147.1), ('L', -161.2)], {'W': 1000})
+
+ Hexasterophora > Hexactinosida 1 ['Iphiteon panicea']
+     ATA (373, [('I', 0.0), ('L', -96.9), ('V', -113.0), ('T', -164.1)], {'I': 1000})
+     AGA (112, [('S', 0.0), ('A', -20.0), ('T', -30.8), ('N', -44.8)], {'S': 999, 'A': 1})
+     AGG None
+     AAA (111, [('K', 0.0), ('Q', -25.5), ('N', -32.3), ('T', -65.0)], {'K': 998, 'Q': 2})
+     TGA (69, [('W', 0.0), ('F', -58.1), ('I', -62.0), ('H', -67.5)], {'W': 1000})
+
+ Hexasterophora > Lyssacinosida 14 ['Acanthascus dawsoni', 'Asconema megaatrialia', 'Bathydorus laniger', 'Bolosoma cyanae', 'Caulophacus iocasicus', 'Corbitella plagiariorum', 'Docosaccus maculatus', 'Hertwigia falcifera', 'Oopsacas minuta', 'Rossellidae sp. DVL-2014', 'Sympagella nux', 'Vazella cf. pourtalesii', 'Vazella pourtalesii']
+     ATA (1047, [('I', 0.0), ('L', -120.2), ('T', -217.8), ('V', -270.1)], {'I': 1000})
+     AGA (380, [('S', 0.0), ('T', -12.1), ('N', -53.7), ('C', -54.8)], {'S': 875, 'T': 125})
+     AGG (43, [('S', 0.0), ('N', -4.5), ('T', -6.0), ('Q', -9.9)], {'S': 847, 'N': 144, 'T': 9})
+     AAA (330, [('K', 0.0), ('Q', -34.6), ('N', -35.0), ('T', -96.5)], {'K': 1000})
+     TGA (93, [('W', 0.0), ('F', -134.9), ('Y', -153.0), ('L', -157.3)], {'W': 1000})
+
+ Hexasterophora > Sceptrulophora 4 ['Aphrocallistes beatrix', 'Aphrocallistes vastus', 'Euretidae gen. sp. DVL-2014']
+     ATA (632, [('I', 0.0), ('L', -103.5), ('T', -192.4), ('V', -194.5)], {'I': 1000})
+     AGA (226, [('S', 0.0), ('T', -42.1), ('A', -47.6), ('C', -61.6)], {'S': 1000})
+     AGG (10, [('A', 0.0), ('S', -0.7), ('C', -3.2), ('T', -4.0)], {'A': 611, 'S': 325, 'G': 43})
+     AAA (212, [('K', 0.0), ('N', -22.0), ('Q', -28.7), ('T', -73.3)], {'K': 978, 'N': 22})
+     TGA (79, [('W', 0.0), ('Y', -19.5), ('F', -46.9), ('C', -47.4)], {'W': 1000})
+
+ATA in each genome
+   OZ404895.1 Acanthascus dawsoni positions 3505 ATA (447, [('I', 0.0), ('L', -93.1), ('T', -160.7), ('C', -175.9)], {'I': 1000})
+   OY725507.1 Aphrocallistes beatrix positions 3323 ATA (353, [('I', 0.0), ('L', -60.8), ('T', -145.1), ('V', -148.3)], {'I': 1000})
+   OZ478363.1 Vazella cf. pourtalesii positions 2694 ATA (309, [('I', 0.0), ('L', -64.8), ('T', -132.9), ('V', -154.5)], {'I': 1000})
+   OZ256922.1 Corbitella plagiariorum positions 3167 ATA (328, [('I', 0.0), ('V', -78.7), ('L', -94.8), ('T', -156.9)], {'I': 1000})
+   OZ220118.1 Asconema megaatrialia positions 3420 ATA (391, [('I', 0.0), ('L', -85.6), ('T', -146.2), ('C', -180.4)], {'I': 1000})
+   OZ177758.1 Bolosoma cyanae positions 3230 ATA (457, [('I', 0.0), ('L', -89.8), ('T', -184.0), ('C', -243.7)], {'I': 1000})
+   NC_072601.1 Caulophacus iocasicus positions 3442 ATA (362, [('I', 0.0), ('L', -81.7), ('T', -144.1), ('V', -146.8)], {'I': 1000})
+   NC_028054.1 Vazella pourtalesii positions 3511 ATA (409, [('I', 0.0), ('L', -82.0), ('T', -173.1), ('V', -177.3)], {'I': 1000})
+   NC_027419.1 Oopsacas minuta positions 3520 ATA (430, [('I', 0.0), ('L', -87.9), ('T', -166.2), ('C', -216.4)], {'I': 1000})
+   NC_010769.1 Aphrocallistes vastus positions 3488 ATA (384, [('I', 0.0), ('L', -62.2), ('V', -105.4), ('T', -154.8)], {'I': 1000})
+   KM035411.1 Lophophysema eversa positions 3431 ATA (368, [('I', 0.0), ('L', -77.8), ('V', -102.6), ('T', -157.8)], {'I': 1000})
+   EF537577.1 Sympagella nux positions 3335 ATA (358, [('I', 0.0), ('L', -68.4), ('T', -134.8), ('C', -164.4)], {'I': 1000})
+   EF537576.1 Iphiteon panicea positions 3134 ATA (373, [('I', 0.0), ('L', -96.9), ('V', -113.0), ('T', -164.1)], {'I': 1000})
+   KM580074.1 Tabachnickia sp. DVL-2014 positions 3385 ATA (344, [('I', 0.0), ('L', -73.7), ('V', -118.7), ('C', -138.6)], {'I': 1000})
+   KM580073.1 Rossellidae sp. DVL-2014 positions 3337 ATA (360, [('I', 0.0), ('L', -83.3), ('T', -134.8), ('V', -139.6)], {'I': 1000})
+   KM580072.1 Oopsacas minuta positions 3304 ATA (405, [('I', 0.0), ('L', -86.0), ('T', -159.0), ('V', -224.7)], {'I': 1000})
+   KM580071.1 Hertwigia falcifera positions 3136 ATA (414, [('I', 0.0), ('L', -92.4), ('T', -153.9), ('V', -177.9)], {'I': 1000})
+   KM580070.1 Euretidae gen. sp. DVL-2014 positions 2913 ATA (353, [('I', 0.0), ('L', -78.4), ('T', -138.7), ('V', -169.1)], {'I': 1000})
+   KM580069.1 Aphrocallistes beatrix positions 3118 ATA (329, [('I', 0.0), ('L', -52.5), ('T', -131.9), ('V', -140.1)], {'I': 1000})
+   KJ634156.1 Docosaccus maculatus positions 3266 ATA (449, [('I', 0.0), ('L', -95.3), ('T', -170.7), ('V', -182.4)], {'I': 1000})
+   KJ634155.1 Bathydorus laniger positions 3403 ATA (381, [('I', 0.0), ('L', -83.6), ('V', -142.5), ('T', -163.0)], {'I': 1000})
+
+swaps between glass sponges (observed over chance)
+ AGG: AGA 11.4x [584/51]  AGT 12.0x [47/4]  AGC 11.3x [62/5]  TCA 0.8x [21/25]  TCT 1.0x [17/17]  TCG 0.0x [0/1]  AAA 1.2x [57/50]  AAG 1.8x [3/2]  CGA 0.0x [0/18]  CGG 0.0x [0/0]  GGA 0.6x [31/50]  GGG 1.8x [5/3]  AAT 1.8x [55/31]
+ AGA: AGG 11.4x [584/51]  AGT 10.4x [1465/141]  AGC 10.5x [2090/200]  TCA 0.7x [611/903]  TCT 0.7x [447/629]  AAA 0.8x [1387/1805]  AAG 1.4x [85/61]  CGA 0.0x [4/659]  GGA 0.9x [1672/1810]  AAT 0.7x [823/1105]
+ AAA: AAG 17.0x [993/59]  AAT 1.5x [1670/1079]  AAC 1.5x [1829/1259]  CGA 0.1x [86/642]  GAA 0.8x [969/1247]  CAA 1.3x [1237/957]
+ ATA: ATT 3.7x [14863/4053]  ATC 3.6x [11401/3129]  ATG 0.6x [1338/2267]  TTA 0.8x [5558/6830]  CTA 0.8x [7264/8841]  GTA 1.4x [2954/2155]
+ TGA: TGG 43.4x [611/14]  TAA 0.0x [0/2]  CGA 0.2x [63/354]  TTA 0.1x [112/1221]

@@ -1,0 +1,8 @@
+called Lys                         genomes  910 families 169 | Lys AAA/AAG 20.3x (AAG alone 39.9x) | Ser AGT/AGC 0.8x, TCN 0.4x, AGA 0.4x | Arg CGN 1.5x
+called Ser                         genomes 1717 families 339 | Lys AAA/AAG 0.8x (AAG alone 0.9x) | Ser AGT/AGC 8.4x, TCN 1.9x, AGA 7.8x | Arg CGN 0.1x
+all Blattodea (no call used)       genomes  317 families  13 | Lys AAA/AAG 25.1x (AAG alone 60.1x) | Ser AGT/AGC 0.8x, TCN 0.1x, AGA 0.2x | Arg CGN 0.3x
+all Orthoptera (no call used)      genomes  334 families  30 | Lys AAA/AAG 24.3x (AAG alone 49.2x) | Ser AGT/AGC 1.5x, TCN 0.4x, AGA 1.0x | Arg CGN 0.4x
+all Hymenoptera (no call used)     genomes  256 families  41 | Lys AAA/AAG 1.1x (AAG alone 1.5x) | Ser AGT/AGC 9.6x, TCN 2.0x, AGA 8.5x | Arg CGN 0.0x
+all Decapoda (no call used)        genomes  461 families  92 | Lys AAA/AAG 0.8x (AAG alone 0.9x) | Ser AGT/AGC 13.2x, TCN 1.0x, AGA 12.5x | Arg CGN 0.0x
+all Amphipoda (no call used)       genomes   45 families  20 | Lys AAA/AAG 0.8x (AAG alone 0.9x) | Ser AGT/AGC 7.4x, TCN 1.4x, AGA 7.2x | Arg CGN 0.1x
+all Coleoptera (no call used)      genomes  702 families  64 | Lys AAA/AAG 1.7x (AAG alone 2.6x) | Ser AGT/AGC 14.8x, TCN 1.7x, AGA 10.3x | Arg CGN 0.0x

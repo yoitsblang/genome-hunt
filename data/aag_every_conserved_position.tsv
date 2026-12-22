@@ -1,0 +1,203 @@
+genome	gene	profile_column	conserved_amino_acid	weight
+Globomyces pollinis-pini Arg68 (BK073065.1)	atp9	64	M	0.89
+Globomyces pollinis-pini Arg68 (BK073065.1)	atp9	65	M	0.64
+Globomyces pollinis-pini Arg68 (BK073065.1)	cob	57	M	0.86
+Globomyces pollinis-pini Arg68 (BK073065.1)	cob	65	L	0.79
+Globomyces pollinis-pini Arg68 (BK073065.1)	cob	129	M	0.66
+Globomyces pollinis-pini Arg68 (BK073065.1)	cob	130	M	0.68
+Globomyces pollinis-pini Arg68 (BK073065.1)	cob	226	F	0.84
+Globomyces pollinis-pini Arg68 (BK073065.1)	cob	295	G	0.62
+Globomyces pollinis-pini Arg68 (BK073065.1)	cob	372	P	0.91
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox1	71	M	0.98
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox1	278	M	0.93
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox1	282	M	0.86
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox1	297	M	0.94
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox1	406	T	0.62
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox1	441	M	0.81
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox2	232	M	0.98
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox3	36	H	0.82
+Globomyces pollinis-pini Arg68 (BK073065.1)	cox3	41	G	0.67
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad1	170	V	0.67
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad1	291	Y	0.87
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad2	38	L	0.63
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad2	116	L	0.80
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad2	336	Y	0.81
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad2	365	L	0.64
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad2	392	L	0.75
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad4	183	M	0.71
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	84	M	0.73
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	245	M	0.97
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	260	M	0.81
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	306	L	0.66
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	321	M	0.91
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	367	M	0.75
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	441	F	0.94
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	510	F	0.63
+Globomyces pollinis-pini Arg68 (BK073065.1)	nad5	579	F	0.61
+Globomyces sp. JEL0801	atp9	64	M	0.89
+Globomyces sp. JEL0801	atp9	65	M	0.64
+Globomyces sp. JEL0801	cob	57	M	0.86
+Globomyces sp. JEL0801	cob	65	L	0.79
+Globomyces sp. JEL0801	cob	129	M	0.66
+Globomyces sp. JEL0801	cob	130	M	0.68
+Globomyces sp. JEL0801	cob	226	F	0.84
+Globomyces sp. JEL0801	cob	295	G	0.62
+Globomyces sp. JEL0801	cob	372	P	0.91
+Globomyces sp. JEL0801	cox1	71	M	0.98
+Globomyces sp. JEL0801	cox1	278	M	0.93
+Globomyces sp. JEL0801	cox1	282	M	0.86
+Globomyces sp. JEL0801	cox1	297	M	0.94
+Globomyces sp. JEL0801	cox1	406	T	0.62
+Globomyces sp. JEL0801	cox1	441	M	0.81
+Globomyces sp. JEL0801	cox2	232	M	0.98
+Globomyces sp. JEL0801	cox3	36	H	0.82
+Globomyces sp. JEL0801	cox3	41	G	0.67
+Globomyces sp. JEL0801	nad1	170	V	0.67
+Globomyces sp. JEL0801	nad1	291	Y	0.87
+Globomyces sp. JEL0801	nad2	38	L	0.63
+Globomyces sp. JEL0801	nad2	116	L	0.80
+Globomyces sp. JEL0801	nad2	336	Y	0.81
+Globomyces sp. JEL0801	nad2	365	L	0.64
+Globomyces sp. JEL0801	nad2	392	L	0.75
+Globomyces sp. JEL0801	nad4	183	M	0.71
+Globomyces sp. JEL0801	nad5	84	M	0.73
+Globomyces sp. JEL0801	nad5	245	M	0.97
+Globomyces sp. JEL0801	nad5	260	M	0.81
+Globomyces sp. JEL0801	nad5	306	L	0.66
+Globomyces sp. JEL0801	nad5	321	M	0.91
+Globomyces sp. JEL0801	nad5	367	M	0.75
+Globomyces sp. JEL0801	nad5	441	F	0.94
+Globomyces sp. JEL0801	nad5	510	F	0.63
+Globomyces sp. JEL0801	nad5	579	F	0.61
+Boothiomyces sp. JEL0838	atp6	146	L	0.80
+Boothiomyces sp. JEL0838	cox1	22	L	0.89
+Boothiomyces sp. JEL0838	cox1	71	M	0.98
+Boothiomyces sp. JEL0838	cox1	77	M	0.92
+Boothiomyces sp. JEL0838	cox1	145	S	0.70
+Boothiomyces sp. JEL0838	cox1	278	M	0.93
+Boothiomyces sp. JEL0838	cox1	282	M	0.86
+Boothiomyces sp. JEL0838	cox1	441	M	0.81
+Boothiomyces sp. JEL0838	cox2	31	M	0.77
+Boothiomyces sp. JEL0838	cox2	32	E	0.76
+Boothiomyces sp. JEL0838	cox2	232	M	0.98
+Boothiomyces sp. JEL0838	cox3	82	R	0.66
+Boothiomyces sp. JEL0838	nad1	14	P	0.77
+Boothiomyces sp. JEL0838	nad4	55	W	0.61
+Boothiomyces sp. JEL0838	nad4	315	M	0.96
+Boothiomyces sp. JEL0838	nad4	373	M	0.80
+Boothiomyces sp. JEL0838	nad4	428	S	0.76
+Boothiomyces sp. JEL0838	nad5	84	M	0.73
+Boothiomyces sp. JEL0838	nad5	103	M	0.91
+Boothiomyces sp. JEL0838	nad5	245	M	0.97
+Boothiomyces sp. JEL0838	nad5	260	M	0.81
+Boothiomyces sp. JEL0838	nad5	321	M	0.91
+Boothiomyces sp. JEL0838	nad5	339	N	0.69
+Boothiomyces sp. JEL0838	nad5	367	M	0.75
+Boothiomyces sp. JEL0838	nad5	397	F	0.85
+Boothiomyces sp. JEL0838	nad5	439	L	0.61
+Boothiomyces macroporosus PLAUS21	atp6	146	L	0.80
+Boothiomyces macroporosus PLAUS21	cob	129	M	0.66
+Boothiomyces macroporosus PLAUS21	cox1	22	L	0.89
+Boothiomyces macroporosus PLAUS21	cox1	71	M	0.98
+Boothiomyces macroporosus PLAUS21	cox1	77	M	0.92
+Boothiomyces macroporosus PLAUS21	cox1	145	S	0.70
+Boothiomyces macroporosus PLAUS21	cox1	441	M	0.81
+Boothiomyces macroporosus PLAUS21	cox2	31	M	0.77
+Boothiomyces macroporosus PLAUS21	cox2	32	E	0.76
+Boothiomyces macroporosus PLAUS21	cox2	232	M	0.98
+Boothiomyces macroporosus PLAUS21	cox3	82	R	0.66
+Boothiomyces macroporosus PLAUS21	nad4	55	W	0.61
+Boothiomyces macroporosus PLAUS21	nad4	315	M	0.96
+Boothiomyces macroporosus PLAUS21	nad4	373	M	0.80
+Boothiomyces macroporosus PLAUS21	nad4	428	S	0.76
+Boothiomyces macroporosus PLAUS21	nad5	84	M	0.73
+Boothiomyces macroporosus PLAUS21	nad5	103	M	0.91
+Boothiomyces macroporosus PLAUS21	nad5	245	M	0.97
+Boothiomyces macroporosus PLAUS21	nad5	260	M	0.81
+Boothiomyces macroporosus PLAUS21	nad5	321	M	0.91
+Boothiomyces macroporosus PLAUS21	nad5	339	N	0.69
+Boothiomyces macroporosus PLAUS21	nad5	367	M	0.75
+Boothiomyces macroporosus PLAUS21	nad5	397	F	0.85
+Boothiomyces macroporosus PLAUS21	nad5	439	L	0.61
+Terramyces sp. JEL0728	atp6	146	L	0.80
+Terramyces sp. JEL0728	cox1	145	S	0.70
+Terramyces sp. JEL0728	cox1	278	M	0.93
+Terramyces sp. JEL0728	cox1	282	M	0.86
+Terramyces sp. JEL0728	cox1	441	M	0.81
+Terramyces sp. JEL0728	cox2	31	M	0.77
+Terramyces sp. JEL0728	cox2	32	E	0.76
+Terramyces sp. JEL0728	cox2	232	M	0.98
+Terramyces sp. JEL0728	nad2	184	L	0.65
+Terramyces sp. JEL0728	nad4	55	W	0.61
+Terramyces sp. JEL0728	nad4	373	M	0.80
+Terramyces sp. JEL0728	nad4	428	S	0.76
+Terramyces sp. JEL0728	nad5	84	M	0.73
+Terramyces sp. JEL0728	nad5	103	M	0.91
+Terramyces sp. JEL0728	nad5	245	M	0.97
+Terramyces sp. JEL0728	nad5	321	M	0.91
+Terramyces sp. JEL0728	nad5	339	N	0.69
+Terramyces sp. JEL0728	nad5	367	M	0.75
+Terramyces sp. JEL0728	nad5	397	F	0.85
+Rhizophydium sp. 136 (NC_003053.1)	atp9	65	M	0.64
+Rhizophydium sp. 136 (NC_003053.1)	cob	57	M	0.86
+Rhizophydium sp. 136 (NC_003053.1)	cob	144	M	0.97
+Rhizophydium sp. 136 (NC_003053.1)	cob	174	F	0.89
+Rhizophydium sp. 136 (NC_003053.1)	cox1	278	M	0.93
+Rhizophydium sp. 136 (NC_003053.1)	cox1	441	M	0.81
+Rhizophydium sp. 136 (NC_003053.1)	nad4	315	M	0.96
+Rhizophydium sp. 136 (NC_003053.1)	nad5	245	M	0.97
+Rhizophydium sp. 136 (NC_003053.1)	nad5	435	R	0.88
+Collimyces mutans (DRR194238 reads)	atp6	146	L	0.80
+Collimyces mutans (DRR194238 reads)	atp9	64	M	0.89
+Collimyces mutans (DRR194238 reads)	atp9	65	M	0.64
+Collimyces mutans (DRR194238 reads)	cob	45	L	0.93
+Collimyces mutans (DRR194238 reads)	cob	57	M	0.86
+Collimyces mutans (DRR194238 reads)	cob	130	M	0.68
+Collimyces mutans (DRR194238 reads)	cox1	71	M	0.98
+Collimyces mutans (DRR194238 reads)	cox1	100	F	0.90
+Collimyces mutans (DRR194238 reads)	cox1	343	M	0.70
+Collimyces mutans (DRR194238 reads)	cox1	441	M	0.81
+Collimyces mutans (DRR194238 reads)	cox2	31	M	0.77
+Collimyces mutans (DRR194238 reads)	cox3	82	R	0.66
+Collimyces mutans (DRR194238 reads)	cox3	165	L	0.88
+Collimyces mutans (DRR194238 reads)	nad1	14	P	0.77
+Collimyces mutans (DRR194238 reads)	nad1	234	N	0.74
+Collimyces mutans (DRR194238 reads)	nad1	297	L	0.82
+Collimyces mutans (DRR194238 reads)	nad4	41	L	0.75
+Collimyces mutans (DRR194238 reads)	nad4	229	M	0.63
+Collimyces mutans (DRR194238 reads)	nad4	315	M	0.96
+Collimyces mutans (DRR194238 reads)	nad4	373	M	0.80
+Collimyces mutans (DRR194238 reads)	nad5	103	M	0.91
+Collimyces mutans (DRR194238 reads)	nad5	245	M	0.97
+Collimyces mutans (DRR194238 reads)	nad5	321	M	0.91
+Collimyces mutans (DRR194238 reads)	nad5	367	M	0.75
+Kappamyces sp. JEL0680	atp9	64	M	0.89
+Kappamyces sp. JEL0680	cob	57	M	0.86
+Kappamyces sp. JEL0680	cob	129	M	0.66
+Kappamyces sp. JEL0680	cob	144	M	0.97
+Kappamyces sp. JEL0680	cox3	82	R	0.66
+Kappamyces sp. JEL0680	nad5	103	M	0.91
+Kappamyces sp. JEL0829	atp9	64	M	0.89
+Kappamyces sp. JEL0829	cob	57	M	0.86
+Kappamyces sp. JEL0829	cob	129	M	0.66
+Kappamyces sp. JEL0829	cob	144	M	0.97
+Operculomyces laminatus (SRR5579326 reads)	cob	57	M	0.86
+Operculomyces laminatus (SRR5579326 reads)	cob	129	M	0.66
+Operculomyces laminatus (SRR5579326 reads)	cob	130	M	0.68
+Operculomyces laminatus (SRR5579326 reads)	cob	144	M	0.97
+Operculomyces laminatus (SRR5579326 reads)	cox1	71	M	0.98
+Operculomyces laminatus (SRR5579326 reads)	cox1	77	M	0.92
+Operculomyces laminatus (SRR5579326 reads)	cox1	98	M	0.90
+Operculomyces laminatus (SRR5579326 reads)	cox1	278	M	0.93
+Operculomyces laminatus (SRR5579326 reads)	cox1	438	L	0.88
+Operculomyces laminatus (SRR5579326 reads)	cox1	441	M	0.81
+Operculomyces laminatus (SRR5579326 reads)	cox2	147	M	0.89
+Operculomyces laminatus (SRR5579326 reads)	nad1	216	N	0.81
+Operculomyces laminatus (SRR5579326 reads)	nad1	238	M	0.79
+Operculomyces laminatus (SRR5579326 reads)	nad5	245	M	0.97
+Operculomyces laminatus (SRR5579326 reads)	nad5	260	M	0.81
+Operculomyces laminatus (SRR5579326 reads)	nad5	312	Y	0.77
+Operculomyces laminatus (SRR5579326 reads)	nad5	321	M	0.91
+Operculomyces laminatus (SRR5579326 reads)	nad5	335	F	0.78
+Operculomyces laminatus (SRR5579326 reads)	nad5	349	L	0.89
+Operculomyces laminatus (SRR5579326 reads)	nad5	367	M	0.75

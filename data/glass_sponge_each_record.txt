@@ -1,0 +1,51 @@
+NOTE, 22 December 2026: five records in this run are partly or wholly out of frame (LT627553, OX394271, OX394266, OX394267, FR848909).
+Their rows below should be ignored. Without them the totals are: AGA/AGG with Ser over Arg in 154 of 154 records (2,646 against 6), ATA with Ile over Met in 165 of 165 (17,632 against 711).
+
+records 170
+reference genomes with proteins 15 ['Aphrocallistes beatrix', 'Aphrocallistes vastus', 'Bathydorus laniger', 'Caulophacus iocasicus', 'Docosaccus maculatus', 'Euretidae gen. sp. DVL-2014', 'Hertwigia falcifera', 'Iphiteon panicea', 'Lophophysema eversa', 'Oopsacas minuta', 'Rossellidae sp. DVL-2014', 'Sympagella nux', 'Tabachnickia sp. DVL-2014', 'Vazella pourtalesii'] proteins 183
+orders of all records Counter({'Hexasterophora > Lyssacinosida': 106, 'Hexasterophora > Sceptrulophora': 39, 'Amphidiscophora > Amphidiscosida': 21, 'Hexasterophora > Hexactinosida': 3, 'Hexasterophora': 1})
+orders with whole genomes Counter({'Hexasterophora > Lyssacinosida': 9, 'Hexasterophora > Sceptrulophora': 3, 'Amphidiscophora > Amphidiscosida': 2, 'Hexasterophora > Hexactinosida': 1})
+totals {'ATA-Ile': 17737, 'AGR-Ser': 2665, 'ATA-Met': 711, 'AAA-Asn': 1518, 'AAA-Lys(AAG)': 630, 'AGR-Arg': 6}
+records with AGR sites that can be judged 158 | Ser ahead 158 | Arg ahead or tied []
+records with ATA sites that can be judged 169 | Ile ahead 169 | Met ahead or tied []
+least like any other glass sponge genome:
+   (0.24, 'LT627553.1', 'Iphiteon sp. HBOI 24-V-93-1-7', (0.24, 261, 383, 'Euretidae gen. sp. DVL-2014', 'orf909eu'))
+   (0.27, 'OX394271.1', 'Amphidiscella sonnae', (0.27, 48, 126, 'Bathydorus laniger', 'cytochrome c oxidase subunit 2'))
+   (0.31, 'KM580074.1', 'Tabachnickia sp. DVL-2014', (0.31, 203, 257, 'Iphiteon panicea', 'orf909'))
+   (0.32, 'KM580074.1', 'Tabachnickia sp. DVL-2014', (0.32, 158, 199, 'Sympagella nux', 'nad2'))
+   (0.36, 'EF537576.1', 'Iphiteon panicea', (0.36, 166, 195, 'Hertwigia falcifera', 'nad4'))
+   (0.37, 'EF537576.1', 'Iphiteon panicea', (0.37, 256, 304, 'Euretidae gen. sp. DVL-2014', 'orf909eu'))
+   (0.37, 'KM580070.1', 'Euretidae gen. sp. DVL-2014', (0.37, 256, 354, 'Iphiteon panicea', 'orf909'))
+   (0.47, 'KM035411.1', 'Lophophysema eversa', (0.47, 399, 435, 'Vazella pourtalesii', 'nad2'))
+   (0.56, 'KM035411.1', 'Lophophysema eversa', (0.56, 588, 610, 'Caulophacus iocasicus', 'nad5'))
+   (0.57, 'EU000309.1', 'Aphrocallistes vastus', (0.57, 175, 189, 'Caulophacus iocasicus', 'nad6'))
+   (0.57, 'NC_010769.1', 'Aphrocallistes vastus', (0.57, 175, 189, 'Caulophacus iocasicus', 'nad6'))
+   (0.6, 'EU000309.1', 'Aphrocallistes vastus', (0.6, 434, 467, 'Euretidae gen. sp. DVL-2014', 'nad2'))
+table 5 records
+   OP758217.1 Aphrocallistes beatrix Hexasterophora > Sceptrulophora {'ATA-Ile': 40, 'AGR-Ser': 1}
+   OP758071.1 Aphrocallistes beatrix Hexasterophora > Sceptrulophora {'ATA-Ile': 35, 'AGR-Ser': 1}
+   PP092510.1 Aphrocallistes beatrix Hexasterophora > Sceptrulophora {'ATA-Ile': 38, 'AGR-Ser': 1}
+   PP092505.1 Aphrocallistes beatrix Hexasterophora > Sceptrulophora {'ATA-Ile': 38, 'AGR-Ser': 1}
+   NC_028054.1 Vazella pourtalesii Hexasterophora > Lyssacinosida {'ATA-Ile': 650, 'AGR-Ser': 116, 'AAA-Lys(AAG)': 35, 'AAA-Asn': 80, 'ATA-Met': 33}
+   NC_027419.1 Oopsacas minuta Hexasterophora > Lyssacinosida {'ATA-Ile': 778, 'AGR-Ser': 110, 'ATA-Met': 49, 'AAA-Lys(AAG)': 39, 'AAA-Asn': 83}
+   OP863333.1 Oopsacas minuta Hexasterophora > Lyssacinosida {'ATA-Ile': 16, 'AGR-Ser': 3}
+   LT627558.1 Laocoetis perion Hexasterophora > Sceptrulophora {'ATA-Ile': 23, 'AGR-Ser': 1, 'ATA-Met': 1}
+   LT627556.1 Tretopleura sp. HURL P4-229-sp10 Hexasterophora > Sceptrulophora {'ATA-Ile': 26, 'AGR-Ser': 5}
+   LT627555.1 Tretopleura sp. HURL P5-701-sp4 Hexasterophora > Sceptrulophora {'AGR-Ser': 5, 'ATA-Ile': 22}
+   LT627554.1 Dactylocalyx pumiceus Hexasterophora > Hexactinosida {'ATA-Ile': 23, 'AGR-Ser': 2}
+   LT627553.1 Iphiteon sp. HBOI 24-V-93-1-7 Hexasterophora > Hexactinosida {'AAA-Lys(AAG)': 1, 'ATA-Ile': 1, 'AGR-Ser': 8}
+   LT627552.1 Euplectellidae sp. HURL P4-224-sp7 Hexasterophora > Lyssacinosida {'ATA-Ile': 46, 'AGR-Ser': 2}
+   LT627551.1 Euryplegma auriculare Hexasterophora > Lyssacinosida {'ATA-Ile': 9, 'AGR-Ser': 1}
+   LT627550.1 Doconesthes dustinchiversi Hexasterophora > Lyssacinosida {'AGR-Ser': 2, 'ATA-Ile': 22}
+   EF537577.1 Sympagella nux Hexasterophora > Lyssacinosida {'ATA-Ile': 653, 'AGR-Ser': 146, 'ATA-Met': 32, 'AAA-Asn': 84, 'AAA-Lys(AAG)': 29}
+   EF537576.1 Iphiteon panicea Hexasterophora > Hexactinosida {'ATA-Ile': 810, 'AAA-Asn': 105, 'AGR-Ser': 117, 'ATA-Met': 46, 'AAA-Lys(AAG)': 41, 'AGR-Arg': 2}
+   KM580074.1 Tabachnickia sp. DVL-2014 Amphidiscophora > Amphidiscosida {'ATA-Ile': 384, 'AGR-Ser': 125, 'AAA-Asn': 59, 'AAA-Lys(AAG)': 28, 'ATA-Met': 36}
+   KM580073.1 Rossellidae sp. DVL-2014 Hexasterophora > Lyssacinosida {'ATA-Met': 29, 'ATA-Ile': 382, 'AGR-Ser': 44, 'AAA-Asn': 37, 'AAA-Lys(AAG)': 22}
+   KM580072.1 Oopsacas minuta Hexasterophora > Lyssacinosida {'ATA-Ile': 503, 'ATA-Met': 34, 'AGR-Ser': 67, 'AAA-Lys(AAG)': 25, 'AAA-Asn': 36}
+   KM580071.1 Hertwigia falcifera Hexasterophora > Lyssacinosida {'ATA-Ile': 685, 'AAA-Asn': 53, 'AGR-Ser': 98, 'ATA-Met': 29, 'AAA-Lys(AAG)': 28, 'AGR-Arg': 1}
+   KM580070.1 Euretidae gen. sp. DVL-2014 Hexasterophora > Sceptrulophora {'ATA-Ile': 633, 'AGR-Ser': 117, 'ATA-Met': 15, 'AAA-Lys(AAG)': 27, 'AAA-Asn': 85, 'AGR-Arg': 1}
+   KM580069.1 Aphrocallistes beatrix Hexasterophora > Sceptrulophora {'ATA-Ile': 470, 'AGR-Ser': 91, 'AAA-Asn': 80, 'ATA-Met': 19, 'AAA-Lys(AAG)': 30}
+   KM580075.1 Vazella pourtalesii Hexasterophora > Lyssacinosida {'ATA-Ile': 650, 'AGR-Ser': 116, 'AAA-Lys(AAG)': 35, 'AAA-Asn': 80, 'ATA-Met': 33}
+   KR709158.1 Oopsacas minuta Hexasterophora > Lyssacinosida {'ATA-Ile': 778, 'AGR-Ser': 110, 'ATA-Met': 49, 'AAA-Lys(AAG)': 39, 'AAA-Asn': 83}
+   HE858272.1 Nodastrella asconemaoida Hexasterophora > Lyssacinosida {'ATA-Ile': 10}
+   HE858271.1 Nodastrella nodastrella Hexasterophora > Lyssacinosida {'ATA-Ile': 19, 'AGR-Ser': 2}

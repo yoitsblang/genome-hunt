@@ -1,0 +1,104 @@
+gene	profile_column	common_amino_acid	codon_in_genome	rna_readings	readings_same_codon	other_codons
+atp9	58	var	AAG	2752	2740	AAT:3, AGG:2, ATG:2, CAG:2, AAA:1, AAC:1, ACG:1
+atp9	64	M	AAG	2633	2625	CAG:3, AAA:2, ATG:1, ACG:1, TAG:1
+atp9	65	M	AAG	2649	2642	AAT:3, AAC:1, ATG:1, AGG:1, TAG:1
+cob	57	M	AAG	258	257	GAG:1
+cob	65	L	AAG	219	218	AAA:1
+cob	86	var	AAG	139	137	CAG:1, GAG:1
+cob	129	M	AAG	55	55	
+cob	130	M	AAG	55	55	
+cob	204	var	AAG	2	2	
+cob	226	F	AAG	4	4	
+cob	295	G	AAG	9	9	
+cob	372	P	AAG	5	5	
+cox1	71	M	AAG	12	12	
+cox1	75	var	AAG	15	15	
+cox1	175	var	AAG	6	6	
+cox1	278	M	AAG	0	0	
+cox1	282	M	AAG	0	0	
+cox1	297	M	AAG	1	1	
+cox1	406	T	AAG	8	8	
+cox1	433	var	AAG	13	13	
+cox1	441	M	AAG	12	12	
+cox1	459	var	AAG	10	10	
+cox1	461	var	AAG	11	11	
+cox2	232	M	AAG	1	1	
+cox2	252	var	AAG	1	1	
+cox3	36	H	AAG	25	25	
+cox3	41	G	AAG	26	26	
+cox3	163	var	AAG	25	25	
+cox3	232	var	AAG	17	17	
+cox3	256	var	AAG	22	22	
+nad1	18	var	AAG	1	1	
+nad1	30	var	AAG	1	1	
+nad1	75	var	AAG	0	0	
+nad1	170	V	AAG	0	0	
+nad1	291	Y	AAG	0	0	
+nad2	38	L	AAG	26	26	
+nad2	60	var	AAG	18	18	
+nad2	63	var	AAG	19	19	
+nad2	71	var	AAG	13	13	
+nad2	80	var	AAG	17	17	
+nad2	90	var	AAG	22	22	
+nad2	96	var	AAG	24	24	
+nad2	108	var	AAG	24	24	
+nad2	113	var	AAG	24	24	
+nad2	116	L	AAG	19	19	
+nad2	185	var	AAG	28	27	AAA:1
+nad2	214	var	AAG	39	39	
+nad2	221	var	AAG	33	33	
+nad2	251	var	AAG	57	55	TAG:1, AAT:1
+nad2	253	var	AAG	55	55	
+nad2	268	var	AAG	71	71	
+nad2	274	var	AAG	56	56	
+nad2	280	var	AAG	57	57	
+nad2	283	var	AAG	53	52	AAT:1
+nad2	328	var	AAG	52	52	
+nad2	336	Y	AAG	60	59	AAA:1
+nad2	361	var	AAG	37	37	
+nad2	365	L	AAG	28	26	AAT:1, GAG:1
+nad2	371	var	AAG	25	25	
+nad2	392	L	AAG	34	34	
+nad2	408	var	AAG	32	32	
+nad2	410	var	AAG	35	35	
+nad2	468	var	AAG	20	20	
+nad3	53	var	AAG	0	0	
+nad3	95	var	AAG	0	0	
+nad3	111	var	AAG	0	0	
+nad4	90	var	AAG	7	7	
+nad4	113	var	AAG	5	5	
+nad4	154	var	AAG	5	5	
+nad4	155	var	AAG	4	4	
+nad4	178	var	AAG	7	7	
+nad4	183	M	AAG	6	5	ACG:1
+nad4	190	var	AAG	5	5	
+nad4	279	var	AAG	14	14	
+nad4	330	var	AAG	28	28	
+nad4	413	var	AAG	2	2	
+nad4	415	var	AAG	3	3	
+nad4	475	var	AAG	22	22	
+nad5	17	var	AAG	13	13	
+nad5	33	var	AAG	11	11	
+nad5	35	var	AAG	8	8	
+nad5	52	var	AAG	12	12	
+nad5	66	var	AAG	12	12	
+nad5	84	M	AAG	15	15	
+nad5	164	var	AAG	6	6	
+nad5	245	M	AAG	7	7	
+nad5	260	M	AAG	4	4	
+nad5	306	L	AAG	8	8	
+nad5	321	M	AAG	3	3	
+nad5	367	M	AAG	6	6	
+nad5	379	var	AAG	7	7	
+nad5	389	var	AAG	5	5	
+nad5	402	var	AAG	5	5	
+nad5	438	var	AAG	6	6	
+nad5	441	F	AAG	6	6	
+nad5	442	var	AAG	8	8	
+nad5	462	var	AAG	11	11	
+nad5	487	var	AAG	9	9	
+nad5	510	F	AAG	10	10	
+nad5	545	var	AAG	13	13	
+nad5	573	var	AAG	10	10	
+nad5	579	F	AAG	5	5	
+nad5	596	var	AAG	5	5	

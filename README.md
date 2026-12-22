@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Three findings about mitochondrial genetic codes, with the data and code behind them.
+Four findings about mitochondrial genetic codes, with the data and code behind them.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -18,40 +18,66 @@ Specialists already knew these species use code 4. The new part is the list, the
 
 [Read the note](paper/2_mistranslated_yeast_mitochondria.md) · [Records](data/records_to_correct.tsv) · [UniProt entries](data/uniprot_entries_to_correct.tsv) · [Corrected proteins](data/corrected_proteins.faa)
 
-## 2. AAG appears to mean methionine in one order of fungi
+## 2. AAG appears to mean methionine in seven genera of one order of fungi
 
-In every genetic code NCBI lists, AAG means lysine. In the mitochondria of six genera of Rhizophydiales fungi it sits at 105 conserved methionine positions and no conserved lysine positions. It also falls at 77 other conserved positions. A seventh genus agrees on thinner data.
+In every genetic code NCBI lists, AAG means lysine. In the mitochondria of ten species or strains of Rhizophydiales fungi, from seven genera, AAG falls on a conserved methionine position 120 times (28 distinct positions, many shared between close relatives) and never on a conserved lysine position. It falls on other conserved positions 82 times. The ordinary methionine codon in the same genomes shows the same pattern: 59% on methionine and 12% on leucine, against 59% and 13% for AAG.
 
-**We were not the first to see this.** Shulgina and Eddy ([2023](https://doi.org/10.1093/bioinformatics/btac802)) reported it in one chytrid genome and asked for confirmation. An earlier version of this page missed that. What is added here is the wider set of species, two further tests, and a [prediction published before the data were opened](predictions/2026-12-22_PSC023.md), which [held by a small margin](predictions/2026-12-22_PSC023_result.md).
+**We were not the first to see this.** Shulgina and Eddy ([2023](https://doi.org/10.1093/bioinformatics/btac802)) reported it in one chytrid genome, *Rhizophydium* sp. 136, and said it needed confirmation. An earlier version of this page missed that. What is added here is the wider set of species, two further tests, and a [prediction published before the data were opened](predictions/2026-12-22_PSC023.md), which [held by a small margin](predictions/2026-12-22_PSC023_result.md).
 
 **Confidence: good on the pattern, unproven on the cause.** Nobody has measured the proteins, and we could not find the tRNA responsible.
 
-[Read the paper](paper/1_aag_methionine_in_chytrids.md) · [Every site](data/aag_sites.tsv)
+[Read the paper](paper/1_aag_methionine_in_chytrids.md) · [Every site](data/aag_every_conserved_position.tsv)
 
 ![AAG sits at methionine positions](figures/fig1_aag_sites.png)
 
 ## 3. Glass sponges have no code table that fits
 
-None of NCBI's 27 tables matches how glass sponge mitochondria read DNA. Of the 170 records we found that include a protein, 161 carry the resulting errors and three more have a single slip. The biology was published in 2007; the new part is the missing table and the list.
+None of NCBI's 27 tables matches how glass sponge mitochondria read DNA. The closest, table 24, differs in one codon, and no glass sponge record uses it. Of the 170 records we found that include a protein, 161 carry the resulting errors and three more have a single slip. The biology was published in 2007; the new part is the missing table and the list.
 
 **Confidence: high**, though no protein was measured.
 
 [Read the note](paper/3_glass_sponges_have_no_code_table.md) · [Every record](data/glass_sponge_records.tsv)
 
+## 4. Some insects and other arthropods, and one comb jelly family, have no table either
+
+In 910 of the 6,081 arthropod mitochondrial genomes in RefSeq, AGG is lysine. No NCBI table offers that for arthropods, so all 910 show serine: 8,882 residues in 3,383 proteins. They include the American cockroach, two kissing bugs that spread Chagas disease, and the spotted lanternfly. In 1,717 other arthropods AGG really is serine, but nearly every family has only one meaning.
+
+In the comb jelly family Pleurobrachiidae, TGA is serine. All 31 records with a protein show tryptophan.
+
+The biology was published in 2006 (arthropods) and 2015 (comb jelly). The new part is the count, the list and the corrected sequences.
+
+**Confidence: high**, though no protein was measured. In 899 of the 910, tRNA genes that were not used in the test agree with it. A second analysis with separate code gave the same answer for all but one of the 911 genomes first called lysine.
+
+[Read the note](paper/4_arthropods_and_comb_jellies_have_no_code_table.md) · [Every genome](data/arthropod_agg_genomes.tsv) · [Corrected proteins](data/arthropod_corrected_proteins.faa) · [Comb jellies](data/comb_jelly_records.tsv)
+
+## Three single records to fix
+
+- NC_086717 (*Allocreadium lobatum*) and NC_086718 (*Creptotrematina aguirrepequenoi*) are flukes on table 5. Their genes fit table 9, which NCBI's taxonomy already lists for their family. The entries for these two species say 5.
+- NC_040107 (*Stereobalanus canadensis*, an acorn worm) is on table 5, which shows 171 ATA codons as methionine. Opposite those codons, arthropods have isoleucine rather than methionine at 151 positions against 7. Table 24 fits.
+
 ## A lead, not a claim
 
-In the amoeba *Nuclearia simplex* (NC_020369), CTG sits at 7 conserved methionine positions and 1 leucine position. At the five of its CTG positions we could read in the relative *N. thermophila*, that species has ATG. This rests on one *N. simplex* genome and needs a second one.
+In the amoeba *Nuclearia simplex* (NC_020369), CTG appears to mean methionine, not leucine. The paper that published this genome ([Liu et al. 2009](https://doi.org/10.1186/1471-2148-9-272)) says its genes appear to use the standard code.
+
+- CTG sits at 7 conserved methionine positions and 1 conserved leucine position.
+- The record labels the tRNA that reads CTG as leucine. Its sequence is closest to one of this genome's own methionine tRNAs (about 75% identical, against about 55% for its two other leucine tRNAs). That leans toward methionine but is weak evidence, because some unrelated tRNAs in this genome are as alike.
+- Counting all 15 CTG codons we could place, methionine fits best in 1,999 of 2,000 resamplings. The same test on the 12,150 other genomes with enough CTG codons gives a score toward methionine of at most 0.23 per codon (above zero favours methionine over leucine). Here it is 0.99.
+- A relative with an assembled mitochondrial genome, *Parvularia atlantis*, has ATG at 10 of the 14 positions we could compare. Chance gives 0.5.
+
+This is still one genome and 15 codons, with no protein or RNA evidence. We found no earlier report, but the search was not exhaustive.
+
+**Correction, 22 December 2026.** This page used to say that the relative *N. thermophila* has ATG at five of these positions. We withdraw that. Its public reads come from a mixed sample, and the ones covering those positions match animals, algae and other organisms better than *Nuclearia*.
 
 ## What we checked and found nothing new in
 
-15,222 chloroplast genomes. 99.97% of confident codon calls match the standard code, and the exceptions we followed up were already published or were RNA editing or noise. One was not followed up: TGA may read as tryptophan in the green alga *Jenufa*.
+15,222 chloroplast genomes. 99.97% of confident codon calls match the standard code, and the exceptions we followed up were already published or were RNA editing or noise. One of them, TGA read as tryptophan in the green alga *Jenufa minuta*, was reported by Turmel and others in [2020](https://doi.org/10.1080/23802359.2020.1749165). The deposited proteins already have it right.
 
 ## Folders
 
-- `paper/` the three write-ups
+- `paper/` the four write-ups
 - `data/` tables and corrected sequences
 - `figures/` the figure
-- `code/` the scripts, as run. Set the paths before using them.
+- `code/` the scripts, as run. Set the paths before using them. `blind_reads.py` is kept exactly as it was for the published prediction; `blind_reads_v2.py` is the later version.
 - `predictions/` predictions made before looking, and how they came out
 - `reports/` the correction notes written for NCBI and UniProt
 

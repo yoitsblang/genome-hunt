@@ -1,0 +1,50 @@
+genomes 6081 families 763
+verdicts Counter({'-': 3018, 'S': 1717, 'K': 911, '?': 435}) (- = fewer than 3 AGG in the scored genes)
+controls: truth Lys -> {'K': 2335, '?': 724, 'S': 1} | truth Ser -> {'S': 2978, '?': 85}
+AGG at positions >50% Lys / >50% Ser in other families, summed: K-genomes 5276 5 | S-genomes 81 2807
+  Lepidoptera             1082  Lys    8  Ser   72  unsure   15  too few  987
+  Hemiptera                880  Lys  314  Ser   48  unsure  124  too few  394
+  Diptera                  785  Lys   38  Ser    7  unsure   14  too few  726
+  Coleoptera               702  Lys    7  Ser  500  unsure   52  too few  143
+  Decapoda                 461  Lys    0  Ser  440  unsure    2  too few   19
+  Orthoptera               334  Lys  149  Ser    3  unsure   51  too few  131
+  Blattodea                317  Lys  290  Ser    0  unsure    6  too few   21
+  Acari                    261  Lys   17  Ser  112  unsure   72  too few   60
+  Hymenoptera              256  Lys    0  Ser  202  unsure   12  too few   42
+  Trichoptera              108  Lys    1  Ser   68  unsure    6  too few   33
+  Plecoptera                70  Lys    2  Ser    0  unsure    1  too few   67
+  Mantodea                  64  Lys    6  Ser    0  unsure    1  too few   57
+  Araneae                   64  Lys    7  Ser   13  unsure   17  too few   27
+  Neuroptera                60  Lys    3  Ser    0  unsure    1  too few   56
+  Odonata                   57  Lys    3  Ser    0  unsure    2  too few   52
+  Cirripedia                57  Lys    0  Ser   25  unsure    1  too few   31
+  Amphipoda                 45  Lys    0  Ser   45  unsure    0  too few    0
+  Psocodea                  37  Lys    1  Ser   28  unsure    1  too few    7
+  Thysanoptera              37  Lys    0  Ser   32  unsure    5  too few    0
+  Branchiopoda              37  Lys    3  Ser    4  unsure    8  too few   22
+  Insecta                   37  Lys    4  Ser    3  unsure    5  too few   25
+  Ephemeroptera             36  Lys    3  Ser    0  unsure    2  too few   31
+  Myriapoda                 35  Lys   10  Ser    1  unsure   11  too few   13
+  Collembola                33  Lys    4  Ser    3  unsure    9  too few   17
+  Phasmatodea               27  Lys   10  Ser    0  unsure    9  too few    8
+  Mecoptera                 27  Lys    0  Ser    0  unsure    0  too few   27
+  Stomatopoda               20  Lys    0  Ser   20  unsure    0  too few    0
+  Siphonaptera              19  Lys    0  Ser   19  unsure    0  too few    0
+  Eumalacostraca            19  Lys    0  Ser   19  unsure    0  too few    0
+  Pantopoda                 18  Lys    0  Ser   16  unsure    1  too few    1
+  Copepoda                  17  Lys    0  Ser   17  unsure    0  too few    0
+  Megaloptera               16  Lys    0  Ser    0  unsure    0  too few   16
+  Scorpiones                11  Lys    9  Ser    0  unsure    1  too few    1
+  Isopoda                    7  Lys    0  Ser    7  unsure    0  too few    0
+  Diplura                    7  Lys    4  Ser    1  unsure    2  too few    0
+  Dermaptera                 6  Lys    4  Ser    0  unsure    1  too few    1
+  Porocephalida              4  Lys    0  Ser    4  unsure    0  too few    0
+  Limulidae                  4  Lys    1  Ser    0  unsure    2  too few    1
+  Ricinoididae               4  Lys    3  Ser    1  unsure    0  too few    0
+  Myodocopida                3  Lys    0  Ser    3  unsure    0  too few    0
+  Protura                    3  Lys    1  Ser    1  unsure    0  too few    1
+  Palpatores                 3  Lys    2  Ser    0  unsure    1  too few    0
+  Arguloida                  2  Lys    0  Ser    2  unsure    0  too few    0
+  Charinidae                 2  Lys    2  Ser    0  unsure    0  too few    0
+  Podocopida                 1  Lys    0  Ser    1  unsure    0  too few    0
+1 s
