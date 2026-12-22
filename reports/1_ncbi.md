@@ -1,3 +1,4 @@
+**Sent:** 22 December 2026, by email. The sent copy listed the RefSeq accessions without species names; the content is otherwise the same.
 **To:** gb-admin@ncbi.nlm.nih.gov
 **Subject:** 59 RefSeq mitochondrial genomes still use genetic code 3 instead of 4 (7 already fixed in GenBank)
 
