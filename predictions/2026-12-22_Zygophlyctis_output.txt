@@ -1,0 +1,26 @@
+seed genomes 48 reference residues 156628 share of 5-mers used 0.016
+  1.07 of 3.16 GB, windows 74274, 77 s
+  2.15 of 3.16 GB, windows 217576, 132 s
+  3.16 of 3.16 GB, windows 351238, 193 s
+DRR586047 file 3.16 GB, read 3.16 GB (100%), windows 351238, 193 s
+distinct k-mers kept 2514163
+contigs 9700 total bp 1995654 longest 3511
+contigs with mitochondrial genes 35 gene pieces 37
+   2613 bp cov 876.0 ['nad4', 'nad5'] unclear [(0.611, 699, 'other chytrid'), (0.604, 652, 'Rhizophydiales')]
+   1387 bp cov 839.0 ['atp6', 'cob'] other chytrid [(0.77, 357, 'other chytrid'), (0.706, 357, 'other fungus')]
+   1217 bp cov 1406.0 ['cox1'] other chytrid [(0.789, 384, 'other chytrid'), (0.758, 327, 'Rhizophydiales')]
+   1185 bp cov 971.0 ['cox3'] other chytrid [(0.712, 226, 'other chytrid'), (0.592, 213, 'Rhizophydiales')]
+   1171 bp cov 634.0 ['nad1'] other chytrid [(0.642, 226, 'other chytrid'), (0.593, 150, 'Rhizophydiales')]
+   814 bp cov 10.0 ['nad2'] unclear [(0.438, 32, 'other'), (0.344, 32, 'green alga/plant')]
+   621 bp cov 1232.0 ['cox2'] other chytrid [(0.748, 103, 'other chytrid'), (0.698, 106, 'Rhizophydiales')]
+   546 bp cov 12.0 ['nad5'] unclear [(0.432, 37, 'other'), (0.413, 46, 'green alga/plant')]
+   489 bp cov 211.0 ['nad3'] unclear [(0.595, 37, 'other'), (0.58, 50, 'Rhizophydiales')]
+   477 bp cov 409.0 ['nad2'] unclear [(0.478, 92, 'other fungus'), (0.457, 105, 'other')]
+   472 bp cov 28.0 ['cox3'] unclear [(0.667, 27, 'other'), (0.6, 30, 'green alga/plant')]
+   471 bp cov 351.0 ['atp9'] other chytrid [(0.935, 62, 'other chytrid'), (0.789, 57, 'other')]
+   450 bp cov 11.0 ['nad3'] unclear [(0.688, 16, 'other fungus'), (0.688, 16, 'other')]
+   433 bp cov 1099.0 ['cox2'] Rhizophydiales [(0.688, 112, 'Rhizophydiales'), (0.626, 123, 'other chytrid')]
+group | contigs | columns | AAG at conserved:  Met  Lys  other | AAA at Lys | ATG at Met | verdict
+Rhizophydiales | 1 | 138 | 0 0 0 | 1 | 1 | no decision {}
+other chytrid | 8 | 1732 | 0 0 1 | 9 | 17 | no decision {'L': 1}
+unclear | 26 | 1713 | 0 0 2 | 11 | 15 | no decision {'H': 1, 'V': 1}

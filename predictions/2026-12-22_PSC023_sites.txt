@@ -1,0 +1,36 @@
+piece 2168 1048 bp, read depth 32.0 cox3 columns 240 match [(0.561, 212, 'Rhizophydiales'), (0.514, 218, 'other chytrid'), (0.508, 187, 'other')] | AAG 0 AAA 2 ATG 1 TAG 0 TGA 0
+piece 3533 750 bp, read depth 14.0 nad4 columns 249 match [(0.691, 165, 'Rhizophydiales'), (0.55, 218, 'other'), (0.532, 201, 'other chytrid')] | AAG 1 AAA 6 ATG 5 TAG 2 TGA 0
+piece 1511 748 bp, read depth 40.0 nad5 columns 248 match [(0.671, 210, 'Rhizophydiales'), (0.615, 221, 'other chytrid'), (0.57, 228, 'other fungus')] | AAG 1 AAA 6 ATG 6 TAG 0 TGA 0
+piece 3966 685 bp, read depth 11.0 atp6 columns 209 match [(0.648, 145, 'Rhizophydiales'), (0.466, 178, 'other chytrid'), (0.44, 168, 'other fungus')] | AAG 1 AAA 4 ATG 4 TAG 2 TGA 0
+piece 2222 597 bp, read depth 21.0 nad2 columns 194 match [(0.47, 151, 'Rhizophydiales'), (0.43, 121, 'other'), (0.378, 156, 'other fungus')] | AAG 0 AAA 4 ATG 5 TAG 2 TGA 0
+piece 2299 559 bp, read depth 27.0 cox2 columns 120 match [(0.644, 87, 'Rhizophydiales'), (0.544, 90, 'other fungus'), (0.536, 69, 'other')] | AAG 0 AAA 3 ATG 3 TAG 0 TGA 0
+piece 2895 479 bp, read depth 22.0 nad5 columns 158 match [(0.619, 134, 'Rhizophydiales'), (0.511, 88, 'other'), (0.5, 128, 'other fungus')] | AAG 2 AAA 4 ATG 3 TAG 2 TGA 0
+piece 3539 465 bp, read depth 16.0 nad3 columns 103 match [(0.603, 73, 'Rhizophydiales'), (0.571, 91, 'other'), (0.533, 90, 'green alga/plant')] | AAG 0 AAA 1 ATG 3 TAG 0 TGA 0
+piece 1098 364 bp, read depth 61.0 nad1 columns 83 match [(0.629, 70, 'Rhizophydiales'), (0.575, 73, 'other chytrid'), (0.557, 70, 'other')] | AAG 0 AAA 4 ATG 1 TAG 0 TGA 0
+piece 6722 357 bp, read depth 9.0 cox1 columns 97 match [(0.841, 88, 'Rhizophydiales'), (0.667, 87, 'other chytrid'), (0.655, 84, 'other')] | AAG 2 AAA 2 ATG 4 TAG 0 TGA 0
+piece 4557 339 bp, read depth 12.0 cob columns 101 match [(0.797, 79, 'Rhizophydiales'), (0.707, 82, 'other chytrid'), (0.62, 71, 'other fungus')] | AAG 1 AAA 4 ATG 2 TAG 2 TGA 0
+piece 5760 326 bp, read depth 9.0 cob columns 104 match [(0.798, 89, 'Rhizophydiales'), (0.745, 94, 'other chytrid'), (0.71, 93, 'other fungus')] | AAG 0 AAA 1 ATG 0 TAG 0 TGA 0
+piece 5386 224 bp, read depth 8.0 nad4 columns 73 match [(0.508, 61, 'Rhizophydiales'), (0.475, 59, 'other'), (0.467, 60, 'other fungus')] | AAG 0 AAA 1 ATG 0 TAG 2 TGA 0
+piece 1379 206 bp, read depth 60.0 nad1 columns 68 match [(0.673, 55, 'Rhizophydiales'), (0.618, 55, 'other chytrid'), (0.617, 47, 'other fungus')] | AAG 1 AAA 1 ATG 0 TAG 0 TGA 0
+
+AAG at conserved positions
+nad1 143 usual M 0.75 depth 60.0 | relatives {'Terramyces_JEL': '-', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'TGT', 'Boothiomyces_P': 'ATG', 'Kappamyces_JEL': '-', 'Polyrhizophydi': 'CTT', 'Homolaphlyctis': 'ATG'}
+nad5 115 usual Y 0.78 depth 40.0 | relatives {'Terramyces_JEL': 'TTC', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'TTA', 'Boothiomyces_P': 'TTT', 'Kappamyces_JEL': '-', 'Polyrhizophydi': '-', 'Homolaphlyctis': 'TTT'}
+nad5 367 usual M 0.75 depth 22.0 | relatives {'Terramyces_JEL': 'AAG', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'AAG', 'Boothiomyces_P': 'AAG', 'Kappamyces_JEL': '-', 'Polyrhizophydi': '-', 'Homolaphlyctis': 'ATG'}
+nad5 458 usual A 0.32 depth 22.0 | relatives {'Terramyces_JEL': 'TCA', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'TCT', 'Boothiomyces_P': 'TCA', 'Kappamyces_JEL': '-', 'Polyrhizophydi': '-', 'Homolaphlyctis': 'AGT'}
+nad4 152 usual M 0.67 depth 14.0 | relatives {'Terramyces_JEL': 'ATG', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'ATG', 'Boothiomyces_P': 'ATG', 'Kappamyces_JEL': '-', 'Polyrhizophydi': '-', 'Homolaphlyctis': 'ATG'}
+atp6 202 usual L 0.44 depth 11.0 | relatives {'Terramyces_JEL': 'TTA', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'TTA', 'Boothiomyces_P': 'TTA', 'Kappamyces_JEL': '-', 'Polyrhizophydi': '-', 'Homolaphlyctis': 'TTA'}
+cob 372 usual P 0.91 depth 12.0 | relatives {'Terramyces_JEL': '-', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'AAG', 'Boothiomyces_P': 'ATG', 'Kappamyces_JEL': 'ATG', 'Polyrhizophydi': '-', 'Homolaphlyctis': '-'}
+cox1 388 usual M 0.80 depth 9.0 | relatives {'Terramyces_JEL': 'TTA', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'TTG', 'Boothiomyces_P': 'TTA', 'Kappamyces_JEL': 'TTA', 'Polyrhizophydi': '-', 'Homolaphlyctis': 'TTA'}
+cox1 433 usual M 0.57 depth 9.0 | relatives {'Terramyces_JEL': 'ATG', 'Boothiomyces_J': '-', 'Globomyces_JEL': 'AAG', 'Boothiomyces_P': 'ATG', 'Kappamyces_JEL': 'ATG', 'Polyrhizophydi': '-', 'Homolaphlyctis': 'ATG'}
+
+DNA identity to known relatives (contamination would be near 100%)
+   Terramyces_JEL0728 1302 codons shared, identical codons 0.35
+   Boothiomyces_JEL0838 1967 codons shared, identical codons 0.37
+   Globomyces_JEL0801 1982 codons shared, identical codons 0.31
+   Boothiomyces_PLAUS21 1965 codons shared, identical codons 0.37
+   Kappamyces_JEL0680 1978 codons shared, identical codons 0.36
+   Kappamyces_JEL0829 491 codons shared, identical codons 0.34
+   Polyrhizophydium 141 codons shared, identical codons 0.21
+   Homolaphlyctis 1921 codons shared, identical codons 0.43
+   Collimyces (same kind of data) 1816 identical codons 0.36

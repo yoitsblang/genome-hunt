@@ -1,0 +1,33 @@
+seed genomes 48 reference residues 156628 share of 5-mers used 0.016
+  1.07 of 7.58 GB, windows 60305, 67 s
+  2.15 of 7.58 GB, windows 138861, 127 s
+  3.22 of 7.58 GB, windows 240608, 181 s
+  4.29 of 7.58 GB, windows 365407, 235 s
+  5.37 of 7.58 GB, windows 490892, 305 s
+  6.44 of 7.58 GB, windows 616291, 372 s
+  7.52 of 7.58 GB, windows 743076, 437 s
+DRR1049750 file 7.58 GB, read 7.58 GB (100%), windows 749865, 442 s
+distinct k-mers kept 4314891
+contigs 16813 total bp 3380796 longest 4444
+contigs with mitochondrial genes 207 gene pieces 213
+   4088 bp cov 1066.0 ['cox1', 'cox2'] green alga/plant [(0.684, 453, 'green alga/plant'), (0.653, 617, 'other')]
+   2195 bp cov 2457.0 ['nad5'] unclear [(0.522, 408, 'other'), (0.51, 420, 'green alga/plant')]
+   2066 bp cov 17.0 ['nad2', 'nad4'] unclear [(0.414, 210, 'other'), (0.394, 218, 'green alga/plant')]
+   2041 bp cov 579.0 ['nad4', 'nad5'] unclear [(0.562, 447, 'green alga/plant'), (0.559, 447, 'other')]
+   1689 bp cov 17.0 ['nad5'] unclear [(0.6, 15, 'other fungus'), (0.6, 15, 'other')]
+   1439 bp cov 97.0 ['nad3'] unclear [(0.677, 96, 'other'), (0.66, 94, 'green alga/plant')]
+   1422 bp cov 629.5 ['cox1'] unclear [(0.583, 362, 'green alga/plant'), (0.58, 355, 'other')]
+   1364 bp cov 676.0 ['cob'] unclear [(0.679, 271, 'other'), (0.662, 219, 'other fungus')]
+   1310 bp cov 315.5 ['nad2'] unclear [(0.485, 291, 'green alga/plant'), (0.467, 321, 'other')]
+   1123 bp cov 565.0 ['cox3'] unclear [(0.656, 215, 'green alga/plant'), (0.652, 164, 'other')]
+   1073 bp cov 17.0 ['nad1'] unclear [(0.714, 21, 'other'), (0.619, 21, 'other fungus')]
+   1048 bp cov 32.0 ['cox3'] Rhizophydiales [(0.561, 212, 'Rhizophydiales'), (0.514, 218, 'other chytrid')]
+   1044 bp cov 2201.5 ['nad4'] unclear [(0.5, 188, 'green alga/plant'), (0.496, 244, 'other')]
+   1029 bp cov 175.0 ['cox1'] unclear [(0.587, 218, 'other'), (0.584, 214, 'other fungus')]
+group | contigs | columns | AAG at conserved:  Met  Lys  other | AAA at Lys | ATG at Met | verdict
+Rhizophydiales | 14 | 2029 | 4 0 2 | 14 | 7 | AAG=Met {'Y': 1, 'M': 4, 'P': 1}
+green alga/plant | 2 | 962 | 0 3 8 | 4 | 12 | AAG=Lys {'T': 2, 'K': 3, 'D': 1, 'L': 2, 'R': 2, 'F': 1}
+other | 18 | 1240 | 0 3 9 | 2 | 9 | AAG=Lys {'E': 1, 'K': 3, 'D': 1, 'N': 1, 'S': 3, 'F': 1, 'T': 1, 'Y': 1}
+other chytrid | 1 | 74 | 0 0 0 | 1 | 1 | no decision {}
+other fungus | 3 | 475 | 0 1 0 | 1 | 3 | no decision {'K': 1}
+unclear | 169 | 3488 | 0 10 15 | 10 | 28 | AAG=Lys {'R': 2, 'A': 1, 'K': 10, 'L': 1, 'G': 3, 'Y': 2, 'H': 1, 'D': 1, 'N': 2, 'S': 2}
