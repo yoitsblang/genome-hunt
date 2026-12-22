@@ -1,0 +1,24 @@
+gene	profile_column	Met_weight_in_other_life	Terramyces sp. JEL0728	Boothiomyces sp. JEL0838	Boothiomyces macroporosus PLAUS21	Globomyces sp. JEL0801	Globomyces pollinis-pini Arg68	Rhizophydium sp. 136	Kappamyces sp. JEL0680	Kappamyces sp. JEL0829	Homolaphlyctis polyrhiza (same order)	Synchytrium microbalum	Spizellomyces punctatus	Harpochytrium sp. JEL105
+cox1	71	0.98	no data	AAG	AAG	AAG	AAG	ATG	ATG	ATG	no data	ATG	ATG	ATG
+cox1	77	0.92	no data	AAG	AAG	ATG	ATG	no data	ATG	ATG	no data	ATG	ATG	ATG
+cox1	278	0.93	AAG	AAG	no data	AAG	AAG	AAG	ATG	ATG	ATG	ATG	ATG	ATG
+cox1	282	0.86	AAG	AAG	no data	AAG	AAG	ATG	ATG	ATG	ATG	ATG	ATG	ATG
+cox1	297	0.94	ATG	ATG	ATG	AAG	AAG	ATG	ATG	ATG	ATG	ATG	ATG	CTT
+cox1	441	0.81	AAG	AAG	AAG	AAG	AAG	AAG	ATG	ATG	TTC	ATG	ATG	ATG
+cox2	31	0.77	AAG	AAG	AAG	TTA	TTA	TTA	ATG	no data	ATG	ATG	ATG	ATG
+cox2	232	0.98	AAG	AAG	AAG	AAG	AAG	ATG	ATG	no data	ATG	ATG	no data	ATG
+cob	57	0.86	no data	ATG	ATG	AAG	AAG	AAG	AAG	AAG	ATG	ATG	ATG	ATG
+cob	129	0.66	no data	ATG	AAG	AAG	AAG	no data	AAG	AAG	ATG	ATG	ATG	ATG
+cob	130	0.68	no data	ATG	ATG	AAG	AAG	no data	ATG	ATG	ATG	ATG	ATG	ATG
+cob	144	0.97	no data	ATG	no data	ATG	no data	AAG	AAG	AAG	ATG	ATG	ATG	ATG
+nad4	183	0.71	TTA	TTA	TTA	AAG	AAG	ATG	TTA	no data	TTA	TTA	TTA	ATG
+nad4	315	0.96	ATG	AAG	AAG	ATG	ATG	AAG	ATG	no data	ATG	ATG	ATG	ATG
+nad4	373	0.80	AAG	AAG	AAG	TTA	TTA	ATG	ATG	no data	ATG	ATG	ATG	ATG
+nad5	84	0.73	AAG	AAG	AAG	AAG	AAG	ATG	ATG	no data	ATG	ATG	ATG	ATG
+nad5	103	0.91	AAG	AAG	AAG	ATG	ATG	TTA	AAG	no data	TTA	ATG	ATG	ATG
+nad5	245	0.97	AAG	AAG	AAG	AAG	AAG	AAG	ATG	no data	ATG	ATG	AGA	ATG
+nad5	260	0.81	ATG	AAG	AAG	AAG	AAG	ATG	ATG	no data	ATG	ATG	ATG	ATG
+nad5	321	0.91	AAG	AAG	AAG	AAG	AAG	ATG	ATG	no data	ATG	ATG	ATG	ATG
+nad5	367	0.75	AAG	AAG	AAG	AAG	AAG	ATG	ATG	no data	ATG	ATG	ATG	ATG
+atp9	64	0.89	no data	ATG	ATG	AAG	AAG	ATG	AAG	AAG	no data	ATG	no data	ATG
+atp9	65	0.64	no data	ATG	ATG	AAG	AAG	AAG	ATG	ATG	no data	ATG	no data	ATG

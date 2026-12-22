@@ -1,0 +1,6 @@
+peptide	gene	codon_and_amino_acid_chosen	spectra	runs	best_score	runner_up	b_ions	y_ions	charge	best_spectrum
+LGHPDNYLPANPmVTPASLVPEWYLLPFYALLR	cob	ATA/I or ATA/L	1	1	40.0	28.3	9	12	3	WT_18.15887
+DVLHDFALPSLGLK	cox2	ATA/I or ATA/L	4	2	34.9	6.8	8	11	2	WT_18.13695
+LNQVSALLQR	cox2	mt-neutral	2	2	19.4	6.1	2	9	2	WT_18.9398
+DVNFGWFLR	cob,cob-i1	mt-neutral	2	2	15.8	6.1	3	7	2	WT_18.14436
+GLVTSGNLAHHVDK	nd5	mt-neutral	1	1	15.7	7.3	1	8	3	WT_18.4139

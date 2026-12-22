@@ -1,0 +1,2 @@
+peptide	gene	codon_and_amino_acid_chosen	spectra	runs	best_score	runner_up	b_ions	y_ions	charge	best_spectrum
+FLVTAADVLHDFAVPSLGLK	cox2	ATA/V	1	1	32.5	8.8	3	14	3	PMEMrepl4.28615

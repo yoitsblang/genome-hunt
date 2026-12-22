@@ -1,0 +1,534 @@
+accession	organism	taxid	last_update	length	table_in_record	table_in_NCBI_taxonomy	proteins	proteins_changed	residues	wrong_residues	percent_wrong	ATA_at_Met	ATA_at_Ile	ATA_at_Leu	CTN_at_Thr	CTN_at_Leu	evidence	genbank_original	original_status
+CP138902.1	Australozyma saopauloensis	291208	12-JAN-2024	41901	3	4	14	14	3905	356	9.1	2	20	20	0	4	genes and taxonomy		
+DQ443104.1	Blastobotrys adeninivorans	409370	26-JUL-2016	598	3	4	1	1	199	16	8.0	0	3	0	0	0	genes and taxonomy		
+EU344022.1	Blastobotrys adeninivorans	409370	30-APR-2018	585	3	4	1	1	195	18	9.2	0	2	0	0	0	genes and taxonomy		
+DQ443106.1	Blastobotrys americanus	1850976	10-JUL-2017	621	3	4	1	1	207	13	6.3	0	2	1	0	0	genes and taxonomy		
+DQ443096.1	Blastobotrys arbuscula	44071	26-JUL-2016	598	3	4	1	1	199	18	9.0	0	2	1	0	0	genes and taxonomy		
+DQ443093.1	Blastobotrys aristatus	44072	26-JUL-2016	598	3	4	1	1	199	17	8.5	0	3	0	0	0	genes and taxonomy		
+DQ443095.1	Blastobotrys capitulatus	44068	26-JUL-2016	598	3	4	1	1	199	18	9.0	0	3	0	0	0	genes and taxonomy		
+DQ443089.1	Blastobotrys chiropterorum	45539	26-JUL-2016	598	3	4	1	1	199	21	10.6	0	3	1	0	0	genes and taxonomy		
+DQ443088.1	Blastobotrys ciferrii	44093	26-JUL-2016	591	3	4	1	1	196	19	9.7	0	2	1	0	0	genes and taxonomy		
+DQ443094.1	Blastobotrys elegans	43972	26-JUL-2016	598	3	4	1	1	199	15	7.5	0	3	0	0	0	genes and taxonomy		
+DQ443092.1	Blastobotrys farinosus	2902059	26-JUL-2016	583	3	4	1	1	194	18	9.3	0	3	1	0	0	genes and taxonomy		
+DQ443103.1	Blastobotrys illinoisensis	378048	11-APR-2016	621	3	4	1	1	207	23	11.1	0	4	1	0	0	genes and taxonomy		
+DQ443099.1	Blastobotrys indianensis	241408	26-JUL-2016	598	3	4	1	1	199	16	8.0	0	3	1	0	0	genes and taxonomy		
+DQ443102.1	Blastobotrys malaysiensis	378047	11-APR-2016	621	3	4	1	1	207	23	11.1	0	4	1	0	0	genes and taxonomy		
+DQ443101.1	Blastobotrys mokoenaii	267478	26-JUL-2016	621	3	4	1	1	207	25	12.1	0	4	1	0	0	genes and taxonomy		
+DQ443087.1	Blastobotrys muscicola	378046	10-JUL-2017	547	3	4	1	1	182	18	9.9	0	2	1	0	0	genes and taxonomy		
+OK570376.1	Blastobotrys navarrensis	2951538	08-JUN-2022	571	3	4	1	1	189	17	9.0	0	3	1	0	0	genes and taxonomy		
+OK570377.1	Blastobotrys navarrensis	2951538	08-JUN-2022	586	3	4	1	1	195	18	9.2	0	3	1	0	0	genes and taxonomy		
+DQ443097.1	Blastobotrys niveus	44073	26-JUL-2016	452	3	4	1	1	150	12	8.0	0	2	1	0	0	genes and taxonomy		
+EU344028.1	Blastobotrys niveus	44073	30-APR-2018	585	3	4	1	1	195	18	9.2	0	3	1	0	0	genes and taxonomy		
+DQ443100.1	Blastobotrys parvus	43974	26-JUL-2016	591	3	4	1	1	196	14	7.1	0	3	1	0	0	genes and taxonomy		
+DQ443107.1	Blastobotrys peoriensis	378051	10-JUL-2017	397	3	4	1	1	132	16	12.1	0	2	1	0	2	genes and taxonomy		
+DQ443098.1	Blastobotrys petasosporus	64416	26-JUL-2016	598	3	4	1	1	199	15	7.5	0	3	1	0	0	genes and taxonomy		
+DQ443091.1	Blastobotrys proliferans	44067	26-JUL-2016	598	3	4	1	1	199	17	8.5	0	3	0	0	0	genes and taxonomy		
+EU344023.1	Blastobotrys proliferans	44067	30-APR-2018	585	3	4	1	1	195	19	9.7	0	3	0	0	0	genes and taxonomy		
+DQ443105.1	Blastobotrys raffinosifermentans	1548389	11-APR-2016	621	3	4	1	1	207	17	8.2	0	2	0	0	0	genes and taxonomy		
+AM773804.1	Blastobotrys serpentis	456365	17-MAY-2016	595	3	4	1	1	191	16	8.4	0	2	1	0	0	genes and taxonomy		
+EU344029.1	Blastobotrys sp. MUCL 7707	1199427	30-APR-2018	585	3	4	1	1	195	20	10.3	0	3	1	0	0	genes and taxonomy		
+DQ443090.1	Blastobotrys terrestris	43981	26-JUL-2016	569	3	4	1	1	189	20	10.6	0	3	1	0	0	genes and taxonomy		
+EU344027.1	Blastobotrys terrestris	43981	30-APR-2018	585	3	4	1	1	195	15	7.7	0	1	0	0	0	genes and taxonomy		
+NC_085549.1	Bostrychia tenuissima	196631	01-FEB-2024	25423	3	3	23	23	5811	407	7.0	0	16	4	0	60	genes only	OR885327	still table 3
+OR885327.1	Bostrychia tenuissima	196631	23-DEC-2023	25423	3	3	23	23	5811	407	7.0	0	16	4	0	60	genes only		
+DQ443116.1	Botryozyma nematodophila	44070	26-JUL-2016	445	3	4	1	1	148	2	1.4	0	0	0	0	1	genes and taxonomy		
+AB044912.1	Candida dubliniensis	42374	19-JAN-2012	396	3	4	1	1	132	14	10.6	0	2	2	0	2	genes and taxonomy		
+AB044913.1	Candida dubliniensis	42374	19-JAN-2012	396	3	4	1	1	132	14	10.6	0	2	2	0	2	genes and taxonomy		
+AB044914.1	Candida dubliniensis	42374	19-JAN-2012	396	3	4	1	1	132	14	10.6	0	2	2	0	2	genes and taxonomy		
+EF599351.1	Candida dubliniensis	42374	15-MAY-2008	588	3	4	1	1	196	15	7.7	0	3	0	0	1	genes and taxonomy		
+AB044917.1	Candida tropicalis	5482	19-JAN-2012	396	3	4	1	1	132	12	9.1	0	3	2	0	0	genes and taxonomy		
+AB044930.1	Candida tropicalis	5482	19-JAN-2012	396	3	4	1	1	132	10	7.6	0	0	0	0	5	genes and taxonomy		
+AB044931.1	Candida tropicalis	5482	19-JAN-2012	396	3	4	1	1	132	11	8.3	0	0	0	0	6	genes and taxonomy		
+AB044932.1	Candida tropicalis	5482	19-JAN-2012	396	3	4	1	1	132	10	7.6	0	0	0	0	5	genes and taxonomy		
+AB044933.1	Candida tropicalis	5482	19-JAN-2012	396	3	4	1	1	132	10	7.6	0	0	0	0	5	genes and taxonomy		
+EF599352.1	Candida tropicalis	5482	15-MAY-2008	510	3	4	1	1	170	13	7.6	0	0	0	0	6	genes and taxonomy		
+MT849287.1	Candidozyma auris	498019	16-SEP-2020	28212	3	4	15	15	4460	422	9.5	1	31	25	0	2	genes and taxonomy		
+NC_053321.1	Candidozyma auris	498019	03-APR-2023	28212	3	4	15	15	4460	422	9.5	1	31	25	0	2	genes and taxonomy	MT849287	still table 3
+OQ288960.1	Candidozyma auris	498019	20-FEB-2023	28217	3	4	11	11	2479	273	11.0	1	11	14	0	2	genes and taxonomy		
+OQ288961.1	Candidozyma auris	498019	20-FEB-2023	27073	3	4	11	11	2479	274	11.1	1	11	14	0	2	genes and taxonomy		
+OQ288962.1	Candidozyma auris	498019	20-FEB-2023	28217	3	4	11	11	2479	274	11.1	1	11	14	0	1	genes and taxonomy		
+OQ288963.1	Candidozyma auris	498019	20-FEB-2023	28239	3	4	11	11	2479	272	11.0	1	11	14	0	2	genes and taxonomy		
+OQ288964.1	Candidozyma auris	498019	20-FEB-2023	25630	3	4	11	11	2479	271	10.9	1	11	14	0	2	genes and taxonomy		
+EF599386.1	Candidozyma haemuli	45357	15-MAY-2008	588	3	4	1	1	196	13	6.6	0	3	0	0	0	genes and taxonomy		
+EF599387.1	Candidozyma haemuli	45357	15-MAY-2008	588	3	4	1	1	196	17	8.7	1	3	0	0	0	genes and taxonomy		
+EU344055.1	Chernovozyma sophiae-reginae	45593	30-APR-2018	581	3	4	1	1	194	22	11.3	1	3	1	0	0	genes and taxonomy		
+EF599396.1	Citeromyces matritensis	36909	15-MAY-2008	588	3	4	1	1	196	21	10.7	0	3	0	0	0	genes and taxonomy		
+EF599397.1	Citeromyces matritensis	36909	15-MAY-2008	588	3	4	1	1	196	21	10.7	0	3	0	0	0	genes and taxonomy		
+AB044926.1	Clavispora lusitaniae	36911	19-JAN-2012	396	3	4	1	1	132	12	9.1	0	3	2	0	0	genes and taxonomy		
+AB044927.1	Clavispora lusitaniae	36911	19-JAN-2012	396	3	4	1	1	132	12	9.1	0	3	2	0	0	genes and taxonomy		
+EF599367.1	Clavispora lusitaniae	36911	15-MAY-2008	588	3	4	1	1	196	15	7.7	0	3	1	0	0	genes and taxonomy		
+EF599368.1	Clavispora opuntiae	36912	15-MAY-2008	588	3	4	1	1	196	16	8.2	0	3	1	0	0	genes and taxonomy		
+DQ443068.1	Crinitomyces ghanaensis	135453	26-JUL-2016	615	3	4	1	1	205	17	8.3	0	2	0	0	1	genes and taxonomy		
+DQ443050.1	Daia ofunaensis	45509	26-JUL-2016	518	3	4	1	1	172	16	9.3	0	1	0	0	1	genes and taxonomy		
+DQ443049.1	Daia tannicola	45514	26-JUL-2016	526	3	4	1	1	175	16	9.1	1	1	1	0	1	genes and taxonomy		
+DQ443041.1	Danielozyma litseae	507509	26-JUL-2016	525	3	4	1	1	174	14	8.0	0	2	1	0	0	genes and taxonomy		
+EU344025.1	Danielozyma litseae	507509	30-APR-2018	585	3	4	1	1	195	14	7.2	0	2	1	0	0	genes and taxonomy		
+DQ443040.1	Danielozyma ontarioensis	130807	26-JUL-2016	531	3	4	1	1	177	14	7.9	0	2	1	0	0	genes and taxonomy		
+EU344024.1	Danielozyma ontarioensis	130807	30-APR-2018	585	3	4	1	1	195	15	7.7	0	1	1	0	0	genes and taxonomy		
+AM991995.1	Debaryomyces coudertii	27296	26-JUL-2016	590	3	4	1	1	196	19	9.7	0	2	0	0	0	genes and taxonomy		
+AM991991.1	Debaryomyces fabryi	58627	26-JUL-2016	587	3	4	1	1	195	12	6.2	0	2	0	0	0	genes and taxonomy		
+AM991992.1	Debaryomyces fabryi	58627	26-JUL-2016	587	3	4	1	1	195	12	6.2	0	2	0	0	0	genes and taxonomy		
+AM991979.1	Debaryomyces hansenii	4959	26-JUL-2016	590	3	4	1	1	196	15	7.7	0	3	0	0	0	genes and taxonomy		
+AM991980.1	Debaryomyces hansenii	4959	26-JUL-2016	590	3	4	1	1	196	15	7.7	0	3	0	0	0	genes and taxonomy		
+AM991981.1	Debaryomyces hansenii	4959	26-JUL-2016	590	3	4	1	1	196	15	7.7	0	3	0	0	0	genes and taxonomy		
+AM991982.1	Debaryomyces hansenii	4959	26-JUL-2016	590	3	4	1	1	196	15	7.7	0	3	0	0	0	genes and taxonomy		
+AM991983.1	Debaryomyces hansenii	4959	26-JUL-2016	591	3	4	1	1	196	15	7.7	0	3	0	0	0	genes and taxonomy		
+DQ508940.1	Debaryomyces hansenii	4959	27-JUN-2014	29462	3	4	18	18	6111	523	8.6	3	44	29	0	12	genes and taxonomy		
+EF599377.1	Debaryomyces hansenii	4959	15-MAY-2008	586	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+EF599378.1	Debaryomyces hansenii	4959	15-MAY-2008	588	3	4	1	1	196	12	6.1	0	2	0	0	0	genes and taxonomy		
+MK300165.1	Debaryomyces hansenii	4959	12-JAN-2020	585	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+MK300166.1	Debaryomyces hansenii	4959	12-JAN-2020	585	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+MK300167.1	Debaryomyces hansenii	4959	12-JAN-2020	585	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+MK300168.1	Debaryomyces hansenii	4959	12-JAN-2020	585	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+MK300169.1	Debaryomyces hansenii	4959	12-JAN-2020	585	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+MK300170.1	Debaryomyces hansenii	4959	12-JAN-2020	585	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+NC_010166.1	Debaryomyces hansenii	4959	03-APR-2023	29462	3	4	18	18	6111	523	8.6	3	44	29	0	12	genes and taxonomy	DQ508940	still table 3
+AJ586334.1	Debaryomyces hansenii var. hansenii	58641	26-JUL-2016	501	3	4	1	1	167	3	1.8	0	0	0	0	0	taxonomy, and genes of the same species		
+AM991984.1	Debaryomyces hansenii var. hansenii	58641	26-JUL-2016	586	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+AM991985.1	Debaryomyces hansenii var. hansenii	58641	26-JUL-2016	590	3	4	1	1	196	15	7.7	0	3	0	0	0	genes and taxonomy		
+AM991986.1	Debaryomyces hansenii var. hansenii	58641	26-JUL-2016	587	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+AM991987.1	Debaryomyces hansenii var. hansenii	58641	26-JUL-2016	590	3	4	1	1	196	14	7.1	0	3	0	0	0	genes and taxonomy		
+D55727.1	Debaryomyces hansenii var. hansenii	58641	14-JUL-2016	467	3	4	1	1	155	13	8.4	0	3	0	0	0	genes and taxonomy		
+AJ586333.1	Debaryomyces maramus	27297	26-JUL-2016	515	3	4	1	1	171	3	1.8	0	0	0	0	0	taxonomy, and genes of the same species		
+MK300171.1	Debaryomyces maramus	27297	12-JAN-2020	585	3	4	1	1	195	14	7.2	0	1	1	0	1	genes and taxonomy		
+AM991996.1	Debaryomyces nepalensis	27299	26-JUL-2016	590	3	4	1	1	196	14	7.1	0	2	0	0	0	genes and taxonomy		
+AM991990.1	Debaryomyces prosopidis	148098	26-JUL-2016	588	3	4	1	1	196	13	6.6	0	2	0	0	0	genes and taxonomy		
+MF163266.1	Debaryomyces psychrophilus	45577	04-OCT-2017	38445	3	4	25	25	8136	681	8.4	2	24	25	0	14	genes and taxonomy		
+NC_036103.1	Debaryomyces psychrophilus	45577	03-APR-2023	38445	3	4	25	25	8136	681	8.4	2	24	25	0	14	genes and taxonomy	MF163266	still table 3
+MK300172.1	Debaryomyces psychrosporus	1276930	12-JAN-2020	585	3	4	1	1	195	12	6.2	0	1	0	0	0	genes and taxonomy		
+AM991994.1	Debaryomyces robertsiae	28555	26-JUL-2016	602	3	4	1	1	200	17	8.5	0	1	0	0	1	genes and taxonomy		
+MK300142.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	8	4.1	0	0	0	0	2	genes and taxonomy		
+MK300143.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	8	4.1	0	0	0	0	2	genes and taxonomy		
+MK300144.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	8	4.1	0	0	0	0	2	genes and taxonomy		
+MK300145.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	12	6.2	0	0	0	0	2	genes and taxonomy		
+MK300146.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	12	6.2	0	0	0	0	2	genes and taxonomy		
+MK300147.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	12	6.2	0	0	0	0	2	genes and taxonomy		
+MK300148.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	12	6.2	0	0	0	0	2	genes and taxonomy		
+MK300149.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	12	6.2	0	0	0	0	2	genes and taxonomy		
+MK300150.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	12	6.2	0	0	0	0	2	genes and taxonomy		
+MK300151.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	14	7.2	0	0	0	0	2	genes and taxonomy		
+MK300152.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	14	7.2	0	0	0	0	2	genes and taxonomy		
+MK300153.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	14	7.2	0	0	0	0	2	genes and taxonomy		
+MK300154.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	9	4.6	0	0	0	0	2	genes and taxonomy		
+MK300155.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	10	5.1	0	0	0	0	2	genes and taxonomy		
+MK300156.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	10	5.1	0	0	0	0	2	genes and taxonomy		
+MK300157.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	7	3.6	0	1	0	0	0	genes and taxonomy		
+MK300158.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	7	3.6	0	1	0	0	0	genes and taxonomy		
+MK300159.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	12	6.2	0	1	0	0	0	genes and taxonomy		
+MK300160.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	19	9.7	0	3	0	0	0	genes and taxonomy		
+MK300161.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	20	10.3	0	3	0	0	0	genes and taxonomy		
+MK300162.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	21	10.8	0	3	0	0	0	genes and taxonomy		
+MK300163.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	21	10.8	0	3	0	0	0	genes and taxonomy		
+MK300164.1	Debaryomyces sp.	1853546	12-JAN-2020	585	3	4	1	1	195	21	10.8	0	3	0	0	0	genes and taxonomy		
+AM991993.1	Debaryomyces sp. CBS 5572	522360	26-JUL-2016	587	3	4	1	1	195	16	8.2	0	2	1	0	0	genes and taxonomy		
+AM991988.1	Debaryomyces subglobosus	522693	26-JUL-2016	590	3	4	1	1	196	15	7.7	0	2	0	0	0	genes and taxonomy		
+AM991989.1	Debaryomyces subglobosus	522693	26-JUL-2016	569	3	4	1	1	189	14	7.4	0	2	0	0	0	genes and taxonomy		
+MK300173.1	Debaryomyces subglobosus	522693	12-JAN-2020	585	3	4	1	1	195	15	7.7	0	2	0	0	0	genes and taxonomy		
+AM991997.1	Debaryomyces udenii	28551	26-JUL-2016	587	3	4	1	1	195	9	4.6	0	1	0	0	1	genes and taxonomy		
+AM991998.1	Debaryomyces vietnamensis	524881	26-JUL-2016	590	3	4	1	1	196	13	6.6	0	2	0	0	0	genes and taxonomy		
+JX136865.1	Diddensiella caesifluorescens	1194607	05-MAR-2018	621	3	4	1	1	207	27	13.0	0	3	1	0	3	genes and taxonomy		
+DQ443108.1	Diddensiella santjacobensis	2704139	19-JAN-2007	496	3	4	1	1	165	38	23.0	1	2	1	0	5	genes and taxonomy		
+MZ331697.1	Diddensiella sp.	2839734	17-JUL-2022	534	3	4	1	1	177	39	22.0	1	2	1	0	6	genes and taxonomy		
+MZ331698.1	Diddensiella sp.	2839734	17-JUL-2022	534	3	4	1	1	177	39	22.0	1	2	1	0	6	genes and taxonomy		
+OM222619.1	Diddensiella sp.	2839734	27-MAR-2022	534	3	4	1	1	177	39	22.0	1	2	1	0	6	genes and taxonomy		
+DQ443109.1	Diddensiella transvaalensis	2704155	11-APR-2016	392	3	4	1	1	130	21	16.2	1	2	1	0	4	genes and taxonomy		
+JX245070.1	Diutina pseudorugosa	1035112	24-JUL-2013	401	3	4	1	1	133	2	1.5	0	0	0	0	2	genes and taxonomy		
+KT832758.1	Diutina pseudorugosa	1035112	12-APR-2016	423	3	4	1	1	141	2	1.4	0	0	0	0	2	genes and taxonomy		
+KT832777.1	Diutina pseudorugosa	1035112	12-APR-2016	423	3	4	1	1	141	2	1.4	0	0	0	0	2	genes and taxonomy		
+KT832778.1	Diutina pseudorugosa	1035112	12-APR-2016	423	3	4	1	1	141	2	1.4	0	0	0	0	2	genes and taxonomy		
+KT832779.1	Diutina pseudorugosa	1035112	12-APR-2016	423	3	4	1	1	141	2	1.4	0	0	0	0	2	genes and taxonomy		
+EU344031.1	Dujonia boleticola	45525	30-APR-2018	585	3	4	1	1	195	16	8.2	0	2	1	0	0	genes and taxonomy		
+NC_063703.1	Dujonia railenensis	45579	12-APR-2023	34762	3	4	21	21	6104	519	8.5	1	24	10	0	10	genes and taxonomy	OW297541	still table 3
+OW297541.1	Dujonia railenensis	45579	02-APR-2022	34762	3	4	21	21	6104	519	8.5	1	24	10	0	10	genes and taxonomy		
+EF599362.1	Dujonia zeylanoides	5493	15-MAY-2008	588	3	4	1	1	196	6	3.1	0	1	0	0	0	genes and taxonomy		
+EU344039.1	Entelexis geochares	46361	30-APR-2018	585	3	4	1	1	195	16	8.2	0	4	1	0	0	genes and taxonomy		
+EF599357.1	Fermentozyma sake	39397	15-MAY-2008	587	3	4	1	1	195	13	6.7	0	1	0	0	0	genes and taxonomy		
+KF147800.1	Fermentozyma sake	39397	31-DEC-2014	705	3	4	1	1	235	30	12.8	0	1	0	0	0	genes and taxonomy		
+EU344035.1	Gaillardinia entomophila	49325	30-APR-2018	585	3	4	1	1	195	13	6.7	0	2	0	0	0	genes and taxonomy		
+HG530139.1	Geotrichum candidum	1173061	26-JUN-2015	29008	3	4	15	15	5066	556	11.0	3	32	18	0	3	genes and taxonomy		
+NC_025768.1	Geotrichum candidum	1173061	03-APR-2023	29008	3	4	15	15	5066	556	11.0	3	32	18	0	3	genes and taxonomy	HG530139	still table 3
+EU344049.1	Glucitozyma multigemmis	45569	30-APR-2018	585	3	4	1	1	195	10	5.1	0	2	0	0	2	genes and taxonomy		
+DQ443069.1	Groenewaldozyma auringiensis	49321	26-JUL-2016	519	3	4	1	1	173	12	6.9	0	2	0	0	0	genes and taxonomy		
+DQ443070.1	Groenewaldozyma tartarivorans	98667	26-JUL-2016	547	3	4	1	1	182	10	5.5	0	2	0	0	0	genes and taxonomy		
+EF599400.1	Hansenula sydowiorum	36031	15-MAY-2008	588	3	3	1	1	196	23	11.7	0	3	1	0	1	genes only		
+EU344046.1	Hemisphaericaspora lyxosophila	45565	30-APR-2018	585	3	4	1	1	195	20	10.3	0	2	1	0	0	genes and taxonomy		
+EF599364.1	Hyphopichia burtonii	717740	15-MAY-2008	587	3	4	1	1	195	15	7.7	0	1	1	0	0	genes and taxonomy		
+EF599365.1	Hyphopichia fennica	45548	15-MAY-2008	586	3	4	1	1	195	15	7.7	0	1	1	0	0	genes and taxonomy		
+EF599366.1	Hyphopichia fennica	45548	15-MAY-2008	512	3	4	1	1	170	10	5.9	0	2	1	0	0	genes and taxonomy		
+EU344042.1	Hyphopichia homilentoma	45558	30-APR-2018	585	3	4	1	1	195	22	11.3	0	0	0	0	7	genes and taxonomy		
+KF214631.1	Insectozyma bohioensis	561986	23-SEP-2013	69218	3	4	19	19	5112	503	9.8	2	16	17	0	6	genes and taxonomy		
+NC_022434.1	Insectozyma bohioensis	561986	03-APR-2023	69218	3	4	19	19	5112	503	9.8	2	16	17	0	6	genes and taxonomy	KF214631	still table 3
+KF214632.1	Insectozyma prachuapensis	536035	23-SEP-2013	90840	3	4	18	18	4859	595	12.2	2	28	26	0	31	genes and taxonomy		
+NC_022435.1	Insectozyma prachuapensis	536035	03-APR-2023	90840	3	4	18	18	4859	595	12.2	2	28	26	0	31	genes and taxonomy	KF214632	still table 3
+NC_067076.1	Insectozyma verbasci	1227364	16-APR-2023	37405	3	4	23	23	7402	688	9.3	0	4	9	0	59	genes and taxonomy	OK589855	still table 3
+OK589855.1	Insectozyma verbasci	1227364	28-SEP-2022	37405	3	4	23	23	7402	688	9.3	0	4	9	0	59	genes and taxonomy		
+EU344061.1	Isabelozyma heimii	507511	30-APR-2018	581	3	4	1	1	194	16	8.2	0	2	1	0	0	genes and taxonomy		
+EU344050.1	Isabelozyma rhagii	2879429	30-APR-2018	585	3	4	1	1	195	16	8.2	0	2	1	0	0	genes and taxonomy		
+EF599361.1	Kodamaea ohmeri	34356	15-MAY-2008	587	3	4	1	1	195	10	5.1	0	1	1	0	0	genes and taxonomy		
+EF599398.1	Komagataea norvegica	49330	15-MAY-2008	588	3	4	1	1	196	16	8.2	0	2	0	0	0	genes and taxonomy		
+JAJNPM010000019.1	Komagataella kurtzmanii	1342318	09-MAR-2022	39379	3	4	1	1	76	3	3.9	0	1	1	0	0	genes and taxonomy		
+FR839632.1	Komagataella phaffii CBS 7435	981350	05-OCT-2016	35683	3	4	16	16	4691	412	8.8	0	32	15	0	2	genes and taxonomy		
+EF599395.1	Kuraishia molischiana	317048	15-MAY-2008	587	3	4	1	1	195	13	6.7	1	2	0	0	0	genes and taxonomy		
+EU344026.1	Lizanozyma spartinae	45513	30-APR-2018	585	3	4	1	1	195	17	8.7	0	3	1	0	1	genes and taxonomy		
+EU344066.1	Lizanozyma spartinae	45513	30-APR-2018	585	3	4	1	1	195	17	8.7	0	3	1	0	1	genes and taxonomy		
+EF599353.1	Lodderomyces elongisporus	36914	15-MAY-2008	588	3	4	1	1	196	19	9.7	0	1	1	0	4	genes and taxonomy		
+GU136397.1	Lodderomyces jiufengensis	497108	24-JUL-2016	29672	3	1	17	16	4797	333	6.9	0	6	5	0	27	genes only		
+NC_014693.1	Lodderomyces jiufengensis	497108	14-APR-2023	29672	3	1	17	16	4797	333	6.9	0	6	5	0	27	genes only	GU136397	still table 3
+LT594353.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	21629	3	4	15	14	4238	263	6.2	1	7	6	0	24	genes and taxonomy		
+LT594354.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23083	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594355.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23195	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594356.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	21847	3	4	15	14	4254	267	6.3	1	7	6	0	24	genes and taxonomy		
+LT594357.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23050	3	4	16	15	4624	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594358.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23192	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594359.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23071	3	4	16	15	4601	295	6.4	1	7	6	0	24	genes and taxonomy		
+LT594360.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23077	3	4	16	15	4601	295	6.4	1	7	6	0	24	genes and taxonomy		
+LT594361.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23189	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594362.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23119	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594363.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	21769	3	4	15	14	4254	267	6.3	1	7	6	0	24	genes and taxonomy		
+LT594364.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23037	3	4	16	15	4601	295	6.4	1	7	6	0	24	genes and taxonomy		
+LT594365.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	24407	3	4	16	14	4601	292	6.3	1	7	8	0	24	genes and taxonomy		
+LT594366.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	24325	3	4	16	14	4601	292	6.3	1	7	8	0	24	genes and taxonomy		
+LT594367.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	33782	3	4	16	14	4601	292	6.3	1	7	8	0	24	genes and taxonomy		
+LT594368.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	21748	3	4	15	14	4254	267	6.3	1	7	6	0	24	genes and taxonomy		
+LT594369.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23083	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594370.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	21769	3	4	15	14	4254	267	6.3	1	7	6	0	24	genes and taxonomy		
+LT594371.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	24333	3	4	16	14	4601	292	6.3	1	7	8	0	24	genes and taxonomy		
+LT594372.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	24683	3	4	16	14	4601	292	6.3	1	7	8	0	24	genes and taxonomy		
+LT594373.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23094	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594374.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	21671	3	4	15	13	4238	259	6.1	1	7	6	0	24	genes and taxonomy		
+LT594375.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	24323	3	4	16	14	4601	292	6.3	1	7	8	0	24	genes and taxonomy		
+LT594376.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23191	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594377.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23035	3	4	16	15	4601	295	6.4	1	7	6	0	24	genes and taxonomy		
+LT594378.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	24359	3	4	16	14	4601	292	6.3	1	7	8	0	24	genes and taxonomy		
+LT594379.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	23187	3	4	16	15	4625	301	6.5	1	7	6	0	24	genes and taxonomy		
+LT594380.1	Lodderomyces orthopsilosis	273371	07-OCT-2016	24276	3	4	16	14	4601	292	6.3	1	7	8	0	24	genes and taxonomy		
+KJ459952.1	Magnusiomyces capitatus	1095183	03-MAY-2014	43486	3	4	24	24	7618	594	7.8	1	21	14	0	13	genes and taxonomy		
+NC_024095.1	Magnusiomyces capitatus	1095183	03-APR-2023	43486	3	4	24	24	7618	594	7.8	1	21	14	0	13	genes and taxonomy	KJ459952	still table 3
+MK373800.1	Magnusiomyces fungicola	1734004	12-MAY-2021	33027	3	4	18	18	4913	759	15.4	0	0	0	1	180	genes and taxonomy		
+NC_060461.1	Magnusiomyces fungicola	1734004	03-APR-2023	33027	3	4	18	18	4913	759	15.4	0	0	0	1	180	genes and taxonomy	MK373800	still table 3
+KJ459950.1	Magnusiomyces ingens	44077	03-MAY-2014	37684	3	4	22	22	7699	669	8.7	1	30	21	0	0	genes and taxonomy		
+MK456488.1	Magnusiomyces ingens	44077	15-MAY-2021	37726	3	4	22	22	7518	648	8.6	1	30	21	0	0	genes and taxonomy		
+NC_024093.1	Magnusiomyces ingens	44077	03-APR-2023	37684	3	4	22	22	7699	669	8.7	1	30	21	0	0	genes and taxonomy	KJ459950	still table 3
+MK456489.1	Magnusiomyces paraingens	2606893	15-MAY-2021	41214	3	4	24	24	8897	747	8.4	1	30	21	0	0	genes and taxonomy		
+MN317087.1	Magnusiomyces paraingens	2606893	25-DEC-2019	35540	3	4	22	22	7325	679	9.3	1	29	22	0	3	genes and taxonomy		
+NC_058229.1	Magnusiomyces paraingens	2606893	03-APR-2023	41214	3	4	24	24	8897	747	8.4	1	30	21	0	0	genes and taxonomy	MK456489	still table 3
+MK373801.1	Magnusiomyces suaveolens	44074	12-MAY-2021	49739	3	4	34	34	10753	1147	10.7	0	0	1	2	172	genes and taxonomy		
+NC_058213.1	Magnusiomyces suaveolens	44074	03-APR-2023	49739	3	4	34	34	10753	1147	10.7	0	0	1	2	172	genes and taxonomy	MK373801	still table 3
+KJ459951.1	Magnusiomyces tetraspermus	1232584	03-MAY-2014	44469	3	4	30	30	7308	917	12.5	0	0	0	2	189	genes and taxonomy		
+NC_024094.1	Magnusiomyces tetraspermus	1232584	03-APR-2023	44469	3	4	30	30	7308	917	12.5	0	0	0	2	189	genes and taxonomy	KJ459951	still table 3
+BTFY01000014.1	Martiniozyma asiatica (nom. inval.)	148097	29-DEC-2023	36309	3	4	29	29	3427	267	7.8	0	0	1	0	4	genes and taxonomy		
+MT433105.1	Metschnikowia aberdeeniae	353897	04-AUG-2020	69221	3	4	14	14	3969	375	9.4	2	31	24	0	5	genes and taxonomy		
+MT433106.1	Metschnikowia aberdeeniae	353897	04-AUG-2020	70460	3	4	14	14	3969	365	9.2	3	30	24	0	5	genes and taxonomy		
+NC_050377.1	Metschnikowia aberdeeniae	353897	03-APR-2023	69221	3	4	14	14	3969	375	9.4	2	31	24	0	5	genes and taxonomy	MT433105	still table 3
+EU344063.1	Metschnikowia agaves	56417	30-APR-2018	585	3	4	1	1	195	17	8.7	0	3	0	0	2	genes and taxonomy		
+NC_050343.1	Metschnikowia agaves	56417	03-APR-2023	61425	3	4	14	14	3940	475	12.1	1	39	32	0	10	genes and taxonomy	MT442067	already changed to table 4 (15-APR-2025)
+OM373203.1	Metschnikowia ahupensis	3158233	12-DEC-2022	60886	3	4	14	14	3946	342	8.7	1	34	20	0	2	genes and taxonomy		
+MT421952.1	Metschnikowia amazonensis	2576851	20-SEP-2020	132631	3	4	14	14	3947	380	9.6	2	30	16	0	10	genes and taxonomy		
+MT421953.1	Metschnikowia amazonensis	2576851	20-SEP-2020	132165	3	4	14	14	3950	373	9.4	2	29	16	0	10	genes and taxonomy		
+NC_050838.1	Metschnikowia amazonensis	2576851	03-APR-2023	132631	3	4	14	14	3947	380	9.6	2	30	16	0	10	genes and taxonomy	MT421952	still table 3
+MT449701.1	Metschnikowia arizonensis	150206	03-AUG-2020	187475	3	4	14	13	3976	424	10.7	2	29	24	0	8	genes and taxonomy		
+MT449702.1	Metschnikowia arizonensis	150206	03-AUG-2020	187024	3	4	14	13	3976	423	10.6	2	29	24	0	8	genes and taxonomy		
+NC_050304.1	Metschnikowia arizonensis	150206	03-APR-2023	187475	3	4	14	13	3976	424	10.7	2	29	24	0	8	genes and taxonomy	MT449701	still table 3
+MW147605.1	Metschnikowia bicuspidata	27322	02-MAR-2021	96922	3	4	13	13	3942	419	10.6	1	29	20	0	14	genes and taxonomy		
+NC_057617.1	Metschnikowia bicuspidata	27322	03-APR-2023	96922	3	4	13	13	3942	419	10.6	1	29	20	0	14	genes and taxonomy	MW147605	still table 3
+OK514652.1	Metschnikowia bicuspidata	27322	06-DEC-2021	75095	3	4	13	13	3949	421	10.7	0	30	24	0	13	genes and taxonomy		
+MT433103.1	Metschnikowia borealis	73518	04-AUG-2020	96587	3	4	14	14	3966	363	9.2	1	27	20	0	11	genes and taxonomy		
+MT433104.1	Metschnikowia borealis	73518	04-AUG-2020	96203	3	4	14	14	3965	364	9.2	1	27	20	0	11	genes and taxonomy		
+NC_050376.1	Metschnikowia borealis	73518	03-APR-2023	96587	3	4	14	14	3966	363	9.2	1	27	20	0	11	genes and taxonomy	MT433103	still table 3
+MT444157.1	Metschnikowia bowlesiae	1699426	20-SEP-2020	93037	3	4	14	14	3983	360	9.0	4	30	18	0	9	genes and taxonomy		
+MT447074.1	Metschnikowia bowlesiae	1699426	20-SEP-2020	89822	3	4	14	14	3970	361	9.1	4	30	19	0	11	genes and taxonomy		
+MT447077.1	Metschnikowia bowlesiae	1699426	20-SEP-2020	93065	3	4	14	14	3970	358	9.0	3	29	18	0	10	genes and taxonomy		
+NC_050844.1	Metschnikowia bowlesiae	1699426	03-APR-2023	93037	3	4	14	14	3983	360	9.0	4	30	18	0	9	genes and taxonomy	MT444157	still table 3
+MT421957.1	Metschnikowia caudata	1506549	20-SEP-2020	24050	3	4	14	14	3961	318	8.0	2	29	19	0	4	genes and taxonomy		
+MT421958.1	Metschnikowia caudata	1506549	20-SEP-2020	24995	3	4	14	14	3961	318	8.0	2	29	19	0	4	genes and taxonomy		
+NC_050841.1	Metschnikowia caudata	1506549	03-APR-2023	24050	3	4	14	14	3961	318	8.0	2	29	19	0	4	genes and taxonomy	MT421957	still table 3
+NC_050344.1	Metschnikowia cerradonensis	390697	03-APR-2023	92261	3	4	14	14	3966	379	9.6	3	31	23	0	10	genes and taxonomy	MT442069	already changed to table 4 (15-APR-2025)
+MT447078.1	Metschnikowia colocasiae	473035	20-SEP-2020	64648	3	4	14	14	3972	375	9.4	2	29	20	0	11	genes and taxonomy		
+MT449698.1	Metschnikowia colocasiae	473035	03-AUG-2020	62609	3	4	14	14	3972	371	9.3	2	29	20	0	9	genes and taxonomy		
+NC_050302.1	Metschnikowia colocasiae	473035	03-APR-2023	62609	3	4	14	14	3972	371	9.3	2	29	20	0	9	genes and taxonomy	MT449698	still table 3
+NC_050341.1	Metschnikowia continentalis	73517	03-APR-2023	79731	3	4	14	14	3965	371	9.4	3	32	22	0	10	genes and taxonomy	MT442060	already changed to table 4 (15-APR-2025)
+MT449703.1	Metschnikowia cubensis	1323754	03-AUG-2020	116310	3	4	16	15	4588	450	9.8	1	28	22	0	10	genes and taxonomy		
+MT449704.1	Metschnikowia cubensis	1323754	03-AUG-2020	116305	3	4	16	15	4588	450	9.8	1	28	23	0	9	genes and taxonomy		
+NC_050305.1	Metschnikowia cubensis	1323754	03-APR-2023	116310	3	4	16	15	4588	450	9.8	1	28	22	0	10	genes and taxonomy	MT449703	still table 3
+NC_050342.1	Metschnikowia dekortorum	174643	03-APR-2023	79835	3	4	14	14	3967	351	8.8	4	30	19	0	10	genes and taxonomy	MT442062	already changed to table 4 (15-APR-2025)
+NC_050338.1	Metschnikowia drakensbergensis	1506548	03-APR-2023	113475	3	4	14	14	3957	368	9.3	2	27	19	0	6	genes and taxonomy	MT442054	already changed to table 4 (15-APR-2025)
+EU344016.1	Metschnikowia drosophilae	135833	30-APR-2018	585	3	4	1	1	195	5	2.6	0	2	0	0	0	genes and taxonomy		
+MT421955.1	Metschnikowia drosophilae	135833	20-SEP-2020	33514	3	4	14	14	3977	386	9.7	2	31	26	0	4	genes and taxonomy		
+MT421956.1	Metschnikowia drosophilae	135833	20-SEP-2020	33571	3	4	13	13	3731	352	9.4	2	30	26	0	2	genes and taxonomy		
+NC_050840.1	Metschnikowia drosophilae	135833	03-APR-2023	33514	3	4	14	14	3977	386	9.7	2	31	26	0	4	genes and taxonomy	MT421955	still table 3
+MT449696.1	Metschnikowia hamakuensis	301365	03-AUG-2020	43542	3	4	21	21	5660	578	10.2	4	35	31	0	14	genes and taxonomy		
+MT449697.1	Metschnikowia hamakuensis	301365	03-AUG-2020	44350	3	4	21	21	5670	590	10.4	4	35	32	0	14	genes and taxonomy		
+NC_050301.1	Metschnikowia hamakuensis	301365	03-APR-2023	43542	3	4	21	21	5660	578	10.2	4	35	31	0	14	genes and taxonomy	MT449696	still table 3
+EU344041.1	Metschnikowia hawaiiana	197672	30-APR-2018	585	3	4	1	1	195	10	5.1	0	1	0	0	0	genes and taxonomy		
+MT421961.1	Metschnikowia hawaiiana	197672	20-SEP-2020	35585	3	4	14	14	3956	296	7.5	0	21	18	0	0	genes and taxonomy		
+NC_050843.1	Metschnikowia hawaiiana	197672	03-APR-2023	35585	3	4	14	14	3956	296	7.5	0	21	18	0	0	genes and taxonomy	MT421961	still table 3
+EU344062.1	Metschnikowia hawaiiensis	27323	30-APR-2018	585	3	4	1	1	195	14	7.2	0	2	0	0	0	genes and taxonomy		
+NC_050340.1	Metschnikowia hawaiiensis	27323	03-APR-2023	51759	3	4	14	14	3982	406	10.2	3	35	21	0	13	genes and taxonomy	MT442058	already changed to table 4 (15-APR-2025)
+MT447079.1	Metschnikowia hibisci	73520	20-SEP-2020	67292	3	4	15	15	4077	385	9.4	3	32	27	0	7	genes and taxonomy		
+MT447080.1	Metschnikowia hibisci	73520	20-SEP-2020	66556	3	4	15	15	4078	385	9.4	3	32	27	0	7	genes and taxonomy		
+NC_050846.1	Metschnikowia hibisci	73520	03-APR-2023	67292	3	4	15	15	4077	385	9.4	3	32	27	0	7	genes and taxonomy	MT447079	still table 3
+MT433119.1	Metschnikowia kamakouana	301367	04-AUG-2020	52527	3	4	14	14	3965	371	9.4	3	31	17	0	12	genes and taxonomy		
+MT433120.1	Metschnikowia kamakouana	301367	04-AUG-2020	54921	3	4	14	14	3965	384	9.7	3	33	17	0	11	genes and taxonomy		
+NC_050172.1	Metschnikowia kamakouana	301367	03-APR-2023	52527	3	4	14	14	3965	371	9.4	3	31	17	0	12	genes and taxonomy	MT433119	still table 3
+MT421951.1	Metschnikowia kipukae	197673	20-SEP-2020	33454	3	4	14	14	3968	329	8.3	1	31	17	0	5	genes and taxonomy		
+NC_050837.1	Metschnikowia kipukae	197673	03-APR-2023	33454	3	4	14	14	3968	329	8.3	1	31	17	0	5	genes and taxonomy	MT421951	still table 3
+MT433100.1	Metschnikowia lochheadii	135832	04-AUG-2020	76321	3	4	14	14	3972	373	9.4	2	31	23	0	11	genes and taxonomy		
+MT433101.1	Metschnikowia lochheadii	135832	04-AUG-2020	89727	3	4	14	14	3972	374	9.4	2	31	21	0	13	genes and taxonomy		
+NC_050374.1	Metschnikowia lochheadii	135832	03-APR-2023	76321	3	4	14	14	3972	373	9.4	2	31	23	0	11	genes and taxonomy	MT433100	still table 3
+MT433115.1	Metschnikowia matae	1697385	04-AUG-2020	82136	3	4	14	14	3966	378	9.5	3	32	22	0	12	genes and taxonomy		
+MT433116.1	Metschnikowia matae	1697385	04-AUG-2020	85788	3	4	14	14	3978	374	9.4	3	32	21	0	9	genes and taxonomy		
+NC_050382.1	Metschnikowia matae	1697385	03-APR-2023	82136	3	4	14	14	3966	378	9.5	3	32	22	0	12	genes and taxonomy	MT433115	still table 3
+MT433114.1	Metschnikowia matae var. maris	1697387	04-AUG-2020	75407	3	4	14	14	3965	378	9.5	3	32	23	0	10	genes and taxonomy		
+NC_050381.1	Metschnikowia matae var. maris	1697387	03-APR-2023	75407	3	4	14	14	3965	378	9.5	3	32	23	0	10	genes and taxonomy	MT433114	still table 3
+MT449699.1	Metschnikowia mauinuiana	301368	03-AUG-2020	55476	3	4	21	21	5672	586	10.3	4	37	35	0	13	genes and taxonomy		
+MT449700.1	Metschnikowia mauinuiana	301368	03-AUG-2020	56148	3	4	21	21	5687	584	10.3	4	40	34	0	12	genes and taxonomy		
+NC_050303.1	Metschnikowia mauinuiana	301368	03-APR-2023	55476	3	4	21	21	5672	586	10.3	4	37	35	0	13	genes and taxonomy	MT449699	still table 3
+MT421959.1	Metschnikowia orientalis	150224	20-SEP-2020	56695	3	4	14	14	3962	275	6.9	1	23	15	0	11	genes and taxonomy		
+MT421960.1	Metschnikowia orientalis	150224	20-SEP-2020	47030	3	4	14	14	3962	272	6.9	1	23	15	0	10	genes and taxonomy		
+NC_050842.1	Metschnikowia orientalis	150224	03-APR-2023	56695	3	4	14	14	3962	275	6.9	1	23	15	0	11	genes and taxonomy	MT421959	still table 3
+NC_050339.1	Metschnikowia proteae	1150643	03-APR-2023	121495	3	4	14	14	3956	376	9.5	2	29	19	0	7	genes and taxonomy	MT442056	already changed to table 4 (15-APR-2025)
+EF599369.1	Metschnikowia pulcherrima	27326	15-MAY-2008	588	3	4	1	1	196	10	5.1	0	2	0	0	2	genes and taxonomy		
+EF599370.1	Metschnikowia reukaufii	27327	15-MAY-2008	588	3	4	1	1	196	18	9.2	0	3	1	0	0	genes and taxonomy		
+MT433109.1	Metschnikowia santaceciliae	197674	04-AUG-2020	81062	3	4	14	14	3966	372	9.4	3	31	21	0	14	genes and taxonomy		
+MT433110.1	Metschnikowia santaceciliae	197674	04-AUG-2020	62160	3	4	14	14	3966	369	9.3	3	28	22	0	13	genes and taxonomy		
+NC_050379.1	Metschnikowia santaceciliae	197674	03-APR-2023	81062	3	4	14	14	3966	372	9.4	3	31	21	0	14	genes and taxonomy	MT433109	still table 3
+MT433107.1	Metschnikowia shivogae	353899	04-AUG-2020	81198	3	4	14	14	3968	367	9.2	2	31	23	0	5	genes and taxonomy		
+MT433108.1	Metschnikowia shivogae	353899	04-AUG-2020	77238	3	4	14	14	3968	371	9.3	3	32	24	0	4	genes and taxonomy		
+NC_050378.1	Metschnikowia shivogae	353899	03-APR-2023	81198	3	4	14	14	3968	367	9.2	2	31	23	0	5	genes and taxonomy	MT433107	still table 3
+MT447075.1	Metschnikowia similis	473037	20-SEP-2020	99200	3	4	14	14	3984	352	8.8	3	29	18	0	9	genes and taxonomy		
+MT447076.1	Metschnikowia similis	473037	20-SEP-2020	104926	3	4	14	14	3975	350	8.8	3	31	18	0	10	genes and taxonomy		
+NC_050845.1	Metschnikowia similis	473037	03-APR-2023	99200	3	4	14	14	3984	352	8.8	3	29	18	0	9	genes and taxonomy	MT447075	still table 3
+MT433118.1	Metschnikowia sp. 01-655c1	1807684	04-AUG-2020	81173	3	4	14	14	3965	369	9.3	3	31	20	0	11	genes and taxonomy		
+MT449695.1	Metschnikowia sp. 04-218.3	1807686	03-AUG-2020	93173	3	4	20	20	5202	517	9.9	3	39	27	0	9	genes and taxonomy		
+MT447081.1	Metschnikowia sp. 04-226.1	1807687	20-SEP-2020	60297	3	4	20	20	5256	490	9.3	4	32	23	0	12	genes and taxonomy		
+MT433102.1	Metschnikowia sp. 13-106.1	1807688	04-AUG-2020	105181	3	4	14	14	3969	364	9.2	2	28	16	0	10	genes and taxonomy		
+NC_050375.1	Metschnikowia sp. 13-106.1	1807688	03-APR-2023	105181	3	4	14	14	3969	364	9.2	2	28	16	0	10	genes and taxonomy	MT433102	still table 3
+MT433117.1	Metschnikowia sp. EBDM2Y3	1150644	04-AUG-2020	52064	3	4	14	14	3975	303	7.6	1	24	14	0	4	genes and taxonomy		
+EU344058.1	Metschnikowia torresii	45599	30-APR-2018	585	3	4	1	1	195	5	2.6	0	1	0	0	0	genes and taxonomy		
+MT421954.1	Metschnikowia torresii	45599	20-SEP-2020	48347	3	4	14	14	3971	394	9.9	3	28	24	0	3	genes and taxonomy		
+NC_050839.1	Metschnikowia torresii	45599	03-APR-2023	48347	3	4	14	14	3971	394	9.9	3	28	24	0	3	genes and taxonomy	MT421954	still table 3
+EF599375.1	Meyerozyma caribbica	66948	15-MAY-2008	586	3	4	1	1	195	18	9.2	1	2	0	0	1	genes and taxonomy		
+EF599374.1	Meyerozyma carpophila	374178	15-MAY-2008	588	3	4	1	1	196	18	9.2	1	2	0	0	1	genes and taxonomy		
+EF599376.1	Meyerozyma carpophila	374178	15-MAY-2008	588	3	4	1	1	196	18	9.2	1	2	0	0	1	genes and taxonomy		
+EF599372.1	Meyerozyma guilliermondii	4929	15-MAY-2008	588	3	4	1	1	196	19	9.7	1	2	0	0	1	genes and taxonomy		
+EF599373.1	Meyerozyma guilliermondii	4929	15-MAY-2008	588	3	4	1	1	196	19	9.7	1	2	0	0	1	genes and taxonomy		
+DQ443110.1	Middelhovenomyces petrohuensis	45576	26-JUL-2016	617	3	4	1	1	205	13	6.3	0	1	0	0	0	genes and taxonomy		
+DQ443111.1	Middelhovenomyces tepae	45597	26-JUL-2016	621	3	4	1	1	207	12	5.8	0	2	0	0	0	genes and taxonomy		
+EU344064.1	Millerozyma acaciae	28986	30-APR-2018	581	3	4	1	1	194	15	7.7	0	2	1	0	0	genes and taxonomy		
+EF599381.1	Millerozyma farinosa	4920	15-MAY-2008	587	3	4	1	1	195	7	3.6	0	1	1	0	2	genes and taxonomy		
+EF599382.1	Millerozyma farinosa	4920	15-MAY-2008	509	3	4	1	1	170	7	4.1	0	1	1	0	2	genes and taxonomy		
+FN356025.1	Millerozyma farinosa	4920	24-JUL-2016	39107	3	4	25	25	10326	946	9.2	6	86	31	0	52	genes and taxonomy		
+FN552809.1	Millerozyma farinosa	4920	24-JUL-2012	617	3	4	1	1	197	7	3.6	0	1	1	0	2	genes and taxonomy		
+FN555413.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	11	6.9	0	2	1	0	1	genes and taxonomy		
+FN555414.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	11	6.9	0	2	1	0	1	genes and taxonomy		
+FN555415.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	10	6.2	0	1	1	0	1	genes and taxonomy		
+FN555416.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	0	0	1	genes and taxonomy		
+FN555417.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	1	0	1	genes and taxonomy		
+FN555418.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	1	0	1	genes and taxonomy		
+FN555419.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	1	0	1	genes and taxonomy		
+FN555420.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	1	0	1	genes and taxonomy		
+FN555421.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	1	0	1	genes and taxonomy		
+FN555422.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	1	0	1	genes and taxonomy		
+FN555423.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	1	0	1	genes and taxonomy		
+FN555424.1	Millerozyma farinosa	4920	18-JUL-2012	483	3	4	1	1	160	7	4.4	0	1	1	0	1	genes and taxonomy		
+FN870377.1	Millerozyma farinosa	4920	25-JUL-2016	32065	3	4	18	18	6176	461	7.5	0	36	22	0	3	genes and taxonomy		
+FR668039.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668040.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668041.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668042.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668043.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668044.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668045.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668046.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668047.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668048.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668049.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668050.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668051.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+FR668052.1	Millerozyma farinosa	4920	18-JUL-2012	541	3	4	1	1	180	7	3.9	0	1	1	0	2	genes and taxonomy		
+HE575433.1	Millerozyma farinosa	4920	15-MAY-2012	499	3	4	1	1	166	7	4.2	0	1	0	0	2	genes and taxonomy		
+HE575435.1	Millerozyma farinosa	4920	15-MAY-2012	694	3	4	1	1	203	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575436.1	Millerozyma farinosa	4920	15-MAY-2012	609	3	4	1	1	202	18	8.9	0	1	0	0	0	genes and taxonomy		
+HE575437.1	Millerozyma farinosa	4920	15-MAY-2012	654	3	4	1	1	202	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575438.1	Millerozyma farinosa	4920	15-MAY-2012	654	3	4	1	1	202	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575439.1	Millerozyma farinosa	4920	15-MAY-2012	609	3	4	1	1	202	18	8.9	0	1	0	0	0	genes and taxonomy		
+HE575440.1	Millerozyma farinosa	4920	25-SEP-2014	654	3	4	1	1	202	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575441.1	Millerozyma farinosa	4920	15-MAY-2012	609	3	4	1	1	202	18	8.9	0	1	0	0	0	genes and taxonomy		
+HE575442.1	Millerozyma farinosa	4920	15-MAY-2012	609	3	4	1	1	202	18	8.9	0	1	0	0	0	genes and taxonomy		
+HE575443.1	Millerozyma farinosa	4920	15-MAY-2012	694	3	4	1	1	203	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575444.1	Millerozyma farinosa	4920	15-MAY-2012	694	3	4	1	1	203	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575445.1	Millerozyma farinosa	4920	15-MAY-2012	694	3	4	1	1	203	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575446.1	Millerozyma farinosa	4920	15-MAY-2012	654	3	4	1	1	202	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575447.1	Millerozyma farinosa	4920	15-MAY-2012	654	3	4	1	1	202	19	9.4	0	1	0	0	0	genes and taxonomy		
+HE575448.1	Millerozyma farinosa	4920	15-MAY-2012	677	3	4	1	1	202	18	8.9	0	1	0	0	0	genes and taxonomy		
+HE575449.1	Millerozyma farinosa	4920	15-MAY-2012	633	3	4	1	1	199	19	9.5	0	1	0	0	0	genes and taxonomy		
+HE575450.1	Millerozyma farinosa	4920	15-MAY-2012	652	3	4	1	1	202	18	8.9	0	1	0	0	0	genes and taxonomy		
+HE575451.1	Millerozyma farinosa	4920	15-MAY-2012	609	3	4	1	1	202	18	8.9	0	2	0	0	0	genes and taxonomy		
+HE575452.1	Millerozyma farinosa	4920	15-MAY-2012	609	3	4	1	1	202	18	8.9	0	2	0	0	0	genes and taxonomy		
+HE575453.1	Millerozyma farinosa	4920	15-MAY-2012	609	3	4	1	1	202	18	8.9	0	2	0	0	0	genes and taxonomy		
+HE575454.1	Millerozyma farinosa	4920	15-MAY-2012	652	3	4	1	1	202	19	9.4	0	2	0	0	0	genes and taxonomy		
+HE575455.1	Millerozyma farinosa	4920	15-MAY-2012	640	3	4	1	1	202	16	7.9	0	1	1	0	0	genes and taxonomy		
+HE575456.1	Millerozyma farinosa	4920	15-MAY-2012	643	3	4	1	1	203	24	11.8	0	1	0	0	0	genes and taxonomy		
+HE575458.1	Millerozyma farinosa	4920	15-MAY-2012	598	3	4	1	1	199	21	10.6	0	1	0	0	0	genes and taxonomy		
+NC_013255.1	Millerozyma farinosa	4920	03-APR-2023	39107	3	4	25	25	10326	946	9.2	6	86	31	0	52	genes and taxonomy	FN356025	still table 3
+FN552808.1	Millerozyma pseudofarinosa	676211	19-MAY-2016	483	3	4	1	1	160	7	4.4	0	0	0	0	2	genes and taxonomy		
+FR668053.1	Millerozyma sp. SM-2010a	866752	18-JUL-2012	543	3	4	1	1	181	7	3.9	0	1	1	0	2	genes and taxonomy		
+EU344037.1	Nakazawaea ernobii	1538178	30-APR-2018	585	3	4	1	1	195	14	7.2	0	3	0	0	1	genes and taxonomy		
+EF599390.1	Nakazawaea holstii	36025	15-MAY-2008	567	3	4	1	1	189	16	8.5	0	3	0	0	2	genes and taxonomy		
+EU344032.1	Nothofagozyma chilensis	45538	30-APR-2018	578	3	4	1	1	193	18	9.3	0	2	1	0	1	genes and taxonomy		
+JAHLVG010000022.1	Ogataea parapolymorpha	1005962	13-JUL-2021	13777	3	4	2	2	176	3	1.7	0	0	0	0	1	genes and taxonomy		
+JAHLVH010000048.1	Ogataea parapolymorpha	1005962	13-JUL-2021	5603	3	4	1	1	100	2	2.0	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVH010000056.1	Ogataea parapolymorpha	1005962	13-JUL-2021	3173	3	4	1	1	76	1	1.3	0	0	0	0	1	genes and taxonomy		
+JAHLVH010000057.1	Ogataea parapolymorpha	1005962	13-JUL-2021	2929	3	4	1	1	73	4	5.5	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVI010000024.1	Ogataea parapolymorpha	1005962	13-JUL-2021	19552	3	4	2	2	176	3	1.7	0	0	0	0	1	genes and taxonomy		
+HQ616673.1	Ogataea polymorpha	460523	25-JUL-2016	41719	3	4	19	19	6644	386	5.8	0	4	11	0	23	genes and taxonomy		
+JAHLVJ010000023.1	Ogataea polymorpha	460523	13-JUL-2021	18981	3	4	2	2	180	5	2.8	0	0	0	0	1	genes and taxonomy		
+JAHLVJ010000027.1	Ogataea polymorpha	460523	13-JUL-2021	7959	3	4	1	1	106	2	1.9	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVK010000031.1	Ogataea polymorpha	460523	13-JUL-2021	3982	3	4	1	1	100	3	3.0	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVL010000023.1	Ogataea polymorpha	460523	13-JUL-2021	9419	3	4	2	2	176	4	2.3	0	0	0	0	1	genes and taxonomy		
+JAHLVM010000026.1	Ogataea polymorpha	460523	13-JUL-2021	6937	3	4	2	2	176	4	2.3	0	0	0	0	1	genes and taxonomy		
+JAHLVM010000040.1	Ogataea polymorpha	460523	13-JUL-2021	1671	3	4	1	1	106	2	1.9	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVN010000024.1	Ogataea polymorpha	460523	13-JUL-2021	13059	3	4	2	2	176	4	2.3	0	0	0	0	1	genes and taxonomy		
+JAHLVN010000025.1	Ogataea polymorpha	460523	13-JUL-2021	11556	3	4	1	1	106	2	1.9	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVN010000028.1	Ogataea polymorpha	460523	13-JUL-2021	5811	3	4	1	1	134	2	1.5	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVO010000021.1	Ogataea polymorpha	460523	13-JUL-2021	20746	3	4	2	2	176	4	2.3	0	0	0	0	1	genes and taxonomy		
+JAHLVP010000033.1	Ogataea polymorpha	460523	13-JUL-2021	2323	3	4	1	1	76	1	1.3	0	0	0	0	1	genes and taxonomy		
+JAHLVQ010000024.1	Ogataea polymorpha	460523	13-JUL-2021	10929	3	4	1	1	106	2	1.9	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVQ010000032.1	Ogataea polymorpha	460523	13-JUL-2021	3515	3	4	1	1	76	1	1.3	0	0	0	0	1	genes and taxonomy		
+JAHLVQ010000042.1	Ogataea polymorpha	460523	13-JUL-2021	1597	3	4	1	1	100	3	3.0	0	0	0	0	0	taxonomy, and genes of the same species		
+JAHLVR010000019.1	Ogataea polymorpha	460523	13-JUL-2021	19959	3	4	2	2	176	4	2.3	0	0	0	0	1	genes and taxonomy		
+JAHLVS010000021.1	Ogataea polymorpha	460523	13-JUL-2021	55345	3	4	4	4	416	9	2.2	0	0	0	0	1	genes and taxonomy		
+JAHLVT010000022.1	Ogataea polymorpha	460523	13-JUL-2021	22150	3	4	2	2	176	4	2.3	0	0	0	0	1	genes and taxonomy		
+JAHLVT010000023.1	Ogataea polymorpha	460523	13-JUL-2021	18805	3	4	1	1	106	2	1.9	0	0	0	0	0	taxonomy, and genes of the same species		
+NC_014805.1	Ogataea polymorpha	460523	03-APR-2023	41719	3	4	19	19	6644	386	5.8	0	4	11	0	23	genes and taxonomy	HQ616673	still table 3
+AF131204.1	Pachysolen tannophilus	4918	27-MAY-1999	747	3	4	1	1	248	20	8.1	0	3	0	0	0	genes and taxonomy		
+EF599391.1	Pichia fermentans	53655	15-MAY-2008	563	3	4	1	1	187	24	12.8	1	2	1	0	0	genes and taxonomy		
+EF599394.1	Pichia inconspicua	52247	15-MAY-2008	588	3	4	1	1	196	25	12.8	1	3	1	0	0	genes and taxonomy		
+AB044923.1	Pichia kudriavzevii	4909	19-JAN-2012	396	3	4	1	1	132	12	9.1	0	1	3	0	0	genes and taxonomy		
+AB044924.1	Pichia kudriavzevii	4909	19-JAN-2012	396	3	4	1	1	132	12	9.1	0	1	3	0	0	genes and taxonomy		
+AB044925.1	Pichia kudriavzevii	4909	19-JAN-2012	396	3	4	1	1	132	12	9.1	0	1	3	0	0	genes and taxonomy		
+CP028778.1	Pichia kudriavzevii	4909	15-JUN-2018	51340	3	4	15	14	4854	521	10.7	1	34	20	0	4	genes and taxonomy		
+EF599392.1	Pichia membranifaciens	4926	15-MAY-2008	588	3	4	1	1	196	23	11.7	1	3	1	0	0	genes and taxonomy		
+EF599393.1	Pichia membranifaciens	4926	15-MAY-2008	588	3	4	1	1	196	23	11.7	1	3	1	0	0	genes and taxonomy		
+EF599363.1	Pichia norvegensis	4921	15-MAY-2008	588	3	4	1	1	196	6	3.1	0	1	0	0	0	genes and taxonomy		
+EU344056.1	Pichia sorboxylosa	49334	30-APR-2018	585	3	4	1	1	195	25	12.8	1	3	0	0	0	genes and taxonomy		
+EF599380.1	Priceomyces carsonii	28549	15-MAY-2008	587	3	4	1	1	195	4	2.1	0	1	0	0	0	genes and taxonomy		
+EU344038.1	Priceomyces fermenticarens	45549	30-APR-2018	585	3	4	1	1	195	5	2.6	0	0	1	0	2	genes and taxonomy		
+NC_084443.1	Saccharomycopsis fibuligera	4944	07-DEC-2023	57302	3	3	38	38	13422	914	6.8	0	13	13	0	17	genes only	OR664026	still table 3
+OR664026.1	Saccharomycopsis fibuligera	4944	16-DEC-2024	57302	3	3	38	38	13422	914	6.8	0	13	13	0	17	genes only		
+EU344067.1	Saturnispora zaruensis	58635	30-APR-2018	582	3	4	1	1	194	6	3.1	0	1	0	0	0	genes and taxonomy		
+EU344070.1	Scheffersomyces coipomensis	1788519	30-APR-2018	582	3	4	1	1	194	9	4.6	0	1	0	0	0	genes and taxonomy		
+EU344036.1	Scheffersomyces ergatensis	1072095	30-APR-2018	581	3	4	1	1	194	13	6.7	0	2	0	0	0	genes and taxonomy		
+EF599389.1	Scheffersomyces segobiensis	45512	15-MAY-2008	588	3	4	1	1	196	8	4.1	0	1	0	0	0	genes and taxonomy		
+EF599358.1	Scheffersomyces shehatae	45589	15-MAY-2008	588	3	4	1	1	196	11	5.6	0	2	1	0	0	genes and taxonomy		
+EF599388.1	Scheffersomyces stipitis	4924	15-MAY-2008	588	3	4	1	1	196	7	3.6	0	1	0	0	0	genes and taxonomy		
+EU344059.1	Schwanniomyces capriottii	27295	30-APR-2018	585	3	4	1	1	195	15	7.7	0	3	0	0	0	genes and taxonomy		
+EF599379.1	Schwanniomyces etchellsii	28550	15-MAY-2008	588	3	4	1	1	196	13	6.6	0	2	1	0	0	genes and taxonomy		
+AY128649.1	Schwanniomyces occidentalis	27300	24-JUL-2016	938	3	4	2	2	312	38	12.2	0	0	2	0	0	taxonomy, and genes of the same species		
+AY221755.1	Schwanniomyces occidentalis	27300	25-JUL-2016	1353	3	4	3	3	424	45	10.6	0	1	2	0	2	genes and taxonomy		
+AJ586335.1	Schwanniomyces vanrijiae var. vanrijiae	45615	26-JUL-2016	501	3	4	1	1	167	4	2.4	0	1	0	0	0	genes and taxonomy		
+EU344060.1	Schwanniomyces yamadae	27306	30-APR-2018	585	3	4	1	1	195	9	4.6	0	1	0	0	0	genes and taxonomy		
+EU344054.1	Soucietia sequanensis	45588	30-APR-2018	585	3	4	1	1	195	7	3.6	0	2	0	0	0	genes and taxonomy		
+JX136866.1	Spencermartinsiella europaea	933994	22-JUL-2012	534	3	4	1	1	178	23	12.9	0	1	1	0	0	genes and taxonomy		
+OR459833.1	Spencermartinsiella sp.	2025996	08-OCT-2023	534	3	4	1	1	178	25	14.0	0	1	1	0	0	genes and taxonomy		
+OR636400.1	Spencermartinsiella sp.	2025996	30-OCT-2023	534	3	4	1	1	178	25	14.0	0	1	1	0	0	genes and taxonomy		
+DQ443043.1	Sporopachydermia cereana	54093	26-JUL-2016	505	3	4	1	1	168	15	8.9	0	1	1	0	0	genes and taxonomy		
+DQ443042.1	Sporopachydermia lactativora	45794	26-JUL-2016	475	3	4	1	1	158	19	12.0	0	1	1	0	1	genes and taxonomy		
+DQ443044.1	Sporopachydermia quercuum	54094	26-JUL-2016	506	3	4	1	1	168	18	10.7	0	1	1	0	0	genes and taxonomy		
+AY445918.1	Starmerella bacillaris	1247836	26-JUL-2016	23114	3	4	15	15	5596	413	7.4	3	33	23	0	0	genes and taxonomy		
+BTGC01000009.1	Starmerella bacillaris	1247836	29-DEC-2023	20227	3	4	5	5	736	35	4.8	1	2	2	0	0	genes and taxonomy		
+EU047747.1	Starmerella bacillaris	1247836	26-JUL-2016	2336	3	4	1	1	445	37	8.3	0	0	0	0	0	taxonomy, and genes of the same species		
+EU047748.1	Starmerella bacillaris	1247836	26-JUL-2016	2337	3	4	1	1	445	36	8.1	0	0	0	0	0	taxonomy, and genes of the same species		
+NC_005972.1	Starmerella bacillaris	1247836	03-APR-2023	23114	3	4	15	15	5596	413	7.4	3	33	23	0	0	genes and taxonomy	AY445918	still table 3
+DQ443051.1	Sugiyamaella americana	796026	10-JUL-2017	620	3	4	1	1	206	11	5.3	0	2	0	0	0	genes and taxonomy		
+DQ443065.1	Sugiyamaella boreocaroliniensis	377600	11-APR-2016	621	3	4	1	1	207	14	6.8	0	2	1	0	0	genes and taxonomy		
+DQ443053.1	Sugiyamaella castrensis	45535	26-JUL-2016	604	3	4	1	1	200	20	10.0	0	1	1	0	0	genes and taxonomy		
+DQ443061.1	Sugiyamaella chiloensis	410835	26-JUL-2016	621	3	4	1	1	207	18	8.7	0	3	0	0	0	genes and taxonomy		
+DQ443066.1	Sugiyamaella floridensis	377601	11-APR-2016	621	3	4	1	1	207	17	8.2	0	3	0	0	0	genes and taxonomy		
+DQ443057.1	Sugiyamaella grinbergsii	378058	11-APR-2016	523	3	4	1	1	174	10	5.7	0	1	0	0	0	genes and taxonomy		
+DQ443060.1	Sugiyamaella japonica	410836	11-APR-2016	613	3	4	1	1	204	14	6.9	0	1	0	0	0	genes and taxonomy		
+CP014499.1	Sugiyamaella lignohabitans	796027	05-OCT-2016	43869	3	4	7	7	1455	72	4.9	0	12	5	0	0	genes and taxonomy		
+DQ443056.1	Sugiyamaella lignohabitans	796027	11-APR-2016	614	3	4	1	1	204	15	7.4	0	3	0	0	0	genes and taxonomy		
+NC_031346.1	Sugiyamaella lignohabitans	796027	04-APR-2023	43869	3	4	7	7	1455	72	4.9	0	12	5	0	0	genes and taxonomy	CP014499	still table 3
+DQ443063.1	Sugiyamaella marilandica	377599	11-APR-2016	529	3	4	1	1	175	16	9.1	0	2	1	0	0	genes and taxonomy		
+DQ443055.1	Sugiyamaella marionensis	378056	11-APR-2016	618	3	4	1	1	206	18	8.7	1	4	0	0	0	genes and taxonomy		
+KU883279.1	Sugiyamaella mastotermitis	1857663	14-JUN-2016	1130	3	4	1	1	205	23	11.2	0	4	1	0	0	genes and taxonomy		
+DQ443059.1	Sugiyamaella neomexicana	378060	11-APR-2016	621	3	4	1	1	207	14	6.8	0	2	0	0	0	genes and taxonomy		
+DQ443054.1	Sugiyamaella novakii	279894	26-JUL-2016	621	3	4	1	1	207	10	4.8	0	3	0	0	0	genes and taxonomy		
+DQ443052.1	Sugiyamaella paludigena	45575	26-JUL-2016	615	3	4	1	1	205	19	9.3	0	1	1	0	0	genes and taxonomy		
+DQ443058.1	Sugiyamaella pinicola	378059	11-APR-2016	621	3	4	1	1	207	21	10.1	0	3	1	0	0	genes and taxonomy		
+DQ443062.1	Sugiyamaella smithiae	54095	26-JUL-2016	615	3	4	1	1	205	21	10.2	1	4	1	0	0	genes and taxonomy		
+DQ911439.1	Sugiyamaella smithiae	54095	14-JUL-2016	618	3	4	1	1	206	20	9.7	1	4	1	0	0	genes and taxonomy		
+DQ911437.1	Sugiyamaella sp. NRRL Y-17646	410831	14-JUL-2016	621	3	4	1	1	207	19	9.2	0	3	0	0	0	genes and taxonomy		
+DQ911438.1	Sugiyamaella sp. NRRL Y-27087	410833	14-JUL-2016	514	3	4	1	1	171	13	7.6	0	2	0	0	0	genes and taxonomy		
+DQ443064.1	Sugiyamaella valdiviana	45601	26-JUL-2016	621	3	4	1	1	207	16	7.7	0	3	0	0	0	genes and taxonomy		
+EU344019.1	Suhomyces canberraensis	147334	30-APR-2018	585	3	4	1	1	195	16	8.2	1	2	1	0	0	genes and taxonomy		
+EU344057.1	Suhomyces tanzawaensis	46583	30-APR-2018	585	3	4	1	1	195	10	5.1	0	2	1	0	0	genes and taxonomy		
+EF599371.1	Sungouiella intermedia	45354	15-MAY-2008	529	3	4	1	1	176	11	6.2	0	3	0	0	0	genes and taxonomy		
+EF599385.1	Sungouiella intermedia	45354	15-MAY-2008	527	3	4	1	1	175	11	6.3	0	3	0	0	0	genes and taxonomy		
+LT635763.1	Sungouiella intermedia	45354	25-NOV-2016	21871	3	4	3	2	302	13	4.3	0	0	0	0	0	taxonomy, and genes of the same species		
+LT635771.1	Sungouiella intermedia	45354	25-NOV-2016	22057	3	4	3	2	308	13	4.2	0	0	0	0	0	taxonomy, and genes of the same species		
+NC_032030.1	Sungouiella intermedia	45354	03-APR-2023	21871	3	4	3	2	302	13	4.3	0	0	0	0	0	taxonomy, and genes of the same species	LT635763	still table 3
+EF599356.1	Suzukiozyma candida	45582	15-MAY-2008	588	3	4	1	1	196	21	10.7	0	3	1	0	4	genes and taxonomy		
+EU344040.1	Suzukiozyma glaebosa	45554	30-APR-2018	585	3	4	1	1	195	11	5.6	0	2	1	0	0	genes and taxonomy		
+DQ443067.1	Tardiomyces blankii	45524	26-JUL-2016	623	3	4	1	1	207	23	11.1	0	4	1	0	0	genes and taxonomy		
+EU344030.1	Tardiomyces blankii	45524	30-APR-2018	591	3	4	1	1	197	21	10.7	0	3	1	0	0	genes and taxonomy		
+EU344045.1	Teunomyces kruisii	45561	30-APR-2018	585	3	4	1	1	195	12	6.2	0	1	1	0	0	genes and taxonomy		
+DQ443117.1	Tortispora caseinolytica	51930	26-JUL-2016	454	3	4	1	1	151	6	4.0	0	1	0	0	1	genes and taxonomy		
+DQ443113.1	Trigonopsis californica	378053	02-OCT-2015	450	3	4	1	1	150	10	6.7	0	2	1	0	0	genes and taxonomy		
+DQ443112.1	Trigonopsis cantarellii	45533	26-JUL-2016	465	3	4	1	1	155	6	3.9	0	1	1	0	1	genes and taxonomy		
+DQ443114.1	Trigonopsis variabilis	34364	26-JUL-2016	507	3	4	1	1	168	6	3.6	0	1	1	0	0	genes and taxonomy		
+X66593.1	Waltiozyma pijperi	599730	18-APR-2005	2011	3	4	2	2	415	14	3.4	0	0	0	0	4	genes and taxonomy		
+EU344068.1	Wickerhamia fluorescens	45790	30-APR-2018	585	3	4	1	1	195	5	2.6	0	2	0	0	1	genes and taxonomy		
+DQ443076.1	Wickerhamiella australiensis	75732	26-JUL-2016	620	3	4	1	1	206	12	5.8	0	2	0	0	0	genes and taxonomy		
+DQ443078.1	Wickerhamiella cacticola	75733	26-JUL-2016	613	3	4	1	1	203	14	6.9	0	1	0	0	0	genes and taxonomy		
+DQ443084.1	Wickerhamiella domercqiae	45788	26-JUL-2016	620	3	4	1	1	206	13	6.3	0	2	1	0	0	genes and taxonomy		
+DQ443085.1	Wickerhamiella domercqiae	45788	26-JUL-2016	627	3	4	1	1	209	14	6.7	0	2	1	0	0	genes and taxonomy		
+EU344069.1	Wickerhamiella domercqiae	45788	30-APR-2018	591	3	4	1	1	197	13	6.6	0	2	1	0	0	genes and taxonomy		
+DQ443083.1	Wickerhamiella galacta	45553	30-APR-2018	621	3	4	1	1	207	16	7.7	0	2	1	0	0	genes and taxonomy		
+EU344021.1	Wickerhamiella galacta	45553	30-APR-2018	585	3	4	1	1	195	16	8.2	0	2	1	0	0	genes and taxonomy		
+DQ443074.1	Wickerhamiella infanticola	1116880	26-JUL-2016	621	3	4	1	1	207	25	12.1	0	2	1	0	0	genes and taxonomy		
+DQ443075.1	Wickerhamiella lipophila	378041	26-JUL-2016	621	3	4	1	1	207	18	8.7	0	2	1	0	0	genes and taxonomy		
+DQ443082.1	Wickerhamiella pararugosa	49331	30-APR-2018	440	3	4	1	1	146	8	5.5	0	2	1	0	0	genes and taxonomy		
+DQ443073.1	Wickerhamiella sorbophila	45607	30-APR-2018	621	3	4	1	1	207	29	14.0	0	2	1	0	0	genes and taxonomy		
+DQ443072.1	Wickerhamiella spandovensis	49335	30-APR-2018	615	3	4	1	1	204	19	9.3	0	3	1	0	0	genes and taxonomy		
+DQ443080.1	Wickerhamiella vanderwaltii	49336	30-APR-2018	617	3	4	1	1	205	19	9.3	0	3	1	0	0	genes and taxonomy		
+DQ443086.1	Wickerhamiella versatilis	27304	27-JAN-2020	615	3	4	1	1	205	13	6.3	0	4	1	0	0	genes and taxonomy		
+EU344053.1	Wilhelminamyces savonicus	49333	30-APR-2018	585	3	4	1	1	195	18	9.2	1	1	0	0	2	genes and taxonomy		
+X73415.1	Williopsis suaveolens	907738	05-APR-1994	1450	3	4	1	1	247	5	2.0	0	0	0	0	0	taxonomy, and genes of the same species		
+X73416.1	Williopsis suaveolens	907738	05-APR-1994	1630	3	4	1	1	493	33	6.7	0	0	0	0	0	taxonomy, and genes of the same species		
+X77238.1	Williopsis suaveolens	907738	26-NOV-1996	2074	3	4	3	3	522	29	5.6	0	0	0	0	2	genes and taxonomy		
+EU344033.1	Yamadazyma diddensiae	45543	30-APR-2018	585	3	4	1	1	195	15	7.7	0	3	1	0	0	genes and taxonomy		
+EU344044.1	Yamadazyma insectorum	45560	30-APR-2018	585	3	4	1	1	195	18	9.2	0	3	1	0	0	genes and taxonomy		
+OX030781.1	Yamadazyma jaroonii	467808	09-JUN-2022	22155	3	4	14	14	3970	523	13.2	3	46	34	0	1	genes and taxonomy		
+EF599383.1	Yamadazyma mexicana	1276170	15-MAY-2008	581	3	4	1	1	194	18	9.3	1	3	1	0	0	genes and taxonomy		
+EF599384.1	Yamadazyma mexicana	1276170	15-MAY-2008	580	3	4	1	1	193	18	9.3	1	3	1	0	0	genes and taxonomy		
+EU344065.1	Yamadazyma nakazawae	45506	30-APR-2018	585	3	4	1	1	195	16	8.2	1	3	1	0	0	genes and taxonomy		
+EU344018.1	Yamadazyma scolyti	45511	30-APR-2018	585	3	4	1	1	195	17	8.7	1	3	1	0	1	genes and taxonomy		
+FR877633.1	Yarrowia alimentaria	479092	28-MAY-2012	35173	3	4	19	18	6566	472	7.2	1	12	15	0	8	genes and taxonomy		
+NC_016124.1	Yarrowia alimentaria	479092	03-APR-2023	35173	3	4	19	18	6566	472	7.2	1	12	15	0	8	genes and taxonomy	FR877633	still table 3
+FR877635.1	Yarrowia deformans	1608523	03-MAY-2012	40665	3	4	21	20	6743	519	7.7	1	7	11	0	22	genes and taxonomy		
+NC_016130.1	Yarrowia deformans	1608523	03-APR-2023	40665	3	4	21	20	6743	519	7.7	1	7	11	0	22	genes and taxonomy	FR877635	still table 3
+EU344017.1	Yarrowia galli	197054	30-APR-2018	585	3	4	1	1	195	12	6.2	1	1	1	0	0	taxonomy, and genes of the same species		
+FR877636.1	Yarrowia galli	197054	03-MAY-2012	48508	3	4	24	24	8882	706	7.9	2	13	9	0	25	genes and taxonomy		
+NC_016116.1	Yarrowia galli	197054	03-APR-2023	48508	3	4	24	24	8882	706	7.9	2	13	9	0	25	genes and taxonomy	FR877636	still table 3
+EF599350.1	Yarrowia lipolytica	4952	15-MAY-2008	585	3	4	1	1	195	9	4.6	0	1	2	0	0	genes and taxonomy		
+L15359.1	Yarrowia lipolytica	4952	26-JUL-2016	6629	3	4	3	2	379	17	4.5	0	0	0	0	0	taxonomy, and genes of the same species		
+FR877634.1	Yarrowia phangngaensis	444778	03-MAY-2012	28017	3	4	15	14	4523	358	7.9	3	17	11	0	6	genes and taxonomy		
+NC_016126.1	Yarrowia phangngaensis	444778	03-APR-2023	28017	3	4	15	14	4523	358	7.9	3	17	11	0	6	genes and taxonomy	FR877634	still table 3
+LC091399.1	Zygoascus biomembranicola	1667297	09-APR-2020	622	3	4	1	1	207	17	8.2	0	0	0	0	4	genes and taxonomy		
+DQ911440.1	Zygoascus bituminiphila	1912491	14-JUL-2016	440	3	4	1	1	146	15	10.3	0	0	1	0	3	genes and taxonomy		
+DQ443047.1	Zygoascus hellenicus	5621	26-JUL-2016	409	3	4	1	1	135	15	11.1	1	1	1	0	1	genes and taxonomy		
+DQ443048.1	Zygoascus hellenicus	5621	26-JUL-2016	518	3	4	1	1	172	20	11.6	1	1	1	0	1	genes and taxonomy		
+DQ443045.1	Zygoascus polysorbophilus	1912490	26-JUL-2016	621	3	4	1	1	207	14	6.8	0	0	0	0	3	genes and taxonomy		
+LC091398.1	Zygoascus polysorbophilus	1912490	09-APR-2020	616	3	4	1	1	205	14	6.8	0	0	0	0	3	genes and taxonomy		
+OZ004261.1	[Candida] anglica	148631	09-MAR-2024	34910	3	4	17	17	5855	523	8.9	0	53	26	0	5	genes and taxonomy		
+OZ004262.1	[Candida] anglica	148631	09-MAR-2024	35992	3	4	20	20	7536	679	9.0	1	66	32	0	6	genes and taxonomy		
+OZ004263.1	[Candida] anglica	148631	09-MAR-2024	34829	3	4	17	17	5846	537	9.2	0	48	23	0	4	genes and taxonomy		
+OZ004264.1	[Candida] anglica	148631	09-MAR-2024	34551	3	4	17	17	5846	537	9.2	0	48	23	0	4	genes and taxonomy		
+MT433111.1	[Candida] ipomoeae	1807681	04-AUG-2020	77864	3	4	14	14	3969	370	9.3	3	28	24	0	12	genes and taxonomy		
+MT433112.1	[Candida] ipomoeae	1807681	04-AUG-2020	67552	3	4	14	14	3970	374	9.4	3	33	21	0	12	genes and taxonomy		
+MT433113.1	[Candida] ipomoeae	1807681	04-AUG-2020	76936	3	4	14	14	3965	371	9.4	3	32	21	0	12	genes and taxonomy		
+NC_050380.1	[Candida] ipomoeae	1807681	03-APR-2023	77864	3	4	14	14	3969	370	9.3	3	28	24	0	12	genes and taxonomy	MT433111	still table 3
+HE575434.1	[Candida] sp. CBS 2607	1069231	15-MAY-2012	488	3	3	1	1	162	11	6.8	0	2	1	0	1	genes only		
+HE575457.1	[Candida] sp. CBS 2607	1069231	15-MAY-2012	609	3	3	1	1	202	23	11.4	0	1	0	0	0	genes only		

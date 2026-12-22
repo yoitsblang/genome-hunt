@@ -1,0 +1,4 @@
+refseq	organism	conserved_Trp_sites	unexpected_codon	sites_with_it	TGA_there	TGG_there	TGA_anywhere_in_genes	sister	sister_TGA_there	sister_TGG_there
+NC_061212	Leptobotia hengyangensis	41	TGT	37	0	3	4	Leptobotia rubrilabris	38	3
+NC_033967	Ninox strenua	39	AGT	32	0	4	0	Ninox scutulata	36	3
+NC_039399	Linguatula serrata	37	TGT	24	0	9	4	Armillifer grandis	34	3

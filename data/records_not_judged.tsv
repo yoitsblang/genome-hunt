@@ -1,0 +1,17 @@
+accession	organism	taxid	last_update	length	table_in_record	table_in_NCBI_taxonomy	proteins	proteins_changed	residues	wrong_residues	percent_wrong	ATA_at_Met	ATA_at_Ile	ATA_at_Leu	CTN_at_Thr	CTN_at_Leu	evidence
+KT832774.1	Diutina neorugosa	1714406	12-APR-2016	423	3	4	1	1	141	1	0.7	0	0	0	0	0	taxonomy only
+KT832775.1	Diutina neorugosa	1714406	12-APR-2016	423	3	4	1	1	141	1	0.7	0	0	0	0	0	taxonomy only
+EU344043.1	Limtongella incommunis	49327	30-APR-2018	509	3	4	1	1	170	3	1.8	0	0	0	0	0	taxonomy only
+AJ698116.1	Lodderomyces metapsilosis	273372	26-JUL-2016	389	3	4	1	1	129	3	2.3	0	0	0	0	0	taxonomy only
+Y11606.2	Pichia kluyveri	36015	25-APR-2013	7174	3	4	2	2	2110	161	7.6	0	0	0	0	0	taxonomy only
+EU344034.1	Saturnispora diversa	5489	30-APR-2018	585	3	4	1	1	195	4	2.1	0	0	0	0	0	taxonomy only
+AF119053.1	Starmerella apicola	29830	26-JUL-2016	166	3	4	1	1	55	5	9.1	1	0	1	1	0	taxonomy only
+DQ443115.1	Trigonopsis vinaria	45603	26-JUL-2016	515	3	4	1	1	171	7	4.1	0	0	1	0	0	taxonomy only
+DQ443081.1	Wickerhamiella azyma	5488	30-APR-2018	617	3	4	1	1	205	2	1.0	0	0	0	0	0	taxonomy only
+DQ443079.1	Wickerhamiella drosophilae	75730	30-APR-2018	616	3	4	1	1	205	6	2.9	0	0	1	0	0	taxonomy only
+DQ443077.1	Wickerhamiella occidentalis	75734	26-JUL-2016	611	3	4	1	1	203	8	3.9	0	0	0	0	0	taxonomy only
+DQ443046.1	Zygoascus meyerae	374461	26-JUL-2016	524	3	4	1	1	174	17	9.8	1	1	1	0	0	taxonomy only
+EU344047.1	[Candida] mesenterica	45568	30-APR-2018	585	3	4	1	1	195	4	2.1	0	0	1	0	0	taxonomy only
+EU344048.1	[Candida] mesenterica	45568	30-APR-2018	585	3	4	1	1	195	4	2.1	0	0	1	0	0	taxonomy only
+EU344051.1	[Candida] santamariae var. membranifaciens	45584	30-APR-2018	581	3	4	1	1	194	19	9.8	1	1	1	0	0	taxonomy only
+EU344052.1	[Candida] santamariae var. santamariae	45585	30-APR-2018	585	3	4	1	1	195	19	9.7	1	1	1	0	0	taxonomy only
