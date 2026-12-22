@@ -20,7 +20,9 @@ Specialists already knew these species use code 4. The new part is the list, the
 
 ## 2. AAG appears to mean methionine in one order of fungi
 
-In every genetic code NCBI lists, AAG means lysine. In the mitochondria of six genera of Rhizophydiales fungi it sits at 95 conserved methionine positions and no conserved lysine positions. It also falls at 71 other conserved positions, listed in the paper. A seventh genus agrees on thinner data.
+In every genetic code NCBI lists, AAG means lysine. In the mitochondria of six genera of Rhizophydiales fungi it sits at 105 conserved methionine positions and no conserved lysine positions. It also falls at 77 other conserved positions. A seventh genus agrees on thinner data.
+
+**We were not the first to see this.** Shulgina and Eddy ([2023](https://doi.org/10.1093/bioinformatics/btac802)) reported it in one chytrid genome and asked for confirmation. An earlier version of this page missed that. What is added here is the wider set of species, two further tests, and a [prediction published before the data were opened](predictions/2026-12-22_PSC023.md), which [held by a small margin](predictions/2026-12-22_PSC023_result.md).
 
 **Confidence: good on the pattern, unproven on the cause.** Nobody has measured the proteins, and we could not find the tRNA responsible.
 
@@ -42,6 +44,7 @@ In the amoeba *Nuclearia simplex* (NC_020369), CTG sits at 7 conserved methionin
 - `data/` tables and corrected sequences
 - `figures/` the figure
 - `code/` the scripts, as run. Set the paths before using them.
+- `predictions/` predictions made before looking, and how they came out
 - `reports/` the correction notes written for NCBI and UniProt
 
 The genomes come from public NCBI, ENA and DDBJ records, and the protein data from PRIDE. All were made by other research groups. Please cite their accessions.

@@ -1,0 +1,16 @@
+genomes in file 10 ['Terramyces_JEL0728', 'Boothiomyces_JEL0838', 'Globomyces_JEL0801', 'Boothiomyces_PLAUS21', 'Kappamyces_JEL0680', 'Kappamyces_JEL0829', 'Polyrhizophydium', 'Homolaphlyctis', 'Parvularia_AMOEBA', 'Boothiomyces_JEL0866']
+Rhizophydiales, 6 genomes, 3686 positions; codon use AAG 266 AAA 359 ATG 300
+  AAG | ATG(M) 12.0 [216, chance 18]  TAG(*) 1.0 [8, chance 8]  AAT(N) 0.3 [17, chance 49]  AAA(K) 0.1 [2, chance 21]  GAG(E) 0.0 [0, chance 0]  CAG(Q) 0.0 [0, chance 0]
+  AAA | AGA(R) 3.0 [55, chance 18]  CAA(Q) 1.2 [19, chance 16]  AAT(N) 1.0 [67, chance 68]  GAA(E) 0.5 [17, chance 32]  AAC(N) 0.3 [1, chance 3]  ATA(I) 0.2 [11, chance 61]
+  ATG | AAG(K) 12.0 [216, chance 18]  ATC(I) 0.9 [7, chance 8]  ATA(I) 0.6 [33, chance 52]  ATT(I) 0.6 [53, chance 92]  TTG(L) 0.0 [0, chance 1]  GTG(V) 0.0 [0, chance 1]
+  GAA | GAG(E) 29.3 [12, chance 0]  GAC(D) 5.5 [3, chance 1]  CAA(Q) 1.6 [28, chance 17]  GAT(D) 1.3 [46, chance 34]  AAA(K) 0.5 [17, chance 32]  GGA(G) 0.1 [3, chance 21]
+  CAA | CAT(H) 2.0 [25, chance 13]  GAA(E) 1.6 [28, chance 17]  AAA(K) 1.2 [19, chance 16]  TAA(*) 0.0 [0, chance 0]  CTA(L) 0.0 [0, chance 1]  CGA(R) 0.0 [0, chance 0]
+  ATA | ATT(I) 3.7 [904, chance 245]  ATC(I) 3.5 [71, chance 20]  GTA(V) 1.2 [85, chance 69]  CTA(L) 1.1 [4, chance 4]  TTA(L) 0.8 [374, chance 444]  ATG(M) 0.6 [33, chance 52]
+  TGA | TTA(L) 0.0 [0, chance 0]  TGT(C) 0.0 [0, chance 0]  TGG(W) 0.0 [0, chance 0]  TGC(C) 0.0 [0, chance 0]  TCA(S) 0.0 [0, chance 0]  TAA(*) 0.0 [0, chance 0]
+  TAG | AAG(K) 1.0 [8, chance 8]  TAT(Y) 0.2 [5, chance 28]  TTG(L) 0.0 [0, chance 0]  TGG(W) 0.0 [0, chance 9]  TCG(S) 0.0 [0, chance 0]  TAC(Y) 0.0 [0, chance 2]
+other genomes in the file: ['Polyrhizophydium', 'Homolaphlyctis', 'Parvularia_AMOEBA', 'Boothiomyces_JEL0866']
+comparison genomes, 3801 positions
+  AAG | AAA(K) 7.6 [1, chance 0]  ATG(M) 6.9 [1, chance 0]  TAG(*) 0.0 [0, chance 0]  GAG(E) 0.0 [0, chance 0]  CAG(Q) 0.0 [0, chance 0]  AGG(R) 0.0 [0, chance 0]
+  AAA | AAG(K) 7.6 [1, chance 0]  CAA(Q) 3.4 [11, chance 3]  AGA(R) 2.3 [5, chance 2]  AAT(N) 1.0 [6, chance 6]  GAA(E) 0.9 [4, chance 4]  ATA(I) 0.7 [6, chance 9]
+  ATG | AAG(K) 6.9 [1, chance 0]  GTG(V) 2.1 [3, chance 1]  ATT(I) 1.3 [19, chance 14]  ATC(I) 1.1 [2, chance 2]  ATA(I) 1.1 [13, chance 12]  TTG(L) 0.6 [1, chance 2]
+300 resamples: ATG is the top neighbour in 300 | ATG/AAA ratio, 95% range 33 to 606
