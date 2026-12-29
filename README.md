@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Four findings about mitochondrial genetic codes, with the data and code behind them.
+Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, and one about chloroplast genomes that belong to two plants or to the wrong one. The data and code are here.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -50,6 +50,16 @@ The biology was published in 2006 (arthropods) and 2015 (comb jelly). The new pa
 
 [Read the note](paper/4_arthropods_and_comb_jellies_have_no_code_table.md) · [Every genome](data/arthropod_agg_genomes.tsv) · [Corrected proteins](data/arthropod_corrected_proteins.faa) · [Comb jellies](data/comb_jelly_records.tsv)
 
+## 5. 23 official chloroplast genomes are stitched from two plants, and 51 are the wrong plant
+
+Among the 15,212 reference chloroplast genomes, the Shasta daisy's is one fifth hollyhock, the mayapple's is a quarter oak, and ashwagandha's is that of the Jerusalem cherry. For 18 of the 23 stitched species there are 55 other genomes, and none has the foreign piece. 16 of the 51 wrong names were listed before by others.
+
+**Confidence: high** that the records are wrong. How the mix-ups happened is not known.
+
+[Read the page](chloroplasts/README.md) · [Stitched genomes](chloroplasts/data/stitched.csv) · [Wrong plants](chloroplasts/data/wrong_plant.csv)
+
+![One genome, two flowers](chloroplasts/figures/two_flowers.png)
+
 ## Three single records to fix
 
 - NC_086717 (*Allocreadium lobatum*) and NC_086718 (*Creptotrematina aguirrepequenoi*) are flukes on table 5. Their genes fit table 9, which NCBI's taxonomy already lists for their family. The entries for these two species say 5.
@@ -70,11 +80,12 @@ This is still one genome and 15 codons, with no protein or RNA evidence. We foun
 
 ## What we checked and found nothing new in
 
-15,222 chloroplast genomes. 99.97% of confident codon calls match the standard code, and the exceptions we followed up were already published or were RNA editing or noise. One of them, TGA read as tryptophan in the green alga *Jenufa minuta*, was reported by Turmel and others in [2020](https://doi.org/10.1080/23802359.2020.1749165). The deposited proteins already have it right.
+The genetic code in 15,222 chloroplast genomes. 99.97% of confident codon calls match the standard code, and the exceptions we followed up were already published or were RNA editing or noise. One of them, TGA read as tryptophan in the green alga *Jenufa minuta*, was reported by Turmel and others in [2020](https://doi.org/10.1080/23802359.2020.1749165). The deposited proteins already have it right.
 
 ## Folders
 
 - `paper/` the four write-ups
+- `chloroplasts/` finding 5, with its own data, figures and code
 - `data/` tables and corrected sequences
 - `figures/` the figure
 - `code/` the scripts, as run. Set the paths before using them. `blind_reads.py` is kept exactly as it was for the published prediction; `blind_reads_v2.py` is the later version.

@@ -1,0 +1,76 @@
+refseq,labelled,piece_start,letters_tested,hit,hit_accession,identity_pct,covered_pct
+NC_046827.1,Leucanthemum maximum,54577,1200,Alcea rugosa,PX521069,100.0,100
+NC_046827.1,Leucanthemum maximum,54577,1200,Alcea rosea,ON641339,100.0,100
+NC_046827.1,Leucanthemum maximum,54577,1200,Alcea rosea,PX694267,100.0,100
+NC_037903.1,Podophyllum peltatum,134001,1200,Quercus variabilis,PP894767,100.0,100
+NC_037903.1,Podophyllum peltatum,134001,1200,Quercus chenii,PP888266,100.0,100
+NC_037903.1,Podophyllum peltatum,134001,1200,Lithocarpus konishii,PQ276665,100.0,100
+NC_037903.1,Podophyllum peltatum,89001,1200,Quercus variabilis,PP894767,100.0,100
+NC_037903.1,Podophyllum peltatum,89001,1200,Quercus chenii,PP888266,100.0,100
+NC_037903.1,Podophyllum peltatum,89001,1200,Lithocarpus konishii,PQ276665,100.0,100
+NC_069066.1,Roridula gorgonias,114468,1200,Grubbia tomentosa,MN380707,100.0,100
+NC_069066.1,Roridula gorgonias,114468,1200,Grubbia tomentosa,NC_044844,100.0,100
+NC_069066.1,Roridula gorgonias,114468,1200,Grubbia rosmarinifolia,NC_044845,99.25,100
+NC_084257.1,Utricularia aurea,14419,1200,Arabidopsis suecica,LT161985,100.0,100
+NC_084257.1,Utricularia aurea,14419,1200,Arabidopsis thaliana,OZ204937,100.0,100
+NC_084257.1,Utricularia aurea,14419,1200,Arabidopsis thaliana,LR881471,100.0,100
+NC_040935.1,Simmondsia chinensis,109731,1200,Bupleurum chinense,OQ621981,100.0,100
+NC_040935.1,Simmondsia chinensis,109731,1200,Bupleurum sichuanense,OQ460234,100.0,100
+NC_040935.1,Simmondsia chinensis,109731,1200,Bupleurum smithii var. parvifolium,OR778871,100.0,100
+NC_024560.1,Paris verticillata,35501,1200,Lilium formosanum,NC_042398,98.33,100
+NC_024560.1,Paris verticillata,35501,1200,Lilium hansonii,NC_027674,98.33,100
+NC_024560.1,Paris verticillata,35501,1200,Lilium hansonii,MT261163,98.33,100
+NC_041279.1,Limonium tenellum,105592,1200,Hanguana malayana,NC_029962,98.67,100
+NC_041279.1,Limonium tenellum,105592,1200,Hanguana malayana,EF422990,98.67,100
+NC_041279.1,Limonium tenellum,105592,1200,Hanguana malayana,AY007654,98.67,100
+NC_042719.1,Laguncularia racemosa,4346,1200,Psidium guajava,KY635879,100.0,100
+NC_042719.1,Laguncularia racemosa,4346,1200,Psidium guajava,PX309538,100.0,100
+NC_042719.1,Laguncularia racemosa,4346,1200,Psidium guajava,PP920098,100.0,100
+NC_024560.1,Paris verticillata,124017,1200,Lilium hansonii,NC_027674,100.0,100
+NC_024560.1,Paris verticillata,124017,1200,Lilium hansonii,MT261163,100.0,100
+NC_024560.1,Paris verticillata,124017,1200,Lilium sp. KHK-2014,NC_027679,100.0,100
+NC_028349.1,Ostrya rehderiana,33949,1200,Eutrema salsugineum,NC_028170,100.0,100
+NC_028349.1,Ostrya rehderiana,33949,1200,Eutrema halophilum,NC_029378,99.92,100
+NC_028349.1,Ostrya rehderiana,33949,1200,Eutrema botschantzevii,NC_029379,99.92,100
+NC_034295.1,Ostrya trichocarpa,33412,1200,Juglans sigillata,OR026932,100.0,100
+NC_034295.1,Ostrya trichocarpa,33412,1200,Juglans regia,OR026794,100.0,100
+NC_034295.1,Ostrya trichocarpa,33412,1200,Juglans regia,NC_028617,100.0,100
+NC_046854.1,Pedicularis oederi,118133,1200,Rubus eucalyptus,NC_057620,94.19,100
+NC_046854.1,Pedicularis oederi,118133,1200,Rubus simplex,PQ411311,94.11,100
+NC_046854.1,Pedicularis oederi,118133,1200,Spiraea chinensis,OR513055,91.4,100
+NC_032721.1,Ulmus pumila,23109,1200,Cucumis melo var. cantalupo,MF536703,100.0,100
+NC_032721.1,Ulmus pumila,23109,1200,Cucumis melo var. cantalupo,MF536704,100.0,100
+NC_032721.1,Ulmus pumila,23109,1200,Cucumis melo,OR643674,100.0,100
+NC_053700.1,Sigesbeckia orientalis,53089,1200,Persicaria chinensis,PX501764,100.0,100
+NC_053700.1,Sigesbeckia orientalis,53089,1200,[Polygonum] chinense var. procumbens,NC_068871,100.0,100
+NC_053700.1,Sigesbeckia orientalis,53089,1200,Persicaria chinensis,OK661146,99.92,100
+NC_053375.1,Salvia cavaleriei,96586,1200,Draba incana,OY755219,100.0,100
+NC_053375.1,Salvia cavaleriei,96586,1200,Draba incana,NC_049627,100.0,100
+NC_053375.1,Salvia cavaleriei,96586,1200,Draba oreades,NC_037760,100.0,100
+NC_045041.1,Euphrasia regelii,110607,1200,Rheum tanguticum,MZ958816,100.0,100
+NC_045041.1,Euphrasia regelii,110607,1200,Rheum palmatum,OP756321,100.0,100
+NC_045041.1,Euphrasia regelii,110607,1200,Rheum webbianum,EU840381,100.0,100
+NC_034910.1,Carpinus tientaiensis,52902,1072,Juglans sigillata,OR026932,99.25,100
+NC_034910.1,Carpinus tientaiensis,52902,1072,Juglans regia,MN397929,99.25,100
+NC_034910.1,Carpinus tientaiensis,52902,1072,Juglans regia,MN397926,99.25,100
+NC_012224.1,Jatropha curcas,77,892,Gossypium arboreum,NC_016712,99.33,100
+NC_012224.1,Jatropha curcas,77,892,Gossypium herbaceum subsp. africanum,NC_016692,99.33,100
+NC_012224.1,Jatropha curcas,77,892,Gossypium thurberi,NC_015204,99.33,100
+NC_049025.1,Tripladenia cunninghamii,51869,794,Trillium tschonoskii,MF614015,99.87,100
+NC_049025.1,Tripladenia cunninghamii,51869,794,Trillium tschonoskii,MN125577,99.87,100
+NC_049025.1,Tripladenia cunninghamii,51869,794,Trillium camschatcense,NC_046451,99.75,100
+NC_060552.1,Gentiana rubicunda,19002,780,Parnassia tenella,NC_060783,97.47,100
+NC_060552.1,Gentiana rubicunda,19002,780,Parnassia degeensis,NC_065703,97.35,100
+NC_060552.1,Gentiana rubicunda,19002,780,Parnassia tenella,MZ508348,97.35,100
+NC_060408.1,Silphium perfoliatum,54470,724,Celosia argentea,NC_041294,99.86,100
+NC_060408.1,Silphium perfoliatum,54470,724,Celosia argentea,MZ636551,99.86,100
+NC_060408.1,Silphium perfoliatum,54470,724,Celosia cristata,NC_045887,99.86,100
+NC_028429.1,Polygonatum cyrtonema,56671,702,Lilium formosanum,NC_042398,100.0,100
+NC_028429.1,Polygonatum cyrtonema,56671,702,Lilium longiflorum,KC968977,100.0,100
+NC_028429.1,Polygonatum cyrtonema,56671,702,Lilium longiflorum,OR413693,100.0,100
+NC_031445.1,Abeliophyllum distichum,18348,680,Nicotiana tabacum,OQ473888,99.71,100
+NC_031445.1,Abeliophyllum distichum,18348,680,Nicotiana tabacum,AP019623,99.71,100
+NC_031445.1,Abeliophyllum distichum,18348,680,Nicotiana tabacum,MZ707522,99.71,100
+NC_080315.1,Populus mainlingensis,82721,536,Triticum carthlicum,PQ632093,99.44,100
+NC_080315.1,Populus mainlingensis,82721,536,Triticum timopheevii subsp. timopheevii,PQ625804,99.44,100
+NC_080315.1,Populus mainlingensis,82721,536,Triticum aestivum,MW889056,99.44,100

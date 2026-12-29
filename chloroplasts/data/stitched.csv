@@ -1,0 +1,26 @@
+refseq,genbank,labelled,common_name,genome_length,piece_start,piece_end,piece_length,piece_matches,piece_matches_common,piece_identity_pct,nearest_relative,relative_inside_pct,relative_left_pct,relative_right_pct,independent_genomes_same_species,highest_identity_of_piece_in_them_pct
+NC_046827.1,MN518843,Leucanthemum maximum,Shasta daisy,151865,54577,84000,29424,Alcea rosea,hollyhock,100.0,Leucanthemum virgatum,72.2,100,100,0,
+NC_037903.1,MG593052,Podophyllum peltatum,mayapple,156956,134001,155000,21000,Quercus turbinella,oak,99.8,,,,,2,93.4
+NC_037903.1,MG593052,Podophyllum peltatum,mayapple,156956,89001,109500,20500,Quercus turbinella,oak,99.8,Dysosma aurantiocaulis,92.2,96,80,2,93.4
+NC_069066.1,ON149871,Roridula gorgonias,"Roridula, a sticky bush",154578,114468,131329,16862,Grubbia tomentosa,"Grubbia, a South African shrub",99.9,Stewartia malacodendron,89.8,73,99,1,71.4
+NC_084257.1,OR619941,Utricularia aurea,golden bladderwort,150602,14419,27495,13077,Arabidopsis suecica,thale cress,99.9,Utricularia minor,70.7,81,89,1,72.3
+NC_040935.1,MK397898,Simmondsia chinensis,jojoba,151737,109731,117530,7800,Bupleurum smithii,hare's ear,99.7,Rhabdodendron amazonicum,63.1,98,75,2,75.3
+NC_024560.1,KJ433485,Paris verticillata,"Paris verticillata, a woodland herb",157379,35501,43000,7500,Lilium sp. KHK-2014,lily,99.0,,,,,2,91.6
+NC_041279.1,MK397871,Limonium tenellum,sea lavender,150515,105592,112985,7394,Hanguana malayana,"Hanguana, a tropical herb",99.2,Limonium bicolor,50.0,100,99,1,53.0
+NC_042719.1,MH551145,Laguncularia racemosa,white mangrove,158311,4346,11365,7020,Psidium guajava,guava,100.0,Lumnitzera racemosa,63.8,92,99,7,72.3
+NC_024560.1,KJ433485,Paris verticillata,"Paris verticillata, a woodland herb",157379,124017,129826,5810,Lilium sp. KHK-2014,lily,99.8,Paris incompleta,59.9,100,96,2,63.5
+NC_028349.1,KT454094,Ostrya rehderiana,Rehder's hop-hornbeam,159347,33949,37976,4028,Eutrema salsugineum,"Eutrema, a mustard relative",100.0,Ostrya chinensis,97.0,100,98,5,96.6
+NC_034295.1,KY088271,Ostrya trichocarpa,hop-hornbeam,159122,33412,36077,2666,Juglans sigillata,walnut,100.0,Ostrya chinensis,40.4,97,100,7,40.5
+NC_046854.1,MH703580,Pedicularis oederi,Oeder's lousewort,153139,118133,120759,2627,Rosa lucidissima,rose family,96.2,Pedicularis lachnoglossa,72.8,98,84,1,13.7
+NC_032721.1,KY244086,Ulmus pumila,Siberian elm,159082,23109,24804,1696,Cucumis melo,melon,99.9,Ulmus macrocarpa,85.5,100,100,4,86.6
+NC_053700.1,MN240004,Sigesbeckia orientalis,St Paul's wort,151821,53089,54737,1649,[Polygonum] chinense var. procumbens,Chinese knotweed,99.7,Guizotia abyssinica,79.8,100,99,0,
+NC_053375.1,MT634139,Salvia cavaleriei,"Salvia cavaleriei, a sage",151432,96586,98207,1622,Draba incana,whitlow-grass,99.8,Salvia yunnanensis,82.7,100,97,4,83.9
+NC_045041.1,MK070895,Euphrasia regelii,eyebright,153026,110607,111890,1284,Rheum tanguticum,rhubarb,99.8,Lathraea squamaria,62.3,90,74,0,
+NC_034910.1,KY117036,Carpinus tientaiensis,Tiantai hornbeam,160104,52902,53973,1072,Juglans sigillata x Juglans regia,walnut,99.4,Carpinus putoensis,86.0,100,100,0,
+NC_012224.1,FJ695500,Jatropha curcas,physic nut,163856,77,969,893,Gossypium arboreum,cotton,99.7,Vernicia fordii,76.0,0,97,1,77.8
+NC_049025.1,MT261174,Tripladenia cunninghamii,bush lily,155652,51869,52663,795,Trillium camschatcense,Trillium,99.8,Gloriosa superba,87.2,94,99,0,
+NC_060552.1,OK500138,Gentiana rubicunda,gentian,129658,19002,19781,780,Parnassia deqenensis,grass of Parnassus,95.8,Gentiana haynaldii,35.3,98,99,1,0.0
+NC_060408.1,MN445187,Silphium perfoliatum,cup plant,151924,54470,55194,725,Celosia cristata,cockscomb,100.0,Silphium integrifolium,88.0,100,100,1,88.0
+NC_028429.1,KT630835,Polygonatum cyrtonema,Solomon's seal,153503,56671,57372,702,Lilium formosanum,Easter lily,100.0,Polygonatum x desoulavyi,26.8,100,87,8,29.2
+NC_031445.1,KT274029,Abeliophyllum distichum,white forsythia,155982,18348,19027,680,Nicotiana tabacum,tobacco,99.7,Forsythia mira,90.8,100,99,6,90.8
+NC_080315.1,OQ791207,Populus mainlingensis,Mainling poplar,155868,82721,83256,536,Triticum turgidum,wheat,100.0,Populus wilsonii,90.0,97,100,1,90.0

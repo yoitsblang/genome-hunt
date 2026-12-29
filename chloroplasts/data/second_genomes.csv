@@ -1,0 +1,59 @@
+refseq,species,piece_start,piece_end,piece_identity_to_donor_pct,other_genome,title,length,piece_identity_pct,neighbouring_500_letters_identity_pct
+NC_084257.1,Utricularia aurea,14419,27495,99.9,OK187458.1,"Utricularia aurea voucher CP25840 chloroplast,",150898,72.3,100.0
+NC_042719.1,Laguncularia racemosa,4346,11365,100.0,PZ667711.1,Laguncularia racemosa isolate lgm_111 chloropl,160671,72.3,100.0
+NC_042719.1,Laguncularia racemosa,4346,11365,100.0,OR582423.1,"Laguncularia racemosa chloroplast, complete ge",160671,72.3,100.0
+NC_042719.1,Laguncularia racemosa,4346,11365,100.0,MK674458.1,UNVERIFIED: Laguncularia racemosa chloroplast ,160677,72.3,100.0
+NC_042719.1,Laguncularia racemosa,4346,11365,100.0,MK656959.1,UNVERIFIED: Laguncularia racemosa isolate LRQM,160671,69.6,100.0
+NC_042719.1,Laguncularia racemosa,4346,11365,100.0,MK637052.1,"Laguncularia racemosa chloroplast, complete ge",160829,72.3,100.0
+NC_042719.1,Laguncularia racemosa,4346,11365,100.0,MK656960.1,Laguncularia racemosa isolate LGBH01 chloropla,160672,72.3,100.0
+NC_042719.1,Laguncularia racemosa,4346,11365,100.0,MK726017.1,"Laguncularia racemosa chloroplast, complete ge",160378,67.2,94.6
+NC_041279.1,Limonium tenellum,105592,112985,99.2,PQ824630.1,"Limonium tenellum chloroplast, complete genome",154936,53.0,100.0
+NC_040935.1,Simmondsia chinensis,109731,117530,99.7,ON109389.1,UNVERIFIED: Simmondsia chinensis genomic seque,156496,35.5,99.8
+NC_040935.1,Simmondsia chinensis,109731,117530,99.7,MK397929.1,Simmondsia chinensis voucher Yi14353 (KUN) pla,153900,75.3,99.8
+NC_069066.1,Roridula gorgonias,114468,131329,99.9,PP273159.1,"Roridula gorgonias voucher sg001 plastid, comp",175274,71.4,99.8
+NC_024560.1,Paris verticillata,124017,129826,99.8,PP056269.1,Paris verticillata isolate ZSY0475 chloroplast,157481,63.5,100.0
+NC_024560.1,Paris verticillata,124017,129826,99.8,MH796669.1,"Paris verticillata chloroplast, complete genom",157946,59.9,100.0
+NC_024560.1,Paris verticillata,35501,43000,99.0,PP056269.1,Paris verticillata isolate ZSY0475 chloroplast,157481,91.6,94.8
+NC_024560.1,Paris verticillata,35501,43000,99.0,MH796669.1,"Paris verticillata chloroplast, complete genom",157946,91.6,94.8
+NC_037903.1,Podophyllum peltatum,98001,107000,99.2,PV192923.1,Podophyllum peltatum isolate ZY730 USA chlorop,155369,93.4,93.4
+NC_037903.1,Podophyllum peltatum,98001,107000,99.2,MH423071.1,"Podophyllum peltatum chloroplast, complete gen",156871,93.4,93.4
+NC_028429.1,Polygonatum cyrtonema,56671,57372,99.8,PP415533.1,"Polygonatum cyrtonema chloroplast, complete ge",155512,27.5,100.0
+NC_028429.1,Polygonatum cyrtonema,56671,57372,99.8,PP415532.1,"Polygonatum cyrtonema chloroplast, complete ge",155408,29.2,100.0
+NC_028429.1,Polygonatum cyrtonema,56671,57372,99.8,OR896662.1,Polygonatum cyrtonema voucher YN2023HJ486 chlo,155529,27.5,100.0
+NC_028429.1,Polygonatum cyrtonema,56671,57372,99.8,OR896661.1,Polygonatum cyrtonema voucher YN2023HJ485 chlo,155492,27.5,100.0
+NC_028429.1,Polygonatum cyrtonema,56671,57372,99.8,OR896660.1,Polygonatum cyrtonema voucher YN2023HJ484 chlo,155506,27.5,99.8
+NC_028429.1,Polygonatum cyrtonema,56671,57372,99.8,PV055064.1,Polygonatum cyrtonema var. gutianshanicum isol,155630,27.5,100.0
+NC_028429.1,Polygonatum cyrtonema,56671,57372,99.8,PV055063.1,Polygonatum cyrtonema var. gutianshanicum isol,155630,27.5,100.0
+NC_028429.1,Polygonatum cyrtonema,56671,57372,99.8,PV055053.1,Polygonatum cyrtonema var. gutianshanicum isol,155635,27.8,100.0
+NC_034295.1,Ostrya trichocarpa,33412,36077,100.0,MG662131.1,"Ostrya trichocarpa isolate Otr01 chloroplast, ",159204,33.2,97.6
+NC_034295.1,Ostrya trichocarpa,33412,36077,100.0,MG662130.1,"Ostrya trichocarpa isolate Otr03 chloroplast, ",159305,33.5,97.6
+NC_034295.1,Ostrya trichocarpa,33412,36077,100.0,MG662129.1,"Ostrya trichocarpa isolate Otr04 chloroplast, ",159306,33.5,97.6
+NC_034295.1,Ostrya trichocarpa,33412,36077,100.0,MG662128.1,"Ostrya trichocarpa isolate Otr07 chloroplast, ",159300,34.0,97.6
+NC_034295.1,Ostrya trichocarpa,33412,36077,100.0,MG662127.1,"Ostrya trichocarpa isolate Otr08 chloroplast, ",158918,40.5,100.0
+NC_034295.1,Ostrya trichocarpa,33412,36077,100.0,MG662126.1,"Ostrya trichocarpa isolate Otr11 chloroplast, ",158887,33.2,100.0
+NC_034295.1,Ostrya trichocarpa,33412,36077,100.0,MG662125.1,"Ostrya trichocarpa isolate Otr12 chloroplast, ",158888,33.2,100.0
+NC_028349.1,Ostrya rehderiana,35201,37976,100.0,MG662135.1,"Ostrya rehderiana isolate Ore01 chloroplast, c",159240,96.6,100.0
+NC_028349.1,Ostrya rehderiana,35201,37976,100.0,MG662134.1,"Ostrya rehderiana isolate Ore02 chloroplast, c",159223,96.6,100.0
+NC_028349.1,Ostrya rehderiana,35201,37976,100.0,MG662133.1,"Ostrya rehderiana isolate Ore03 chloroplast, c",159241,96.6,100.0
+NC_028349.1,Ostrya rehderiana,35201,37976,100.0,MG662132.1,"Ostrya rehderiana isolate Ore04 chloroplast, c",159242,96.6,100.0
+NC_028349.1,Ostrya rehderiana,35201,37976,100.0,MG584735.1,"Ostrya rehderiana chloroplast, complete genome",159107,96.4,69.4
+NC_032721.1,Ulmus pumila,23109,24804,98.4,PV718158.1,"Ulmus pumila cultivar Jinmi chloroplast, compl",159770,85.5,100.0
+NC_032721.1,Ulmus pumila,23109,24804,98.4,MW544029.1,Ulmus pumila cultivar Tenue voucher upczylmf20,159375,86.6,100.0
+NC_032721.1,Ulmus pumila,23109,24804,98.4,MT165942.1,"Ulmus pumila voucher BJ15 chloroplast, complet",159685,85.5,100.0
+NC_032721.1,Ulmus pumila,23109,24804,98.4,MW279236.1,"Ulmus pumila chloroplast, complete genome",159769,85.5,100.0
+NC_060408.1,Silphium perfoliatum,54470,55194,100.0,MT579994.1,UNVERIFIED: Silphium perfoliatum chloroplast s,151920,88.0,100.0
+NC_053375.1,Salvia cavaleriei,96586,98207,99.8,OR466673.1,Salvia cavaleriei var. simplicifolia chloropla,151428,82.7,100.0
+NC_053375.1,Salvia cavaleriei,96586,98207,99.8,OR466672.1,"Salvia cavaleriei chloroplast, complete genome",151389,83.9,100.0
+NC_053375.1,Salvia cavaleriei,96586,98207,99.8,PP933255.1,UNVERIFIED: Salvia cavaleriei var. simplicifol,151394,83.9,100.0
+NC_053375.1,Salvia cavaleriei,96586,98207,99.8,MZ618267.1,UNVERIFIED: Salvia cavaleriei chloroplast sequ,151522,82.7,100.0
+NC_031445.1,Abeliophyllum distichum,18348,19027,99.3,MW046216.1,UNVERIFIED: Abeliophyllum distichum voucher Ch,155999,90.8,100.0
+NC_031445.1,Abeliophyllum distichum,18348,19027,99.3,MW426545.1,Abeliophyllum distichum f. lilacinum chloropla,156015,90.8,100.0
+NC_031445.1,Abeliophyllum distichum,18348,19027,99.3,MN116559.1,"Abeliophyllum distichum chloroplast, complete ",156019,90.8,100.0
+NC_031445.1,Abeliophyllum distichum,18348,19027,99.3,MN127986.1,"Abeliophyllum distichum chloroplast, complete ",156008,90.8,100.0
+NC_031445.1,Abeliophyllum distichum,18348,19027,99.3,MK616470.1,"Abeliophyllum distichum chloroplast, complete ",156008,90.8,100.0
+NC_031445.1,Abeliophyllum distichum,18348,19027,99.3,MF407183.1,UNVERIFIED: Abeliophyllum distichum chloroplas,156009,90.8,100.0
+NC_080315.1,Populus mainlingensis,82721,83256,100.0,MW376794.1,Populus mainlingensis voucher 20110726-06 chlo,155963,90.0,100.0
+NC_034910.1,Carpinus tientaiensis,52902,53973,99.4,KY174338.1,"Carpinus tientaiensis chloroplast, complete ge",160104,100.0,100.0
+NC_012224.1,Jatropha curcas,77,969,98.7,MW023058.1,Jatropha curcas cultivar Nigroviensrugosus chl,170811,77.8,100.0
+NC_046854.1,Pedicularis oederi,118133,120759,96.2,MW770457.1,"Pedicularis oederi var. sinensis chloroplast, ",153770,13.7,99.4
+NC_060552.1,Gentiana rubicunda,19002,19781,95.8,ON365617.1,UNVERIFIED: Gentiana rubicunda chloroplast seq,128849,0.0,100.0
