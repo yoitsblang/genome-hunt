@@ -1,0 +1,90 @@
+record,same_sequence,name_in_genbank,family,group,dna_is,dna_family,dna_group,compared_with,cox1_differences_of_400,cytb_differences_of_400,share_of_other_animal,kind,reference_record,record_date,noted_before,papers_naming_the_number,on_our_page_of_29_dec
+MN952976.1,,Lactarius lactarius,Lactariidae,Actinopteri,Malakichthys wakiyae,Malakichthyidae,Actinopteri,PZ112811.1,3,1,1.0,whole,no,19-MAY-2020,,0,no
+NC_016672.1,JQ048935.1,Sillago sihama,Sillaginidae,Actinopteri,Caranx sexfasciatus,Carangidae,Actinopteri,OZ541184.1,,0,0.16,stitched,yes,03-APR-2023,,1,no
+PZ578608.1,,Oxyporhamphus similis,Hemiramphidae,Actinopteri,Cheilopogon intermedius,Exocoetidae,Actinopteri,OP035301.1,1,8,0.94,whole,no,07-JUL-2026,,0,no
+KX373635.1,,Carangoides equula,Carangidae,Actinopteri,Pristigenys niphonia,Priacanthidae,Actinopteri,NC_031424.1,0,2,0.89,whole,no,21-SEP-2016,,1,no
+OR482497.1,,Caranx hippos,Carangidae,Actinopteri,Psenes maculatus,Nomeidae,Actinopteri,QB080338.1,0,0,1.0,whole,no,15-SEP-2026,,0,no
+MZ547135.1,,Girella punctata,Girellidae,Actinopteri,Hapalogenys analis,Hapalogenyidae,Actinopteri,MT561534.1,0,0,1.0,whole,no,01-AUG-2022,,0,no
+KJ874429.1,,Carassius auratus,Cyprinidae,Actinopteri,Hypophthalmichthys molitrix,Xenocyprididae,Actinopteri,MF180232.1,6,,0.41,stitched,no,31-MAY-2015,,0,no
+KP407138.1,,Devario chrysotaeniatus,Danionidae,Actinopteri,Ctenopharyngodon idellus,Xenocyprididae,Actinopteri,NC_025590.1,1,3,0.86,whole,no,27-JUL-2016,,2,no
+NC_026122.1,KP115291.1,Devario laoensis,Danionidae,Actinopteri,Oreinus dulongensis,Cyprinidae,Actinopteri,NC_058201.1,8,,0.39,stitched,yes,03-APR-2023,,1,no
+NC_025297.1,KM077128.1,Metahomaloptera omeiensis,Balitoridae,Actinopteri,Vanmanenia pingchowensis,Gastromyzontidae,Actinopteri,NC_026213.1,0,,0.49,stitched,yes,03-APR-2023,,0,yes
+KT182474.1,,Pseudaspius leptocephalus,Leuciscidae,Actinopteri,Triplophysa tibetana,Nemacheilidae,Actinopteri,KM212178.1,0,0,1.0,whole,no,08-SEP-2015,,0,no
+KJ135626.1,,Pseudorasbora parva,Gobionidae,Actinopteri,Cyprinus carpio,Cyprinidae,Actinopteri,QB364179.1,,0,0.44,stitched,no,30-JUN-2014,,2,no
+KT267196.1,,Rhinichthys osculus,Leuciscidae,Actinopteri,Rhinogobio ventralis,Gobionidae,Actinopteri,NC_022720.1,5,,0.85,stitched,no,21-SEP-2015,,0,no
+KR091310.1,,Rhynchocypris lagowskii,Leuciscidae,Actinopteri,Microphysogobio anudarini,Gobionidae,Actinopteri,NC_086462.1,,1,0.29,stitched,no,17-MAY-2015,,2,no
+KT350611.1,,Squalidus gracilis,Gobionidae,Actinopteri,Nipponocypris koreanus,Xenocyprididae,Actinopteri,NC_025286.1,1,0,0.99,whole,no,12-OCT-2015,,0,no
+NC_024574.1,KJ641842.1,Xenophysogobio boulengeri,Gobionidae,Actinopteri,Glyptothorax sinensis,Sisoridae,Actinopteri,NC_024672.1,,8,0.24,stitched,yes,03-APR-2023,,0,no
+NC_058283.1,,Yunnanilus nigromaculatus,Nemacheilidae,Actinopteri,Acrossocheilus sp. LD-2022,Cyprinidae,Actinopteri,MW532081.1,0,0,1.0,whole,yes,03-APR-2023,,0,yes
+OZ558221.1,,Enchelyopus cimbrius,Gaidropsaridae,Actinopteri,Merlangius merlangus,Gadidae,Actinopteri,OZ555877.1,0,0,1.0,whole,no,16-SEP-2026,,0,no
+NC_052757.1,,Neogobius melanostomus,Gobiidae,Actinopteri,Schedophilus medusophagus,Centrolophidae,Actinopteri,QB059740.1,0,0,1.0,whole,yes,03-APR-2023,,0,yes
+NC_009459.2,EF192032.2,Parajulis poecilepterus,Labridae,Actinopteri,Oplegnathus fasciatus,Oplegnathidae,Actinopteri,NC_010968.1,,1,0.26,stitched,yes,03-APR-2023,,6,no
+MZ269266.1,,Hapalogenys analis,Hapalogenyidae,Actinopteri,Girella punctata,Girellidae,Actinopteri,NC_013137.1,0,3,1.0,whole,no,04-JUL-2022,,0,no
+AP012229.1,,Notolychnus valdiviae,Myctophidae,Actinopteri,Conocara nigrum,Alepocephalidae,Actinopteri,AP018413.1,,0,0.15,stitched,no,26-OCT-2018,,1,no
+NC_053709.1,,Dictyosoma burgeri,Stichaeidae,Actinopteri,Pholis fangi,Pholidae,Actinopteri,NC_029842.1,1,4,0.99,whole,yes,03-APR-2023,,0,yes
+NC_024108.1,KJ489014.1,Grammistes sexlineatus,Serranidae,Actinopteri,Lophius litulon,Lophiidae,Actinopteri,PP187730.1,0,,0.22,stitched,yes,03-APR-2023,,1,yes
+OZ555996.1,,Myoxocephalus scorpius,Cottidae,Actinopteri,Amphiprion clarkii,Pomacentridae,Actinopteri,OZ556038.1,0,0,1.0,whole,no,13-SEP-2026,,0,no
+PX119167.1,,Sebastes paucispinis,Sebastidae,Actinopteri,Ophiodon elongatus,Hexagrammidae,Actinopteri,PX740300.1,0,1,1.0,whole,no,18-AUG-2025,,0,no
+AP006024.1,,Trachinus draco,Trachinidae,Actinopteri,Parapercis sexfasciata,Pinguipedidae,Actinopteri,AP006816.1,0,,0.46,stitched,no,06-JAN-2018,,0,no
+CM105255.1,,Polymixia lowei,Polymixiidae,Actinopteri,Astronesthes trifibulatus,Stomiidae,Actinopteri,PZ743064.1,7,8,0.93,whole,no,10-FEB-2025,,0,no
+NC_082749.1,,Ariomma regulus,Ariommatidae,Actinopteri,Psenes maculatus,Nomeidae,Actinopteri,QB080338.1,0,0,1.0,whole,yes,04-OCT-2023,,0,yes
+OR546134.1,,Psenes maculatus,Nomeidae,Actinopteri,Astronesthes nigroides,Stomiidae,Actinopteri,NC_082986.1,0,0,1.0,whole,no,15-SEP-2026,,0,no
+NC_025665.1,,Seriolella porosa,Centrolophidae,Actinopteri,Piaractus mesopotamicus,Serrasalmidae,Actinopteri,NC_024940.1,0,0,0.91,whole,yes,03-APR-2023,,0,yes
+MW367090.1,,Cetopsis coecutiens,Cetopsidae,Actinopteri,Sturisomatichthys panamense,Loricariidae,Actinopteri,NC_045877.1,,0,0.51,stitched,no,30-JUN-2024,,0,no
+MW373533.1,,Netuma thalassina,Ariidae,Actinopteri,Acanthogobius hasta,Gobiidae,Actinopteri,MK253669.1,1,0,1.0,whole,no,24-NOV-2021,,0,no
+OZ556212.1,,Pangasianodon gigas,Pangasiidae,Actinopteri,Cephalopholis argus,Serranidae,Actinopteri,PZ574752.1,0,0,1.0,whole,no,13-SEP-2026,,0,no
+MF083116.1,,Phractocephalus hemioliopterus,Pimelodidae,Actinopteri,Hemibagrus wyckioides,Bagridae,Actinopteri,MN807278.1,1,2,0.97,whole,no,09-MAY-2018,,0,no
+AP012964.1,,Argyropelecus affinis,Sternoptychidae,Actinopteri,Conocara nigrum,Alepocephalidae,Actinopteri,AP018413.1,,1,0.12,stitched,no,05-MAR-2022,,1,no
+NC_068690.1,,Limnonectes khasianus,Dicroglossidae,Amphibia,Rana catesbeiana,Ranidae,Amphibia,NC_022696.1,,0,1.0,whole,yes,03-APR-2023,,0,yes
+OZ555990.1,,Ranoidea cyclorhynchus,Pelodryadidae,Amphibia,Trachinotus baillonii,Carangidae,Actinopteri,PZ310836.1,0,1,0.99,whole,no,13-SEP-2026,,0,no
+OZ256451.1,,Alopochen aegyptiaca,Anatidae,Aves,Fulica atra,Rallidae,Aves,KP313718.1,0,0,1.0,whole,no,04-NOV-2026,,0,no
+NC_029383.1,KT943749.1,Larus vegae,Laridae,Aves,Calonectris borealis,Procellariidae,Aves,OZ077850.1,7,,0.84,stitched,yes,03-APR-2023,Sangster & Luksenburg 2021,1,yes
+OZ502111.1,,Geokichla citrina,Turdidae,Aves,Gallinago delicata,Scolopacidae,Aves,PZ059886.1,0,0,0.97,whole,no,04-NOV-2026,,0,no
+NC_029703.1,KU246035.1,Motacilla lugens,Motacillidae,Aves,Cyanopica cyanus,Corvidae,Aves,KT934323.1,,2,0.54,stitched,yes,03-APR-2023,Sangster & Luksenburg 2021,3,no
+NC_029344.1,KT895996.1,Passer ammodendri,Passeridae,Aves,Emberiza godlewskii,Fringillidae,Aves,NC_073152.1,1,,0.62,stitched,yes,03-APR-2023,Sangster & Luksenburg 2021,3,yes
+NC_014341.1,HM535648.1,Pseudopodoces humilis,Paridae,Aves,Phoenicurus ochruros,Muscicapidae,Aves,PV606442.1,1,0,0.94,whole,yes,03-APR-2023,Sangster & Luksenburg 2021,2,yes
+OR757053.1,,Egretta garzetta,Ardeidae,Aves,Pycnonotus sinensis,Pycnonotidae,Aves,PQ510204.1,1,1,1.0,whole,no,25-AUG-2025,,0,no
+NC_028163.1,KT340631.1,Otus bakkamoena,Strigidae,Aves,Sternula albifrons,Laridae,Aves,NC_028176.1,0,,0.46,stitched,yes,03-APR-2023,Sangster & Luksenburg 2021,3,yes
+OZ513336.1,,Acanthocardia echinata,Cardiidae,Bivalvia,Macoma balthica,Tellinidae,Bivalvia,OZ511971.1,,0,1.0,whole,no,19-AUG-2026,,0,no
+OZ511140.1,,Macoma balthica,Tellinidae,Bivalvia,Acanthocardia echinata,Cardiidae,Bivalvia,OZ377330.1,5,,0.94,whole,no,16-AUG-2026,,0,no
+NC_023927.1,KC688270.1,Erpobdella octoculata,Erpobdellidae,Clitellata,Whitmania pigra,Haemopidae,Clitellata,CM084515.1,5,,0.89,stitched,yes,03-APR-2023,leech papers of 2016 and 2024,6,yes
+MN883538.1,,Florometra sp. BMK-2020,Antedonidae,Crinoidea,Decametra tigrina,Colobometridae,Crinoidea,PV742399.1,1,,1.0,whole,no,29-MAR-2020,,1,no
+MZ677220.1,,Polydesmus sp. GZCS-2019,Polydesmidae,Diplopoda,Oxidus gracilis,Paradoxosomatidae,Diplopoda,PX603245.2,2,,0.96,whole,no,06-MAR-2023,,2,no
+NC_023364.1,KF736848.1,Semisulcospira libertina,Semisulcospiridae,Gastropoda,Koreoleptoxis praenotata,Pleuroceridae,Gastropoda,OR522722.1,0,,0.94,whole,yes,03-APR-2023,snail paper of 2024,8,no
+MH198164.1,MG098232.1,Peristernia sulcata,Fasciolariidae,Gastropoda,Penion sulcatus,Buccinidae,Gastropoda,NC_037185.1,3,0,0.99,whole,no,28-JUL-2018,,0,no
+PX427735.1,,Anomala sp. T73439-1,Scarabaeidae,Insecta,Apphia rudorsuma,Cicadellidae,Insecta,PV748917.1,0,,0.97,whole,no,04-OCT-2025,,0,no
+JX313692.1,,Cheironitis sp. MJTNT-2012,Scarabaeidae,Insecta,Dorcus parallelipipedus,Lucanidae,Insecta,OY284485.1,,0,1.0,whole,no,20-MAR-2019,,0,no
+PX367311.1,,Chlorida,Cerambycidae,Insecta,Clorida rotundicauda,Squillidae,Malacostraca,PX130433.1,0,0,1.0,whole,no,20-SEP-2025,,0,no
+MT483672.1,,Limnius volckmari,Elmidae,Insecta,Leuctra hippopus,Leuctridae,Insecta,MT483625.1,0,0,0.99,whole,no,02-AUG-2020,,0,no
+JX220996.1,,Vesperus conicicollis,Cerambycidae,Insecta,Elminae sp. GENSP01,Elmidae,Insecta,JX412724.1,,2,0.99,whole,no,04-OCT-2013,,1,no
+MK941181.1,,Chionea crassipes,Limoniidae,Insecta,Neoneuromus orientalis,Corydalidae,Insecta,OL703109.1,0,1,1.0,whole,no,18-MAR-2020,,3,no
+OP556661.1,,Elephantomyia inulta,Limoniidae,Insecta,Euclimacia badia,Mantispidae,Insecta,NC_039773.1,,8,0.16,stitched,no,25-SEP-2023,,1,no
+NC_058310.1,MW580773.1,Hemipenthes hebeiensis,Bombyliidae,Insecta,Cryptocercus weixiensis,Cryptocercidae,Insecta,NC_059067.1,0,0,1.0,whole,yes,03-APR-2023,,0,yes
+OR039275.1,,Scathophaga stercoraria,Scathophagidae,Insecta,Oestromyia leporina,Oestridae,Insecta,OM135343.1,5,,0.85,stitched,no,28-JUN-2023,,2,no
+MH223674.1,,Anthocoris kerzhneri,Anthocoridae,Insecta,Acanthocoris scaber,Coreidae,Insecta,OQ199055.1,0,0,0.97,whole,no,01-MAY-2019,,2,no
+NC_071833.1,,Aphrophora memorabilis,Aphrophoridae,Insecta,Callitettix coomani,Cercopidae,Insecta,OP132374.1,0,0,1.0,whole,yes,03-APR-2023,,0,no
+OM372598.1,,Leptocorisa oratoria,Alydidae,Insecta,Nilaparvata lugens,Delphacidae,Insecta,OP476446.1,0,0,1.0,whole,no,05-SEP-2022,,1,no
+NC_012888.1,EU826088.1,Stictopleurus subviridis,Rhopalidae,Insecta,Saldula arsenjevi,Saldidae,Insecta,NC_012463.1,0,,0.35,stitched,yes,03-APR-2023,,10,no
+CM037087.1,,Aphelinus certus,Aphelinidae,Insecta,Aphis glycines,Aphididae,Insecta,BK012864.1,0,0,0.84,stitched,no,17-NOV-2021,,1,no
+OZ453040.1,,Ixodiphagus hookeri,Encyrtidae,Insecta,Hyalomma aegyptium,Ixodidae,Arachnida,PZ348195.1,0,1,1.0,whole,no,01-NOV-2026,,0,no
+OZ280978.1,,Ophion wuestneii,Ichneumonidae,Insecta,Calliteara pudibunda,Erebidae,Insecta,OZ277957.1,0,0,1.0,whole,no,04-NOV-2026,,0,no
+OZ588204.1,,Caloptilia stigmatella,Gracillariidae,Insecta,Acleris forsskaleana,Tortricidae,Insecta,OZ587266.1,0,0,1.0,whole,no,26-NOV-2026,,0,no
+MN715148.1,,Jankowskia athleta,Geometridae,Insecta,Lacanobia aliena,Noctuidae,Insecta,NC_046524.1,,0,0.9,stitched,no,10-JAN-2023,,0,no
+NC_046524.1,MT040605.1,Lacanobia aliena,Noctuidae,Insecta,Jankowskia athleta,Geometridae,Insecta,MN715148.1,1,,0.94,whole,yes,03-APR-2023,,1,no
+OZ321427.1,,Noctuidae sp. SAN22000473,Noctuidae,Insecta,Agonopterix alstromeriana,Depressariidae,Insecta,OZ318687.1,,0,1.0,whole,no,04-NOV-2026,,0,no
+MZ044412.1,,Papilio bianor,Papilionidae,Insecta,Minois dryas,Nymphalidae,Insecta,MZ153318.1,0,0,0.99,whole,no,22-JUN-2022,,0,no
+NC_064532.1,MW846304.1,Psimada quadripennis,Erebidae,Insecta,Paectes cristatrix,Euteliidae,Insecta,NC_064531.1,,0,0.93,whole,yes,15-APR-2023,,0,no
+MN094786.1,,Spodoptera frugiperda,Noctuidae,Insecta,Heliconius hecale,Nymphalidae,Insecta,NC_024744.1,4,,0.93,whole,no,22-APR-2020,,1,no
+NC_070292.1,MW939914.1,Targalla apicifascia,Euteliidae,Insecta,Mythimna unipuncta,Noctuidae,Insecta,NC_064392.1,0,1,1.0,whole,yes,03-APR-2023,,0,no
+OZ476468.1,,Uncinus obductella,Pyralidae,Insecta,Eupithecia icterata,Geometridae,Insecta,OZ475653.1,0,,1.0,whole,no,04-NOV-2026,,0,no
+OZ591542.1,,Ypsolopha parenthesella,Ypsolophidae,Insecta,Triodia sylvina,Hepialidae,Insecta,NC_040921.1,2,0,0.99,whole,no,03-DEC-2026,,0,no
+NC_041412.1,MH196878.1,Dasyhippus barbipes,Acrididae,Insecta,Musca domestica,Muscidae,Insecta,EU154477.1,0,0,1.0,whole,yes,03-APR-2023,,0,yes
+EU527334.1,,Gastrimargus marmoratus,Acrididae,Insecta,Mantis religiosa,Mantidae,Insecta,KX434836.1,0,,0.49,stitched,no,26-JUL-2016,,1,no
+MK903578.2,,Yunnanites coriacea,Pyrgomorphidae,Insecta,Locusta migratoria,Acrididae,Insecta,NC_011119.1,,4,0.29,stitched,no,13-OCT-2020,,0,no
+KX187003.1,,Metahemipsocus sp. YC-2017,Hemipsocidae,Insecta,Metylophorus sp. YC-2016,Psocidae,Insecta,KX171165.1,,0,0.28,stitched,no,31-MAY-2025,,0,no
+PX501463.1,,Aptinothrips rufus,Thripidae,Insecta,Spodoptera frugiperda,Noctuidae,Insecta,PZ179098.1,0,0,1.0,whole,no,18-NOV-2025,,0,no
+NC_043771.1,KX385012.1,Phryganopsyche latipennis,Phryganopsychidae,Insecta,Lepidostoma elongatum,Lepidostomatidae,Insecta,PV364374.1,,7,0.25,stitched,yes,03-APR-2023,,3,no
+PQ766463.1,,Moschus berezovskii,Moschidae,Mammalia,Arctonyx collaris,Mustelidae,Mammalia,MW900259.1,1,0,1.0,whole,no,13-JUL-2025,,0,no
+JN380205.1,,Cebus apella,Cebidae,Mammalia,Canis lupus,Canidae,Mammalia,PQ073370.1,0,,0.17,stitched,no,25-JUL-2016,,3,no
+CM063266.1,,Perognathus longimembris,Heteromyidae,Mammalia,Thomomys bottae,Geomyidae,Mammalia,CM045757.1,0,,1.0,whole,no,16-OCT-2023,,0,no
+OK623745.1,,Austrodecus sp. JZ-2022,Austrodecidae,Pycnogonida,Ammothea calmani,Ammotheidae,Pycnogonida,NC_068519.1,0,,0.7,stitched,no,06-NOV-2022,,0,no

@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, one about animal genomes filed under the wrong name, and one about DNA samples whose species number slipped in a spreadsheet. The data and code are here.
+Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, two about animal genomes filed under the wrong name, and one about DNA samples whose species number slipped in a spreadsheet. The data and code are here.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -79,6 +79,16 @@ A species number that is dragged down a spreadsheet counts up. In a list of 62.3
 [Read the page](slips/README.md) · [Every sample](slips/data/slipped_species_numbers.csv) · [The 606 names](slips/data/names_with_only_mislabelled_dna.csv)
 
 ![Eight labels and what the samples really are](slips/figures/labels.jpg)
+
+## 8. The goose that is a coot
+
+All 136,932 readable mitochondrial genomes of animals in GenBank were compared with each other. In 89 cases without any warning the DNA belongs to an animal of another family: an Egyptian goose is a coot, a reference grasshopper is a housefly, and a tick-killing wasp is its own tick. 30 of them are stitched from two animals, like a grasshopper that is half praying mantis. Seven were noted before by others, and ten more were already on our own page (finding 6).
+
+**Confidence: high.** In a test with names swapped in the computer, the same rule caught 99 percent.
+
+[Read the page](wrong_animals/README.md) · [All 89 cases](wrong_animals/data/wrong_animals.csv)
+
+![The name on the record, and what the DNA is](wrong_animals/figures/wrong_animals.jpg)
 
 ## Three single records to fix
 
