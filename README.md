@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, two about animal genomes filed under the wrong name, one about DNA samples whose species number slipped in a spreadsheet, one about a bacterium in the DNA of extinct animals, and one about the meals that are still inside genome files. The data and code are here.
+Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, two about animal genomes filed under the wrong name, one about DNA samples whose species number slipped in a spreadsheet, one about a bacterium in the DNA of extinct animals, one that rebuilds half of that bacterium's genome, and one about the meals that are still inside genome files. The data and code are here.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -109,6 +109,16 @@ Genome files still hold what the animal ate or carried. The file of a vampire sn
 [Read the page](last_meals/README.md) · [All 985 pairs](last_meals/data/animal_dna_in_other_animals_genomes.csv)
 
 ![Six genomes and the other animal found in them](last_meals/figures/last_meals.jpg)
+
+## 11. Half the genome of the bone bacterium, and what it turned out to be
+
+The bacterium of finding 9 was rebuilt from public DNA of old skeletons: 6.1 million letters out of a single subfossil horse bone, with 53 % of the genes every bacterium carries once and none of them twice. It is the same organism in a British mouth, in a steppe horse bone and inside the extinct duck (99.7 %, 95.5 %). It is a *Streptosporangium*, 80-90 % identical to all 27 named species of its family, but **97.5 % to a strain already grown in a laboratory** and left without a species name. So it is not new. And it carries **fewer** collagen-cutting genes than its soil relatives, so there is no sign that it is built to eat bone.
+
+**Confidence: high** on the genome and on the identification, and the two negative answers are the point.
+
+[Read the page](bone_genome/README.md) · [Genome pieces](bone_genome/data/bone_bacterium_contigs.fa.gz) · [Identity to known species](bone_genome/data/identity_to_known_species.csv)
+
+![The bone bacterium against every named species of its family](bone_genome/figures/identity.png)
 
 ## Three single records to fix
 

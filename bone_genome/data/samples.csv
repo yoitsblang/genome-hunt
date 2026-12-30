@@ -1,0 +1,58 @@
+sample,organism_of_the_record,study,country,share_of_genome_pieces_present
+SAMEA9533397,Equus caballus,PRJEB44430,,0.87
+SAMEA9533295,Equus caballus,PRJEB44430,,0.869
+SAMEA9533329,Equus caballus,PRJEB44430,,0.869
+SAMEA9533185,Equus caballus,PRJEB44430,,0.868
+SAMEA111482462,Equus caballus,PRJEB56773,,0.867
+SAMEA9533376,Equus caballus,PRJEB44430,,0.848
+SAMEA9533402,Equus caballus,PRJEB44430,,0.846
+SAMEA9533354,Equus caballus,PRJEB44430,,0.843
+SAMEA9533321,Equus caballus,PRJEB44430,,0.837
+SAMEA9533360,Equus caballus,PRJEB44430,,0.835
+SAMEA7010566,Homo sapiens,PRJEB36983,,0.826
+SAMEA7313231,human metagenome,PRJEB35426,,0.825
+SAMEA110468842,Homo sapiens,PRJEB54899,United Kingdom,0.823
+SAMEA111483696,Homo sapiens,PRJEB56776,,0.823
+SAMEA110468823,Homo sapiens,PRJEB54899,United Kingdom,0.778
+SAMN16674038,Treponema pallidum,PRJNA645054,,0.731
+SAMN07985539,Mycobacterium leprae,PRJNA417381,United Kingdom: Great Chesterford,0.705
+SAMEA9533322,Equus caballus,PRJEB44430,,0.674
+SAMEA5661368,Yersinia pestis,PRJEB29991,,0.641
+SAMEA5971625,Homo sapiens,PRJEB55583,Germany,0.616
+SAMEA10904705,Homo sapiens,PRJEB27822,Italy,0.506
+SAMEA5661384,Yersinia pestis,PRJEB29991,,0.446
+SAMEA9969338,Homo sapiens,PRJEB47715,Germany,0.431
+SAMEA7221910,Homo sapiens,PRJEB35855,,0.425
+SAMN08771163,human oral metagenome,PRJNA445215,Ireland,0.351
+SAMN02169231,Homo sapiens,PRJNA205039,"Mexico: Teposcolula Yucundaa, Oaxaca",0.348
+SAMEA5661366,Yersinia pestis,PRJEB29991,,0.328
+SAMEA9533254,Equus caballus,PRJEB44430,,0.255
+SAMEA9533410,Equus caballus,PRJEB44430,,0.253
+SAMEA112884893,Yersinia pestis,PRJEB61230,United Kingdom,0.249
+SAMEA9969342,Homo sapiens,PRJEB47715,Germany,0.144
+SAMN08771161,human oral metagenome,PRJNA445215,Ireland,0.134
+SAMEA5661385,Yersinia pestis,PRJEB29991,,0.038
+SAMEA9533328,Equus caballus,PRJEB44430,,0.024
+SAMEA111483697,Homo sapiens,PRJEB56776,,0.022
+SAMN02116710,fossil metagenome,PRJNA200950,,0.018
+SAMEA5661386,Yersinia pestis,PRJEB29991,,0.012
+SAMEA5661387,Yersinia pestis,PRJEB29991,,0.009
+SAMN08771146,human oral metagenome,PRJNA445215,Ireland,0.008
+SAMN20800916,Mycobacterium leprae,PRJNA721828,"Spain: Barcelona, Hospital of Sant Llatzer",0.006
+SAMN16674032,Treponema pallidum,PRJNA645054,,0.005
+SAMN08771151,human oral metagenome,PRJNA445215,Ireland,0.003
+SAMN16674191,Treponema pallidum,PRJNA645054,,0.002
+SAMD00391977,fossil metagenome,PRJDB8832,"Japan:Gunma, Ueno Village",0.001
+SAMEA5661367,Yersinia pestis,PRJEB29991,,0.001
+SAMEA13173605,Yersinia pestis,PRJEB51099,Ukraine,0.001
+SAMEA5661361,Yersinia pestis,PRJEB29991,,0.001
+SAMEA7221889,Homo sapiens,PRJEB35855,,0.001
+SAMN08771187,human oral metagenome,PRJNA445215,Ireland,0.001
+SAMEA13173617,Yersinia pestis,PRJEB51099,Germany,0.0
+SAMEA14300241,Salmonella enterica subsp. enterica,PRJEB52494,Greece,0.0
+SAMEA6651390,Homo sapiens,PRJEB37508,,0.0
+SAMEA7221890,Homo sapiens,PRJEB35855,,0.0
+SAMEA7221909,Homo sapiens,PRJEB35855,,0.0
+SAMN08771190,human oral metagenome,PRJNA445215,Ireland,0.0
+SAMN08771193,human oral metagenome,PRJNA445215,Ireland,0.0
+SAMN20800914,Mycobacterium leprae,PRJNA721828,"Spain: Barcelona, Hospital of Sant Llatzer",0.0

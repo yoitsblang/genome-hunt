@@ -1,0 +1,29 @@
+species,genome,regions_aligned,median_dna_identity_percent
+"Streptosporangium sp. NPDC006007 (grown, no species name)",GCF_040614315.1,495,97.5
+Streptosporangium roseum DSM 43021,GCF_000024865.1,19,89.9
+Streptosporangium heterodermiicola,GCF_051390675.1,131,88.4
+Streptosporangium album,GCF_014203795.1,77,88.3
+Streptosporangium oxazolinicum,GCF_039537505.1,113,88.0
+Streptosporangium becharense,GCF_014204985.1,17,87.8
+Streptosporangium lutulentum,GCF_030811455.1,21,87.6
+Streptosporangium saharense,GCF_014203715.1,119,87.4
+Streptosporangium nondiastaticum,GCF_039535295.1,71,87.3
+Streptosporangium longisporum,GCF_039534895.1,84,87.3
+Streptosporangium amethystogenes subsp. fukuiense,GCF_042665875.1,18,87.1
+Streptosporangium sandarakinum,GCF_050942225.1,15,86.9
+Planobispora rosea,GCF_014648175.1,119,86.7
+Planomonospora parontospora subsp. sphaerica,GCF_001653075.1,83,85.6
+Microbispora maris,GCF_039649665.1,52,84.4
+Microbispora cellulosiformans,GCF_008728085.1,62,84.3
+Sphaerisporangium siamense,GCF_014205275.1,8,84.2
+Sphaerisporangium rubeum,GCF_014207705.1,7,83.7
+Herbidospora solisilvae,GCF_009901565.1,41,83.5
+Sphaerisporangium krabiense,GCF_016863355.1,71,83.3
+Herbidospora daliensis,GCF_001570585.1,40,83.3
+Microbispora siamensis,GCF_016863095.1,62,83.1
+Microbispora hainanensis,GCF_006874475.1,58,83.0
+Herbidospora mongoliensis,GCF_001570545.1,53,82.0
+Microtetraspora malaysiensis,GCF_050947145.1,6,81.9
+Microbispora triticiradicis,GCF_005864065.1,49,81.2
+Thermopolyspora flexuosa,GCF_006716785.1,9,80.7
+Sphaerisporangium viridialbum,GCF_049674955.1,6,80.3
