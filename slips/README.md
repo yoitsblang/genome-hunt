@@ -48,7 +48,7 @@ The American archive (NCBI) runs a program called [STAT](https://www.ncbi.nlm.ni
 
 Some data arrive already aligned, which means sorted along a reference genome. For many of those, the report did not read the aligned pieces. It credited them to the species on the label.
 
-So [the report for run ERR3261294](https://trace.ncbi.nlm.nih.gov/Traces/?view=run_browser&acc=ERR3261294&display=analysis) says 95 % *Bacillus anthracis*, the anthrax germ. It is a pneumonia germ. The label was wrong, and the check repeated it.
+So [the report for run ERR3261294](https://trace.ncbi.nlm.nih.gov/Traces/?view=run_browser&acc=ERR3261294&display=analysis) says 95 % *Bacillus anthracis*, the anthrax germ. It is a pneumonia germ. NCBI's own record of the run says that 1,992,637 pieces came in aligned to a pneumonia genome (FM211187.1). The report credits exactly 1,992,637 pieces to anthrax. The label was wrong, and the check repeated it.
 
 - In 30 of 30 mislabelled runs I took apart, the number credited to the label equals the number of aligned pieces to the last digit (or exactly half of it, where pieces come in pairs).
 - I then drew runs at random, one per project, from every month of 2017 to 2022. Of 164 runs published from August 2017 to February 2021 that contain aligned pieces, 128 had them credited to the label or left out. After May 2021 it is 5 of 85.
