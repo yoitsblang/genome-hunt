@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, and one about chloroplast genomes that belong to two plants or to the wrong one. The data and code are here.
+Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, and one about animal genomes filed under the wrong name. The data and code are here.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -60,6 +60,16 @@ Among the 15,212 reference chloroplast genomes, the Shasta daisy's is one fifth 
 
 ![One genome, two flowers](chloroplasts/figures/two_flowers.png)
 
+## 6. Genomes filed under the wrong animal
+
+A songbird's genome is filed as a soil bacterium, a damselfish as a mold, and a grape as a heat-loving microbe. Seven bird genomes carry the name of another bird. Of the 16,018 official reference mitochondria of animals, 108 hold an animal of another genus or family: the reference of the Damaraland mole-rat is a naked mole-rat, and that of the lemon shark is a blacknose shark. 14 of the 108 had been questioned before by others.
+
+**Confidence: high** for the whole genomes and for 93 of the 108, good for the other 15.
+
+[Read the page](name_tags/README.md) · [Whole genomes](name_tags/data/whole_genomes.csv) · [The 108 references](name_tags/data/reference_shelf_other_genus_or_family.csv)
+
+![Whole genomes under a wrong name](name_tags/figures/giants.jpg)
+
 ## Three single records to fix
 
 - NC_086717 (*Allocreadium lobatum*) and NC_086718 (*Creptotrematina aguirrepequenoi*) are flukes on table 5. Their genes fit table 9, which NCBI's taxonomy already lists for their family. The entries for these two species say 5.
@@ -86,6 +96,7 @@ The genetic code in 15,222 chloroplast genomes. 99.97% of confident codon calls 
 
 - `paper/` the four write-ups
 - `chloroplasts/` finding 5, with its own data, figures and code
+- `name_tags/` finding 6, with its own data, pictures and code
 - `data/` tables and corrected sequences
 - `figures/` the figure
 - `code/` the scripts, as run. Set the paths before using them. `blind_reads.py` is kept exactly as it was for the published prediction; `blind_reads_v2.py` is the later version.

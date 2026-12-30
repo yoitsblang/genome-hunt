@@ -1,0 +1,7 @@
+record,label,dna_says,part,remark
+OZ502541.1,Salix phylicifolia (tea-leaved willow),"goldenrod (Solidago), same as OZ482166.1",chloroplast,the older run ERR14231570 holds goldenrod chloroplasts only; the willow run ERR14231569 is clean
+OZ123623.1,Samolus (brookweed),walnut (Juglans),chloroplast,library ERR12015728 holds 77 walnut and 454 brookweed chloroplast reads; ERR12015729 is clean
+OZ335701.1,Corylus avellana (hazel),slender speedwell (Veronica filiformis),chloroplast,"5,373 hazel and 0 speedwell chloroplast reads in both runs: looks like a mixed-up file"
+OZ278783.1,Armoracia rusticana (horseradish),a plant close to Bryonia,chloroplast,52 bryony-like and 2 horseradish reads in ERR13698294; ERR13698296 is clean
+OZ581601.1,Calendula arvensis (field marigold),a plant close to Erigeron,chloroplast,23 marigold reads and none of the other in ERR18022487
+LT727841.1,Populus tremula (aspen),spruce (Picea),chloroplast,"also LT727860 and LT727874, all from 2017"

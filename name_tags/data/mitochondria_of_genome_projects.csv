@@ -1,0 +1,39 @@
+record,label,label_family,level,dna_says,dna_family,own_species_barcodes,best_match_own_percent,best_match_other_percent,record_date,remark
+OZ513336.1,Acanthocardia echinata,Cardiidae,other family,Macoma balthica,Tellinidae,12,46.6,100.0,2026-08-18,the reads hold the filed animal: looks like a mixed-up sample
+OZ511140.1,Macoma balthica,Tellinidae,other family,Acanthocardia echinata,Cardiidae,238,42.3,99.5,2026-08-15,the reads hold the filed animal: looks like a mixed-up sample
+OZ256451.1,Alopochen aegyptiaca,Anatidae,other family,Fulica atra,Rallidae,3,78.7,100.0,2025-05-06,
+OZ239169.1,Biphyllus lunatus,Biphyllidae,other family,Cheilosia proxima,Syrphidae,6,77.4,99.9,2025-03-04,
+OZ588204.1,Caloptilia stigmatella,Gracillariidae,other family,Acleris bergmanniana,Tortricidae,66,84.0,100.0,2026-11-25,
+OZ556001.1,Chloebia gouldiae,Passeridae,other family,Lethrinus variegatus,Lethrinidae,1,68.5,99.7,2026-09-12,the record's own comment names the right animal; the last digit of the species number is missing
+OZ478448.1,Dolerus asper,Tenthredinidae,other family,Achroia grisella,Pyralidae,40,78.2,100.0,2026-06-04,the reads hold the named animal and not the filed one: looks like a mixed-up file
+OZ558221.1,Enchelyopus cimbrius,Gaidropsaridae,other family,Merlangius merlangus,Gadidae,29,85.3,100.0,2026-09-15,the reads hold the named animal and not the filed one: looks like a mixed-up file
+OZ502111.1,Geokichla citrina,Turdidae,other family,Gallinago delicata,Scolopacidae,0,,100.0,2026-08-02,
+OZ220344.1,Leuciscus leuciscus,Leuciscidae,other family,Stomias gracilis,Stomiidae,90,71.5,100.0,2025-01-22,the reads hold the named animal and not the filed one: looks like a mixed-up file
+OZ555996.1,Myoxocephalus scorpius,Cottidae,other family,Amphiprion clarkii,Pomacentridae,56,79.1,100.0,2026-09-12,the record's own comment names the right animal; the last digit of the species number is missing
+OZ502676.1,Nemapogon picarella,Tineidae,other family,Leptidea (genus),Pieridae,3,64.2,100.0,2026-08-04,the reads hold the named animal and not the filed one: looks like a mixed-up file
+OZ321427.1,Noctuidae sp. SAN22000473,Noctuidae,other family,Agonopterix alstromeriana,Depressariidae,0,,100.0,2025-09-21,
+OZ280978.1,Ophion wuestneii,Ichneumonidae,other family,Calliteara pudibunda,Erebidae,0,,100.0,2025-07-03,
+OZ416190.1,Otiorhynchus rugosostriatus,Curculionidae,other family,Tachystola acroxantha,Oecophoridae,12,74.3,96.7,2026-03-06,the reads hold the filed animal: looks like a mixed-up sample
+OZ181715.1,Pachastrella ovisternata,Pachastrellidae,other family,Neoschrammeniella,Corallistidae,2,80.5,97.8,2024-09-12,the reads hold the named animal and not the filed one: looks like a mixed-up file
+OZ556212.1,Pangasianodon gigas,Pangasiidae,other family,Cephalopholis argus,Serranidae,3,81.7,100.0,2026-09-12,the record's own comment names the right animal; the last digit of the species number is missing
+OZ555990.1,Ranoidea cyclorhynchus,Pelodryadidae,other family,Trachinotus baillonii,Carangidae,0,,100.0,2026-09-12,the record's own comment names the right animal; the last digit of the species number is missing
+OZ482224.1,Temnocerus longiceps,Attelabidae,other family,Celypha rosaceana,Tortricidae,3,80.1,100.0,2026-06-10,
+OZ476468.1,Uncinus obductella,Pyralidae,other family,Eupithecia icterata,Geometridae,6,87.7,100.0,2026-05-27,the reads hold the named animal and not the filed one: looks like a mixed-up file
+OZ591542.1,Ypsolopha parenthesella,Ypsolophidae,other family,Triodia sylvina,Hepialidae,8,85.3,100.0,2026-12-02,the reads hold the named animal and not the filed one: looks like a mixed-up file
+OZ076404.1,Dendrogyra cylindrus,Meandrinidae,other family,Orbicella (whole mitochondrion; the barcode alone also fits Mussa angulosa),Faviidae,2,94.5,100.0,2024-06-16,
+OZ320404.1,Eunicea clavigera,Plexauridae,other family,Sibopathes,Cladopathidae,1,68.3,,2025-09-20,the reads hold the filed animal: looks like a mixed-up sample
+OX328115.1,Hippopus hippopus,Cardiidae,other genus,Tridacna derasa,Cardiidae,8,82.8,99.8,2022-09-10,"the reads hold the filed animal: looks like a mixed-up sample; paper retracted for this reason on 4 December 2025, before this work"
+OZ392010.1,Pasiphila chloerata,Geometridae,other genus,Catarhoe rubidata,Geometridae,11,91.3,100.0,2026-01-16,the reads hold the named animal and not the filed one: looks like a mixed-up file
+OZ374031.1,Aporrectodea caliginosa,Lumbricidae,other genus,Allolobophora icterica,Lumbricidae,630,82.5,100.0,2025-12-03,
+OZ574783.1,Scrobipalpa murinella,Gelechiidae,other genus,Bryotropha similis,Gelechiidae,5,88.0,100.0,2026-10-22,
+OZ568386.1,Monochroa rumicetella,Gelechiidae,other genus,Bryotropha similis,Gelechiidae,5,87.3,100.0,2026-10-07,
+OZ568443.1,Neoturris pileata,Pandeidae,other genus,Leuckartiara octona,Pandeidae,11,87.7,99.7,2026-10-07,
+OZ564943.1,Neofaculta taigana,Gelechiidae,other genus,Gnorimoschema,Gelechiidae,11,88.8,100.0,2026-10-01,
+OZ375833.1,Atrina seminuda,Pinnidae,other genus,Pinna carnea,Pinnidae,0,,100.0,2025-12-10,
+OZ556057.1,Monacanthus chinensis,Monacanthidae,other genus,Paramonacanthus oblongus,Monacanthidae,51,89.8,99.0,2026-09-12,
+OZ261190.1,Turdus philomelos,Turdidae,other species of the genus,Turdus iliacus,Turdidae,16,89.8,99.8,2025-06-05,
+OZ556067.1,Thalassoma lutescens,Labridae,other species of the genus,Thalassoma jansenii,Labridae,29,91.2,99.7,2026-09-12,
+OZ541334.1,Epinephelus polyphekadion,Serranidae,other species of the genus,Epinephelus fuscoguttatus,Serranidae,19,90.2,100.0,2026-09-04,
+OZ556145.1,Lutjanus malabaricus,Lutjanidae,other species of the genus,Lutjanus erythropterus,Lutjanidae,46,,,2026-09-12,
+OZ556007.1,Decapterus macarellus,Carangidae,other species of the genus,Decapterus maruadsi,Carangidae,121,,,2026-09-12,
+OZ587266.1,Acleris forsskaleana,Tortricidae,other species of the genus,Acleris bergmanniana,Tortricidae,25,93.4,100.0,2026-11-20,
