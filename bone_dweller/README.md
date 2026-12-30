@@ -4,6 +4,8 @@ Finsch's duck lived in New Zealand and is extinct. Its mitochondrial genome is i
 
 We then asked where else this bacterium has been seen. The answer is old skeletons: a cemetery in Mexico from about 1545, medieval graves in Ireland, a burial cave on Crete, and the ear bone of a Steller's sea cow, another extinct animal, from the other end of the Pacific.
 
+**Since this page was written we have put half of that bacterium's genome back together** out of a subfossil horse bone, and identified it: a *Streptosporangium*, the same species as a strain already grown in a laboratory and never given a name. It also turns out to carry fewer collagen-cutting genes than its soil relatives, so there is no sign that it is built to eat bone. [The genome and the identification](../bone_genome/README.md)
+
 ![Three extinct birds and the bacterium in their DNA](figures/three_birds.jpg)
 
 ## 1. Three bird genomes with a bacterium inside
