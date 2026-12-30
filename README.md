@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, two about animal genomes filed under the wrong name, one about DNA samples whose species number slipped in a spreadsheet, and one about a bacterium in the DNA of extinct animals. The data and code are here.
+Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, two about animal genomes filed under the wrong name, one about DNA samples whose species number slipped in a spreadsheet, one about a bacterium in the DNA of extinct animals, and one about the meals that are still inside genome files. The data and code are here.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -99,6 +99,16 @@ The last fifth of the mitochondrial genome of Finsch's duck, an extinct bird of 
 [Read the page](bone_dweller/README.md) · [Dig sites](bone_dweller/data/dig_sites.csv) · [Genomes with bacterial pieces](bone_dweller/data/genomes_with_bacterial_pieces.csv)
 
 ![Where the same bacterium turns up](bone_dweller/figures/bone_map.png)
+
+## 10. Last meals
+
+Genome files still hold what the animal ate or carried. The file of a vampire snail, which drinks blood from resting fish, contains a conger eel, a wrasse and a goby. The fungus that lives in 17-year cicadas brought the cicada along, and a hermit crab the fur of its shell. A test announced beforehand asked if such finds follow the food web in general. They do so 2.2 times more often than by chance, but the bar was 3 times, so that claim is **not made**.
+
+**Confidence: high** for the single cases in the table.
+
+[Read the page](last_meals/README.md) · [All 985 pairs](last_meals/data/animal_dna_in_other_animals_genomes.csv)
+
+![Six genomes and the other animal found in them](last_meals/figures/last_meals.jpg)
 
 ## Three single records to fix
 
