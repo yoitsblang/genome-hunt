@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, two about animal genomes filed under the wrong name, and one about DNA samples whose species number slipped in a spreadsheet. The data and code are here.
+Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, two about animal genomes filed under the wrong name, one about DNA samples whose species number slipped in a spreadsheet, and one about a bacterium in the DNA of extinct animals. The data and code are here.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -89,6 +89,16 @@ All 136,932 readable mitochondrial genomes of animals in GenBank were compared w
 [Read the page](wrong_animals/README.md) · [All 89 cases](wrong_animals/data/wrong_animals.csv)
 
 ![The name on the record, and what the DNA is](wrong_animals/figures/wrong_animals.jpg)
+
+## 9. The bacterium in the extinct duck
+
+The last fifth of the mitochondrial genome of Finsch's duck, an extinct bird of New Zealand, is a bacterium. The same bacterium turns up in old skeletons at digs in 14 countries and in the ear bone of a Steller's sea cow, also extinct. It is found in 43 of 195 samples of old teeth and bones, in 1 of 163 of old dental plaque and in 1 of 207 of old mud and ice. Two more extinct birds and five living animals also have a piece of a bacterium in their record.
+
+**Confidence: high** that these stretches are bacteria, **good** that this one lives in buried bone. What it does there is not known.
+
+[Read the page](bone_dweller/README.md) · [Dig sites](bone_dweller/data/dig_sites.csv) · [Genomes with bacterial pieces](bone_dweller/data/genomes_with_bacterial_pieces.csv)
+
+![Where the same bacterium turns up](bone_dweller/figures/bone_map.png)
 
 ## Three single records to fix
 

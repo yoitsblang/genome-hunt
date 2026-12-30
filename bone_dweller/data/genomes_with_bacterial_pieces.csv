@@ -1,0 +1,12 @@
+record,animal,letters,bacterial_part,closest_bacterium,evidence,marked_by_genbank
+PQ723595.1,"Finsch's duck, Chenonetta finschi (extinct)",19380,"15,588-19,012 and 19,049-19,288",Streptosporangium and relatives,"18 gene pieces; one protein 97 % the same over 168 amino acids, another 88 % over 127",no
+PQ723602.1,"Scarlett's duck, Malacorhynchus scarletti (extinct)",16317,"13,205-14,564",an unknown soil bacterium,2 genes; proteins 60 % over 53 and 64 % over 33 amino acids,no
+PQ723619.1,"North Island goose, Cnemiornis gracilis (extinct)",17346,"15,661-17,343",an unknown bacterium,"one gene in four pieces, 42-48 % the same",no
+PX672792.1,crab Medaeops granulosus,,"11,719-11,987",Planococcus maritimus,letters 100 % the same,no
+MT293117.1,moss animal Hippothoa sp.,,"9,465-10,260",Flavobacterium,protein match,no
+MT672044.1,Lake Titicaca shrimp Hyalella kochi,,"14,067-14,384","Thermus, a hot-spring germ",protein match,no
+PP566973.1,scarce swallowtail Iphiclides podalirius,,"14,954-15,229",Aeromonas salmonicida,protein match,no
+PP976015.1,planthopper Bambusiphaga wangmoensis,,"14,452-14,879 and 15,595-15,788","Candidatus Tisiphia, which lives in insects",letters 100 % the same,no
+PV748171.1,"""wood frog""",,all of it,Burkholderiales,the whole record is a piece of a bacterial chromosome,"yes, unverified"
+OR032592.1,fly Trichopoda pennipes,,part,"Wolbachia, which lives in insects",protein match,"yes, unverified"
+KX641475.1,stargazer fish Uranoscopus tosae,,part,Psychrobacter,protein match,"yes, unverified"
