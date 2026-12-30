@@ -121,3 +121,4 @@ Warbler genome, whole: 45.4 of 106 barcode words yellow-browed warbler, next 2.2
 Groups of the 108, recounted by the name tree: 46 fishes, 25 insects, 7 molluscs, 6 birds, 6 crustaceans, 5 snakes and lizards, 4 worms, 3 mammals, 3 frogs, 2 sharks, 1 lamprey (before: 4 crustaceans and 3 others).
 
 **Lost digit, all samples of the ocean upload (29 Dec 2026, 19:43)** 253 samples of OceanOmics (SAMEA1234503xx to 5xx): title against label (oo3.py): exactly 7 differ and all 7 are a lost last digit. New: SAMEA123450418 Anampses lennardi 1119050 filed as the butterfly Erebia montana 111905; SAMEA123450439 a second Dascyllus trimaculatus filed as Penicillium. 529 genomes of PRJEB123829 (oo2.py): two carry the wrong label (OG682, OG671); other differences are synonyms or their own corrections.
+Letters sent 29 Dec: 19:46 the ocean project (seven samples), 19:47 NCBI (108 + 151). Not sent: archive ENA (only a web form), the other owners.

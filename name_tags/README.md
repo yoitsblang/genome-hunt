@@ -13,8 +13,8 @@ These are mistakes in filing, the kind that happens in every big collection. The
 | GCA_982553065.1 | a soil bacterium, *Aeromicrobium fastidiosum* | yellow-browed warbler, 1.2 billion letters | its barcode gene region is that of this warbler; the sample is described as a bird |
 | GCA_965260645.1 | a heat-loving microbe, *Thermoanaerobacter* | a wild American grape, *Vitis berlandieri* | the sample says so and the DNA matches grape |
 | GCA_902459835.1 | a fish virus | the zander, the fish the virus infects | barcode gene; the description speaks of the fish |
-| GCA_990208332.1 | a mold, *Penicillium janthinellum* | threespot damselfish | matches this fish's own raw data, not two other fishes |
-| GCA_990208390.1 | Mekong giant catfish | peacock grouper | the same test |
+| GCA_990208332.1 | a mold, *Penicillium janthinellum* | threespot damselfish | matches raw data of this fish from another laboratory, not those of two other fishes |
+| GCA_990208390.1 | Mekong giant catfish | peacock grouper | the same test, with raw data of another grouper of this species |
 | GCA_964271035.1 | Alpine apricot tree | an alga, *Phaeosaccion multiseriatum* | the project title names the alga; no match to apricot or its relatives |
 | GCA_982191755.1 | strawberry root weevil, a beetle | a small moth, species still open | 63 ribosome reads of a moth, none of a weevil; 31 chromosomes where two sister weevils have 11 and 12 |
 
@@ -115,5 +115,7 @@ At least 472 open papers mention one of the 259 references. In a family tree wit
 - `code/` the scripts as run (set the paths first), and the log with the rules.
 - Barcodes: [MIDORI2](https://doi.org/10.5281/zenodo.24122066), GenBank release 274 (CC BY 4.0). Genomes: NCBI, ENA and DDBJ. All were made by other research groups.
 - Photos: iNaturalist users, licences CC0, CC BY and CC BY-SA, cropped. [Every photo, its author and its page](data/photo_credits.csv). The two picture sheets may be shared under CC BY-SA 4.0 with those credits.
+
+**State.** The ocean project (the seven samples) and NCBI (the reference shelf) were told on 29 December 2026.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.* If you own one of these records and I am wrong about it, please open an issue and I will correct the page.
