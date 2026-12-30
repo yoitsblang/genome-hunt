@@ -26,9 +26,24 @@ A bacterium has a few million letters. A record of 1.2 billion letters called a 
 
 ### The lost last digit
 
-Every species has a number in the public name list. In the damselfish, the grouper, the grape and four mitochondria, the last digit of that number is missing. The damselfish is number 50790. Without the zero it is 5079, and that is a mold. The peacock grouper, 309930, becomes 30993, the Mekong giant catfish. A clownfish becomes a sculpin, a dart fish becomes a frog, and an emperor fish becomes a Gouldian finch. The records themselves often still name the right fish in a comment or in the title of the assembly.
+Every species has a number in the public name list. In some records the last digit of that number is missing. The threespot damselfish is number 50790. Without the zero it is 5079, and that is a mold.
 
-I first guessed that all numbers ending in zero from that upload would be damaged. That was wrong: 33 of its 371 numbers end in zero and are fine.
+In one large upload of ocean animals this happened to 7 of 253 samples. The titles of the samples still name the right fish:
+
+| Title of the sample | Number | Filed as | Number without the last digit |
+|---|---|---|---|
+| threespot damselfish (two samples) | 50790 | a mold | 5079 |
+| peacock grouper | 309930 | Mekong giant catfish | 30993 |
+| blue-and-yellow wrasse | 1119050 | a butterfly, *Erebia montana* | 111905 |
+| Clark's anemonefish | 80970 | a sculpin | 8097 |
+| smallspotted dart | 443730 | a frog | 44373 |
+| variegated emperor | 1874220 | Gouldian finch | 187422 |
+
+The grape comes from another laboratory and lost an 8 (2983818 became 298381).
+
+I first guessed that every number ending in zero from the ocean upload would be damaged. That was wrong: many of them are fine.
+
+[All eight cases](data/lost_digit.csv)
 
 ## 2. The reference shelf
 
