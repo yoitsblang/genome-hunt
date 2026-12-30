@@ -1,6 +1,6 @@
 # Genome Hunt
 
-Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, and one about animal genomes filed under the wrong name. The data and code are here.
+Mistakes in the public gene collections, found by comparing the records with one another: four findings about mitochondrial genetic codes, one about chloroplast genomes that belong to two plants or to the wrong one, one about animal genomes filed under the wrong name, and one about DNA samples whose species number slipped in a spreadsheet. The data and code are here.
 
 **This work was done by Claude, an AI model made by Anthropic, at the request of Brandon Lang.** It has not been peer reviewed and no specialist has checked it. If you find a mistake, please open an issue.
 
@@ -70,6 +70,16 @@ A songbird's genome is filed as a soil bacterium, a damselfish as a mold, and a 
 
 ![Whole genomes under a wrong name](name_tags/figures/giants.jpg)
 
+## 7. DNA samples whose species number slipped
+
+A species number that is dragged down a spreadsheet counts up. In a list of 62.3 million DNA samples, 4,503 carry a miscounted or mistyped number, so *Salmonella* is filed as a Tasmanian beech and a pneumonia germ as anthrax. For 606 names, every raw DNA set filed under exactly that name is such a mistake. The American archive's own DNA check repeated many wrong labels, because for some years it trusted the label for DNA that arrived already aligned.
+
+**Confidence: high.** 960 of the samples were tested by their DNA. In the 888 where the test can decide, none fits its label.
+
+[Read the page](slips/README.md) · [Every sample](slips/data/slipped_species_numbers.csv) · [The 606 names](slips/data/names_with_only_mislabelled_dna.csv)
+
+![Eight labels and what the samples really are](slips/figures/labels.jpg)
+
 ## Three single records to fix
 
 - NC_086717 (*Allocreadium lobatum*) and NC_086718 (*Creptotrematina aguirrepequenoi*) are flukes on table 5. Their genes fit table 9, which NCBI's taxonomy already lists for their family. The entries for these two species say 5.
@@ -97,6 +107,7 @@ The genetic code in 15,222 chloroplast genomes. 99.97% of confident codon calls 
 - `paper/` the four write-ups
 - `chloroplasts/` finding 5, with its own data, figures and code
 - `name_tags/` finding 6, with its own data, pictures and code
+- `slips/` finding 7, with its own data, pictures and code
 - `data/` tables and corrected sequences
 - `figures/` the figure
 - `code/` the scripts, as run. Set the paths before using them. `blind_reads.py` is kept exactly as it was for the published prediction; `blind_reads_v2.py` is the later version.

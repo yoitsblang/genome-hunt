@@ -1,0 +1,607 @@
+number,name,raw_dna_runs_filed_under_exactly_this_name,of_them_mislabelled,right_number
+1388,Alicyclobacillus acidocaldarius subsp. acidocaldarius,1,1,1313
+1394,[Bacillus] caldolyticus,2,2,1313
+1395,[Bacillus] caldotenax,2,2,1313
+1400,Bacillus intermedius,2,2,1313
+1410,Bacillus sp. 1011,2,2,1313
+1412,Bacillus sp. 38-2,2,2,1313
+1413,Evansella cellulosilytica,2,2,1313
+1415,Bacillus sp. KSM-635,2,2,1313
+1416,Bacillus sp. 707,2,2,1313
+1417,Bacillus sp. B1018,2,2,1313
+1419,Bacillus sp. NS-129,2,2,1313
+1420,Bacillus sp. RC607,2,2,1313
+1424,Bacillus subtilis strain DY,2,2,1313
+1425,Bacillus thermoamyloliquefaciens,2,2,1313
+1427,Bacillus thermoproteolyticus,1,1,1313
+1434,Bacillus thuringiensis serovar berliner,2,2,1313
+1435,Bacillus thuringiensis serovar san diego,2,2,1313
+1447,Bacillus sp. Q,1,1,1313
+1449,Amphibacillus xylanus,1,1,1313
+1468,Paenibacillus macquariensis subsp. macquariensis,1,1,1313
+1481,Bacillus ohbensis,1,1,1313
+1483,Bacillus subtilis subsp. amylosacchariticus,1,1,1313
+1487,[Butyribacterium] methylotrophicum,1,1,1313
+1495,Clostridium cylindrosporum,1,1,1313
+1497,Andreesenella formicacetica,1,1,1313
+1499,Ruminiclostridium josui,1,1,1313
+1503,Gottschalkia purinilytica,1,1,1313
+1508,Clostridium sp. F1,1,1,1313
+1511,Acetoanaerobium sticklandii,1,1,1313
+1521,Ruminiclostridium cellulolyticum,1,1,1313
+1523,Clostridium longisporum,1,1,1313
+1539,Clostridium malenominatum,1,1,1313
+1543,Clostridium oceanicum,1,1,1313
+1548,Clostridium scatologenes,1,1,1313
+1549,Faecalispora sporosphaeroides,1,1,1313
+1556,Gottschalkia acidurici,1,1,1313
+1557,Peptoclostridium litorale,1,1,1313
+1563,Desulfosporosinus orientis,1,1,1313
+1564,Desulforamulus ruminis,1,1,1313
+1565,Desulfotomaculum nigrificans,1,1,1313
+1568,Quinella ovalis,1,1,1313
+1593,,1,1,1313
+1607,Loigolactobacillus bifermentans,1,1,1313
+1627,Lactobacillus sp. 'thermophilus',1,1,1313
+1628,Lactobacillus vermiforme,1,1,1313
+1634,Latilactobacillus sakei L45,1,1,1313
+1672,Arthrobacter ramosus,1,1,1313
+1676,Pseudarthrobacter polychromogenes,1,1,1313
+1691,Bifidobacterium indicum,1,1,1313
+1693,Bifidobacterium minimum,1,1,1313
+1697,Corynebacterium ammoniagenes,1,1,1313
+1702,Brevibacterium sterolicum,1,1,1313
+1704,Brevibacterium helvolum,1,1,1313
+1722,Corynebacterium nephridii,1,1,1313
+1728,coryneform bacterium,1,1,10728
+1731,Peptoclostridium acidaminophilum,1,1,1313
+1733,uncultured bacterium 'eubacterium sp.',1,1,1313
+1737,Paraclostridium tenue,1,1,1313
+1811,Mycobacterium hyorhinis,1,1,1313
+1816,Actinokineospora fastidiosa,1,1,1313
+1822,Nocardia vaccinii,1,1,1313
+1843,Nocardioides jensenii,1,1,1313
+1850,Actinopolyspora halophila,1,1,1313
+1857,Frankia sp. FaC1,1,1,1313
+1859,Frankia alni,1,1,1313
+1861,Geodermatophilus obscurus,1,1,1313
+1872,Actinoplanes sp. ATCC 31351,1,1,1313
+1878,Micromonospora rosea,1,1,1313
+1879,Micromonospora zionensis,1,1,1313
+1880,Micromonospora olivasterospora,1,1,1313
+1891,Streptomyces antifibrinolyticus,1,1,1313
+1897,Streptomyces carzinostaticus,1,1,1313
+1904,Streptomyces cyaneus,1,1,1313
+1917,Streptomyces macromomyceticus,1,1,1313
+1918,Streptomyces malayensis,1,1,1313
+1922,Streptomyces plicatus,1,1,1313
+1925,Streptomyces ramocissimus,1,1,1313
+1929,,1,1,1313
+1945,Streptomyces jumonjinensis,1,1,1313
+1947,Streptomyces limosus,1,1,1313
+1948,Streptomyces longisporus,1,1,1313
+1949,Streptomyces mycarofaciens,1,1,1313
+1951,Streptomyces purpureus,1,1,1313
+1957,Streptomyces sclerotialus,1,1,1313
+1958,Streptomyces sp. K15,1,1,1313
+1962,Streptomyces albus G,1,1,1313
+1965,Streptomyces espinosus,1,1,1313
+1972,Streptomyces roseiscleroticus,1,1,1313
+1990,Actinomadura atramentaria,1,1,1313
+1991,Actinomadura cremea,1,1,1313
+1994,Actinomadura rugatobispora,1,1,1313
+1997,Microtetraspora fusca,1,1,1313
+2002,Streptosporangium amethystogenes,1,1,1313
+2006,Thermobispora bispora,1,1,1313
+2020,Thermomonospora curvata,1,1,1313
+2024,Thermoactinomyces intermedius,1,1,1313
+2057,Sphaerobacter thermophilus,1,1,1313
+2065,Kitasatospora phosalacinea,1,1,1313
+2066,Kitasatospora setae,1,1,1313
+2075,Pseudonocardia nitrificans,1,1,1313
+2080,Sporolactobacillus laevus,1,1,1313
+2082,Syntrophomonas bryantii,1,1,1313
+2087,Anaeroplasma abactoclasticum,1,1,1313
+2089,Anaeroplasma varium,1,1,1313
+2090,Anaeroplasma intermedium,1,1,1313
+2095,Mycoplasma capricolum,1,1,1313
+2101,Mycoplasma incognitus,1,1,1313
+2106,Mycoplasma corogypsi,1,1,1313
+2114,Entomoplasma ellychniae,1,1,1313
+2117,Mycoplasmopsis lipophila,1,1,1313
+2118,[Mycoplasma] mobile,1,1,1313
+2119,Malacoplasma muris,1,1,1313
+2122,Mycoplasmoides pirum,1,1,1313
+2127,[Mycoplasma] collis,1,1,1313
+2134,Spiroplasma melliferum,1,1,1313
+2136,Spiroplasma monobiae,1,1,1313
+2137,Spiroplasma apis,1,1,1313
+2139,Spiroplasma clarkii,1,1,1313
+2142,Spiroplasma diabroticae,1,1,1313
+2144,Spiroplasma mirum,1,1,1313
+2145,Spiroplasma taiwanense,1,1,1313
+2153,Asteroleplasma anaerobium,1,1,1313
+2162,Methanobacterium formicicum,1,1,1313
+2163,Methanobacterium ivanovii,1,1,1313
+2171,Methanobacterium palustre,1,1,1313
+2174,Metopus palaeformis endosymbiont,1,1,1313
+2176,Methanohalophilus mahii,1,1,1313
+2186,Methanothermococcus thermolithotrophicus,1,1,1313
+2187,Methanococcus vannielii,1,1,1313
+2189,Methanotorris igneus,1,1,1313
+2210,Methanosarcina thermophila,1,1,1313
+2221,Methanolobus tindarius,1,1,1313
+2226,Methanococcoides methylutens,1,1,1313
+2250,Halococcus morrhuae,1,1,1313
+2264,Thermococcus celer,1,1,1313
+2271,Thermoproteus tenax,1,1,1313
+2275,Desulfurococcus mucosus,1,1,1313
+2277,Pyrobaculum islandicum,1,1,1313
+2286,Saccharolobus shibatae,1,1,1313
+2290,Desulfobacter curvatus,1,1,1313
+2292,Desulfobacter latus,1,1,1313
+2298,Desulfocicer vacuolatum,1,1,1313
+2300,Desulfosarcina variabilis,1,1,1313
+2309,Pyrodictium occultum,1,1,1313
+2312,Trimyema sp. archaeal symbiont,1,1,1313
+2315,Methanoplanus limicola,1,1,1313
+2322,Methanohalobium evestigatum,1,1,1313
+2326,Alvinoconcha hessleri symbiotic bacterium,1,1,1313
+2327,Methylophilus methylotrophus W3A1,1,1,1313
+2331,Halanaerobium praevalens,1,1,1313
+2333,Propionigenium modestum,1,1,1313
+2334,Bacillus sp. PS3,1,1,1313
+2339,Thyasira flexuosa gill symbiont,1,1,1313
+2341,primary endosymbiont of Sitophilus zeamais,1,1,1313
+2342,Candidatus Sodalis pierantonii str. SOPE,1,1,1313
+2343,endosymbiont of Rhinocyllus conicus,1,1,1313
+2345,Methylosporovibrio methanica,1,1,1313
+2347,Iron sulfide-containing magnetotactic bacterium,1,1,1313
+2354,Flexispira rappini,1,1,1313
+2355,unidentified bacterial endosymbiont,1,1,1313
+2361,Calyptogena magnifica symbiont,1,1,1313
+2362,Codakia orbicularis gill symbiont,1,1,1313
+2363,Lucinoma aequizonata gill symbiont,1,1,1313
+2364,Lucinoma annulata gill symbiont,1,1,1313
+2365,Riftia pachyptila trophosome symbiont,1,1,1313
+2366,endosymbiont of Bangasternus orientalis,1,1,1313
+2369,Arhodomonas aquaeolei,1,1,1313
+2376,,1,1,1313
+2382,Acetitomaculum ruminis,1,1,1313
+2388,Transposon Tn-cam204,1,1,1313
+2389,Transposon Tn10,1,1,1313
+2390,Transposon Tn1331,1,1,1313
+2391,Transposon Tn1525,1,1,1313
+2392,Transposon Tn1681,1,1,1313
+2393,Transposon Tn1696,1,1,1313
+2394,Transposon Tn1721,1,1,1313
+2395,Transposon Tn21,1,1,1313
+2396,Transposon Tn2426,1,1,1313
+2397,Transposon Tn2501,1,1,1313
+2398,Transposon Tn2680,1,1,1313
+2399,Transposon Tn2921,1,1,1313
+2400,Transposon Tn3411,1,1,1313
+2401,Transposon Tn3,1,1,1313
+2402,Transposon Tn431,1,1,1313
+2403,Transposon Tn4351,1,1,1313
+2404,Transposon Tn4521,1,1,1313
+2405,Transposon Tn4551,1,1,1313
+2406,Transposon Tn4556,1,1,1313
+2407,Transposon Tn501,1,1,1313
+2408,Transposon Tn5053,1,1,1313
+2409,Transposon Tn5393,1,1,1313
+2410,Transposon Tn554,1,1,1313
+2411,Transposon Tn5,1,1,1313
+2412,Transposon Tn602,1,1,1313
+2413,Transposon Tn7,1,1,1313
+2414,Transposon Tn903,1,1,1313
+2415,Transposon Tn916,1,1,1313
+2416,Transposon Tn917,1,1,1313
+2417,Transposon Tn9,1,1,1313
+2418,Transposon gamma-delta,1,1,1313
+2428,TOL plasmid,1,1,1313
+2429,Solemya reidi gill symbiont,1,1,1313
+2436,Plasmid CloDF13,1,1,1313
+2437,Plasmid ColA-CA31,1,1,1313
+2438,Plasmid ColA,1,1,1313
+2439,Plasmid ColB2,1,1,1313
+2440,Plasmid ColB4,1,1,1313
+2441,Plasmid ColBM-Cl139,1,1,1313
+2442,Plasmid ColD,1,1,1313
+2443,Plasmid ColE1,1,1,1313
+2446,Plasmid ColE2,1,1,1313
+2447,Plasmid ColE3-CA38,1,1,1313
+2448,Plasmid ColE5-099,1,1,1313
+2449,Plasmid ColE6-CT14,1,1,1313
+2450,Plasmid ColE7,1,1,1313
+2451,Plasmid ColE8,1,1,1313
+2452,Plasmid ColE9,1,1,1313
+2453,Plasmid ColIa,1,1,1313
+2454,Plasmid ColIb-P9,1,1,1313
+2455,Plasmid ColIb,1,1,1313
+2456,Plasmid ColK,1,1,1313
+2457,Plasmid ColV-K30,1,1,1313
+2458,Plasmid ColV2-K94,1,1,1313
+2459,Plasmid ColV3-K30,1,1,1313
+2460,Plasmid ColVBtrp,1,1,1313
+2461,Plasmid ColV,1,1,1313
+2462,Plasmid ENTR,1,1,1313
+2463,Plasmid ENT,1,1,1313
+2464,Plasmid EWD 299,1,1,1313
+5867,Babesia canis,20,20,5833 5851
+5870,Babesia rodhaini,22,22,5833 5851
+5876,Theileria buffeli,22,22,5833 5851
+5877,Theileria sergenti,22,22,5833 5851
+5883,Glaucoma chattoni,21,21,5833 5851
+5891,Tetrahymena americanis,23,23,5833 5851
+5892,Tetrahymena australis,21,21,5833 5851
+5894,Tetrahymena canadensis,21,21,5833 5851
+5895,Tetrahymena capricornis,22,22,5833 5851
+5896,Tetrahymena caudata,19,19,5833 5851
+5898,Tetrahymena furgasoni,18,18,5833 5851
+5899,Tetrahymena hyperangularis,18,18,5833 5851
+5900,Tetrahymena leucophrys,19,19,5833 5851
+5902,Tetrahymena mimbres,18,18,5833 5851
+5903,Tetrahymena nanneyi,19,19,5833 5851
+5905,Tetrahymena paravorax,18,18,5833 5851
+5906,Tetrahymena patula,18,18,5833 5851
+5907,Tetrahymena pigmentosa,18,18,5833 5851
+5910,Tetrahymena sonneborni,19,19,5833 5851
+5912,Tetrahymena tropicalis,18,18,5833 5851
+5913,Tetrahymena asiatica,18,18,5833 5851
+5914,Tetrahymena corlissi,17,17,5833 5851
+5916,Tetrahymena limacis,19,19,5833 5851
+5917,Tetrahymena setosa,18,18,5833 5851
+5918,Tetrahymena silvana,18,18,5833 5851
+5919,Tetrahymena vorax,17,17,5833
+5921,Tetrahymena cosmopolitanis,16,16,5833
+5922,Tetrahymena nipissingi,16,16,5833
+5923,Tetrahymena hegewischi,16,16,5833
+5927,Dexiostoma campylum,19,19,5833
+5941,Euplotes eurystomus,6,6,5833
+5944,Oxytricha fallax,7,7,5833
+27960,Elachista fucicola,33,33,29760
+28910,Tripsacum andersonii,1,1,28901
+28913,Calycadenia fremontii,1,1,28901
+28915,Calycadenia hooveri,1,1,28901
+28916,Calycadenia mollis,1,1,28901
+28917,Calycadenia multiglandulosa,1,1,28901
+28918,Calycadenia oppositifolia,1,1,28901
+28919,Calycadenia pauciflora,1,1,28901
+28921,Calycadenia truncata,1,1,28901
+28922,Calycadenia villosa,1,1,28901
+28923,Hemizonia perennis,1,1,28901
+28936,Nothofagus brassii,2,2,28901 28930
+28937,Nothofagus codonandra,2,2,28901 28930
+28939,Nothofagus discoidea,1,1,28901
+28943,Nothofagus grandis,1,1,28901
+28944,Nothofagus gunnii,1,1,28901
+28945,Nothofagus menziesii,1,1,28901
+28946,Nothofagus moorei,1,1,28901
+28949,Nothofagus perryi,1,1,28901
+28951,Nothofagus resinosa,1,1,28901
+28952,Nothofagus solandri,1,1,28901
+28953,Nothofagus truncata,1,1,28901
+28955,Euphorbia marginata,1,1,28901
+28956,Leucomphalos mildbraedii,1,1,28901
+28958,Canavalia cathartica,1,1,28901
+28961,Erodium x variabile,1,1,28901
+28962,Geranium cinereum,1,1,28901
+28965,Geranium ocellatum,1,1,28901
+28970,Monsonia vanderietiae,1,1,28901
+28972,Wendtia gracilis,1,1,28901
+28975,Hypseocharis sp. Beck s.n.,1,1,28901
+28987,Stagonospora bicolor,1,1,28901
+28988,Leptosphaeria doliolum,1,1,28901
+28992,Pleurotus cystidiosus,1,1,28901
+28993,Pleurotus dryinus,1,1,28901
+28994,Pleurotus populinus,1,1,28901
+29011,Cheiroseius sp. HMR-1993,1,1,28901
+29018,Centruroides margaritatus,1,1,28901
+29028,Carpelimus sp. HMR-1993,1,1,28901
+29034,Oscinella sp. HMR-1993,1,1,28901
+29037,Mycetophilus sp. HMR-1993,1,1,28901
+29049,Ophion sp. MFW-1996,1,1,28901
+29055,Epinotia vertumnana,1,1,28901
+29074,Stenella plagiodon,1,1,28901
+29076,Macroglossus minimus,1,1,28901
+31847,Cloning vector pSVbeta,411,411,318479
+32645,IncI2 plasmid R721,1,1,32630
+32646,IncN plasmid pCU1,1,1,32630
+32647,Plasmid pGIP3124,1,1,32630
+81727,Agave victoriae-reginae,1,1,81726
+81731,Thysanotus virgatus,1,1,81726
+81744,Dipcadi serotinum var. fulvum,1,1,81726
+81746,Dipcadi viride,1,1,81726
+81747,Drimiopsis maculata,1,1,81726
+81749,Eucomis punctata,1,1,81726
+81751,Ornithogalum candicans,1,1,81726
+90373,Thiomargarita namibiensis,2,2,90371
+90375,Astragalus didymocarpus var. dispermus,36,36,90371
+90376,Astragalus kentrophyta var. implexus,2,2,90371
+90378,Oxytropis besseyi var. ventosa,2,2,90371
+90380,Boulaya mittenii,8,8,90371
+90386,Macaca fascicularis philippinensis,1,1,90371
+203405,Planorbulina,1,1,203404
+203406,Planorbulina mediterranensis,1,1,203404
+208966,Picipes tubaeformis,1,1,208964
+256324,Marinobacter bryozoorum,2,2,256318
+256336,Spathulospora adelpha,2,2,256318
+256337,Spathulospora antarctica,2,2,256318
+256342,Pseudovanilla ponapensis,2,2,256318
+256344,Aerangis ugandensis,2,2,256318
+256347,Caladenia lyallii,2,2,256318
+256350,Cleistes cipoana,2,2,256318
+256351,Cleisostoma arietinum,2,2,256318
+256353,Coryanthes mastersiana,2,2,256318
+256355,Cryptostylis arachnites,2,2,256318
+256356,Earina deplanchei,2,2,256318
+256357,Elleanthus caravata,2,2,256318
+256360,Glomera macdonaldii,2,2,256318
+256362,Grammatophyllum scriptum,2,2,256318
+256363,Isotria medeoloides,2,2,256318
+256366,Megastylis latissima,2,2,256318
+256372,Pterostylis oliveri,2,2,256318
+256373,Restrepia sanguinea,2,2,256318
+256376,Thunia alba var. marschalliana,2,2,256318
+256377,Xylobium variegatum,2,2,256318
+256392,fungal sp. FFI 10,2,2,256318
+256393,fungal sp. GFI 122,2,2,256318
+256394,fungal sp. GFI 125,2,2,256318
+256395,fungal sp. GFI 143,2,2,256318
+256396,fungal sp. GFI 145,2,2,256318
+256397,fungal sp. GFI 146,2,2,256318
+256398,fungal sp. GFI 156,2,2,256318
+256399,fungal sp. GFI 3,2,2,256318
+256400,zygomycete sp. FFI 6,2,2,256318
+256401,zygomycete sp. FFI 9,2,2,256318
+256402,zygomycete sp. GFI 1,2,2,256318
+256403,zygomycete sp. GFI 2,2,2,256318
+256404,zygomycete sp. GFI 5,2,2,256318
+256405,zygomycete sp. GFI 7,2,2,256318
+256406,fungal sp. GFI 32,2,2,256318
+256407,Calonectria sp. AR2652,2,2,256318
+256409,Neonectria phaeodisca,2,2,256318
+256411,Thelonectria westlandica,2,2,256318
+256412,Neonectria viridispora,2,2,256318
+256413,Neonectria betulae,2,2,256318
+256415,Astelia menziesiana,2,2,256318
+256416,Narcissus nivalis,2,2,256318
+256417,Narcissus rupicola subsp. watieri,2,2,256318
+256418,Norwalk virus Hu/NV/Karachi/1001/1990,2,2,256318
+256419,Artibeus jamaicensis richardsoni,2,2,256318
+256420,Artibeus jamaicensis paulus,2,2,256318
+256421,Chlorochrysa phoenicotis,2,2,256318
+256427,Sypharochiton pelliserpentis,2,2,256318
+256428,Tolypothrix scytonemoides,2,2,256318
+256432,Tangara callophrys,2,2,256318
+256433,Tangara chrysotis,2,2,256318
+256437,Tangara cyanotis,2,2,256318
+256439,Tangara dowii,2,2,256318
+256440,Tangara florida,2,2,256318
+256441,Tangara fastuosa,2,2,256318
+256442,Tangara fucosa,2,2,256318
+256443,Ixothraupis guttata,2,2,256318
+256446,Tangara johannae,2,2,256318
+256447,Tangara labradorides,2,2,256318
+256449,Tangara lavinia,2,2,256318
+256450,Stilpnia meyerdeschauenseei,2,2,256318
+256467,Moorella sp. HUC22-1,2,2,256318
+256468,Anchusa aegyptiaca,2,2,256318
+256469,Anchusa affinis,2,2,256318
+256471,Anchusa capellii,2,2,256318
+256473,Anchusa cespitosa,2,2,256318
+256474,Anchusa leptophylla,2,2,256318
+256475,Anchusa leucantha,2,2,256318
+256476,Anchusa limbata,2,2,256318
+256477,Anchusa milleri,2,2,256318
+256479,Anchusa samothracica,2,2,256318
+256480,Anchusa strigosa,2,2,256318
+256481,Anchusa stylosa,2,2,256318
+256483,Anchusa undulata subsp. hybrida,2,2,256318
+256484,Anchusella variegata,2,2,256318
+256485,Borago pygmaea,2,2,256318
+256487,Nonea multicolor,2,2,256318
+256491,Anchusa arvensis subsp. orientalis,2,2,256318
+256493,Nonea pulla,2,2,256318
+256496,Pulmonaria cesatiana,2,2,256318
+256498,Phyllocara aucheri,2,2,256318
+256502,Pulmonaria picta,2,2,256318
+256503,Symphytum creticum,2,2,256318
+256548,Bovine adeno-associated virus,2,2,256318
+256549,Janibacter sanguinis,2,2,256318
+256550,Tulasnella sp. 109,2,2,256318
+256551,Tulasnella sp. 141,2,2,256318
+256552,Tulasnella sp. 144,2,2,256318
+256553,Tulasnella sp. 101,2,2,256318
+256554,Tulasnella sp. 148,2,2,256318
+256555,Tulasnella sp. 230,2,2,256318
+256556,Tulasnella sp. 239,2,2,256318
+256557,Tulasnella sp. 241,2,2,256318
+256558,Tulasnella sp. 243,2,2,256318
+408163,Kengyilia stenachyra,1,1,None
+408164,Kengyilia tahelacana,1,1,None
+408165,Influenza A virus (A/chicken/Thailand/NP-172/2006(H5N1)),1,1,None
+408166,Influenza A virus (A/chicken/Thailand/PC-168/2006(H5N1)),1,1,None
+408167,Influenza A virus (A/chicken/Thailand/PC-170/2006(H5N1)),1,1,None
+556183,Amytornis merrotsyi pedleri,3,3,556182
+556185,Silicofilosea,3,3,556182
+556186,Crangonyx subterraneus,3,3,556182
+556187,Niphargus auerbachi,2,2,556182
+559293,Lishizhenia,2,2,559292
+559299,Candida albicans 1161,2,2,559292
+559300,Candida tropicalis CBS 94,2,2,559292
+559302,,2,2,559292
+559303,Ogataea polymorpha RB11,2,2,559292
+559304,Millerozyma farinosa CBS 7064,2,2,559292
+559309,Anisakis sp. HC-2005,2,2,559292
+559310,Anisakis sp. MP-2005,2,2,559292
+559311,Alpheus cf. bouvieri CRH-2008,2,2,559292
+559312,Alpheus cf. malleator CRH-2008,2,2,559292
+559316,Mesorhizobium sp. CCNWYC116,2,2,559292
+559319,Mesorhizobium sp. CCNWYC131,2,2,559292
+559322,Mesorhizobium sp. CCNWAX25-1,2,2,559292
+559324,Mesorhizobium sp. CCNWAX45-1,2,2,559292
+559330,Mesorhizobium sp. CCNWXJ35-1,2,2,559292
+559332,Rhizobium sp. CCNWXJ16-1,2,2,559292
+559333,Achromobacter sp. DRJS3,2,2,559292
+559334,Alcaligenes sp. DRJS1,2,2,559292
+559335,Pseudomonas sp. DRJS2,2,2,559292
+559338,Rosa clinophylla var. clinophylla,2,2,559292
+559339,Rosa clinophylla var. glabra,2,2,559292
+559341,Trichophyton sp. IFM 41172,2,2,559292
+645584,Nymphalis gigantea,1,1,645582
+749884,Stagonosporopsis artemisiicola,1,1,749906
+749885,Stagonosporopsis astragali,1,1,749906
+749886,Stagonosporopsis trachelii,1,1,749906
+749887,Stagonosporopsis caricae,1,1,749906
+749888,Stagonosporopsis crystalliniformis,1,1,749906
+749890,Stagonosporopsis dennisii,1,1,749906
+749893,Stagonosporopsis heliopsidis,1,1,749906
+749894,Stagonosporopsis hortensis,1,1,749906
+749895,Stagonosporopsis ligulicola,1,1,749906
+749897,,1,1,749906
+749898,Stagonosporopsis loticola,1,1,749906
+749899,Stagonosporopsis lupini,1,1,749906
+749901,Stagonosporopsis rudbeckiae,1,1,749906
+749902,Stagonosporopsis valerianellae,1,1,749906
+749903,Verrucomicrobium sp. KLE1210,1,1,749906
+749904,Sphingobacteriales bacterium BR5,1,1,749906
+749905,Flavobacteriaceae bacterium KLE1008,1,1,749906
+749908,,2,2,749906
+749909,Pupa nitidula,2,2,749906
+749910,Taenia arctos,2,2,749906
+749911,Chungangia sp. CAU 8465,2,2,749906
+749913,uncultured Breviata,2,2,749906
+749915,Prunus nairica,2,2,749906
+749916,Prunus carduchorum,2,2,749906
+749918,Prunus haussknechtii,2,2,749906
+749919,Prunus x keredjensis,2,2,749906
+749920,Prunus korshinskyi,2,2,749906
+749923,Prunus spartioides,2,2,749906
+749924,Euonymus macropterus,2,2,749906
+749925,Euonymus sachalinensis,2,2,749906
+749928,Salmonella enterica subsp. enterica serovar Tennessee str. 4083,2,2,749906
+749929,Salmonella enterica subsp. enterica serovar Tennessee str. 54,2,2,749906
+749932,Elysia stylifera,2,2,749906
+749934,Ercolania felina,2,2,749906
+749935,Ercolania fuscata,2,2,749906
+749937,Placida verticillata,2,2,749906
+749938,Caliphylla viridis,2,2,749906
+749939,Bosellia sp. PJK-2010,2,2,749906
+749940,Ercolania sp. PJK-2010,2,2,749906
+749941,Salmonella enterica subsp. enterica serovar Montevideo str. 30077,2,2,749906
+749943,Salmonella enterica subsp. enterica serovar Montevideo str. 50262,2,2,749906
+749944,Salmonella enterica subsp. enterica serovar Montevideo str. 50080,2,2,749906
+749945,Salmonella enterica subsp. enterica serovar Montevideo str. 50079,2,2,749906
+749946,Salmonella enterica subsp. enterica serovar Montevideo str. SAL0145,2,2,749906
+749957,Caliphylla mediterranea,2,2,749906
+749958,Hermaea bifida,2,2,749906
+749959,Hermaea cruciata,2,2,749906
+749963,Salmonella enterica subsp. enterica serovar Senftenberg str. WA_14508,2,2,749906
+749966,Arum byzantinum,2,2,749906
+749967,Arum euxinum,2,2,749906
+749968,Arum jacquemontii,2,2,749906
+749969,Arum palaestinum,2,2,749906
+749970,Arum lucanum,2,2,749906
+749971,Limnospira platensis KMMCC CY-007,2,2,749906
+749972,Limnospira maxima UTEX LB 2342,2,2,749906
+749974,Lysmata argentopunctata,2,2,749906
+749975,Merguia oligodon,2,2,749906
+749976,Palaemon floridanum,2,2,749906
+749977,Pontonia domestica,2,2,749906
+749978,Pontonia mexicana,2,2,749906
+749980,Lysmata cf. boggessi JAB-2010,1,1,749906
+749981,Lysmata cf. intermedia JAB-2010,1,1,749906
+749984,Ascidonia miserabilis,1,1,749906
+749985,Merhippolyte ancistrota,2,2,749906
+749986,Limnospira maxima KMMCC CY-049,2,2,749906
+749987,Influenza A virus (A/Guangxi-Qingxiu/1250/2009(H1N1)),2,2,749906
+749988,Influenza A virus (A/Huairou/620/2009(H1N1)),2,2,749906
+749989,Influenza A virus (A/Beijing-Huairou/1264/2009(H1N1)),2,2,749906
+749990,Influenza A virus (A/Hunan-Louxing/322/2009(H1N1)),2,2,749906
+749991,Influenza A virus (A/Fujian-Gulou/1896/2009(H1N1)),2,2,749906
+749993,Influenza A virus (A/Hunan-Wuling/1120/2009(H1N1)),2,2,749906
+749994,Influenza A virus (A/Anhui-Baohe/1392/2009(H1N1)),2,2,749906
+749995,Influenza A virus (A/Guangdong-Yuncheng/1512/2009(H1N1)),2,2,749906
+749996,Influenza A virus (A/Sichuan-Longmatan/515/2009(H1N1)),2,2,749906
+749997,Influenza A virus (A/Hunan-Qiyang/34/2009(H1N1)),2,2,749906
+749998,Influenza A virus (A/Anhui-Baohe/1351/2009(H1N1)),2,2,749906
+749999,Influenza A virus (A/Jiangxi-Zhanggong/118/2009(H1N1)),1,1,749906
+750000,Influenza A virus (A/Guangdong-Maonan/51/2009(H1N1)),1,1,749906
+750001,Influenza A virus (A/Guangdong-Xuwen/313/2009(H1N1)),1,1,749906
+750002,Influenza A virus (A/Fujian-Gulou/1482/2009(H1N1)),1,1,749906
+750003,Influenza A virus (A/Hubei-Yidu/314/2009(H1N1)),1,1,749906
+750004,Influenza A virus (A/Guangdong-Jinping/2138/2009(H1N1)),1,1,749906
+750006,Influenza A virus (A/Hunan-Leiyang/39/2009(H1N1)),1,1,749906
+750007,Influenza A virus (A/Jiangxi-Yuanzhou/1119/2009(H1N1)),1,1,749906
+750008,Influenza A virus (A/Guangdong-Yuncheng/1193/2009(H1N1)),1,1,749906
+750009,Influenza A virus (A/Liaoning-Tiedong/14/2009(H1N1)),1,1,749906
+750010,Influenza A virus (A/Zhejiang-Haishu/1305/2009(H1N1)),1,1,749906
+750011,Influenza A virus (A/Hunan-Beihu/1237/2009(H1N1)),1,1,749906
+750012,Influenza A virus (A/Fujian-Cangshan/1120/2009(H1N1)),1,1,749906
+750013,Influenza A virus (A/Heilongjiang-Nangang/1110/2009(H1N1)),1,1,749906
+750014,Influenza A virus (A/Guangdong-Futian/174/2009(H1N1)),1,1,749906
+750015,Influenza A virus (A/Shanghai-Nanhui/1128/2009(H1N1)),1,1,749906
+750016,Influenza A virus (A/Fujian-Gulou/1333/2009(H1N1)),1,1,749906
+750017,Influenza A virus (A/Liaoning-Zhenxing/1117/2009(H1N1)),1,1,749906
+750020,Influenza A virus (A/Sichuan-Anyue/154/2009(H1N1)),1,1,749906
+750021,Influenza A virus (A/Hubei-Xiangcheng/312/2009(H1N1)),1,1,749906
+750022,Influenza A virus (A/Hunan-Yueyanglou/317/2009(H1N1)),1,1,749906
+750023,Influenza A virus (A/Liaoning-Zhenxing/175/2009(H1N1)),1,1,749906
+750027,Influenza A virus (A/Liaoning-Heping/146/2009(H1N1)),1,1,749906
+750029,Influenza A virus (A/Hunan-Yuelu/310/2009(H1N1)),1,1,749906
+750030,Influenza A virus (A/Hunan-Yuelu/32/2009(H1N1)),1,1,749906
+750031,Influenza A virus (A/Hunan-Yuelu/37/2009(H1N1)),1,1,749906
+750032,Influenza A virus (A/Heilongjiang-Xiangfang/169/2009(H1N1)),1,1,749906
+750033,Influenza A virus (A/Ningxia-Xingqing/233/2009(H1N1)),1,1,749906
+750034,Influenza A virus (A/Henan-Jinshui/125/2009(H1N1)),1,1,749906
+750035,Influenza A virus (A/Shandong-HuaiYin/1106/2009(H1N1)),1,1,749906
+750036,Influenza A virus (A/Jilin-Chuanying/163/2009(H1N1)),1,1,749906
+750037,Influenza A virus (A/Jiangsu-Gulou/110/2009(H1N1)),1,1,749906
+750038,Influenza A virus (A/Lanzhou/121/2009(H1N1)),1,1,749906
+750043,Influenza A virus (A/Sichuan-Wuhou/51/2009(H1N1)),1,1,749906
+750044,Influenza A virus (A/Fujian-Shishi/51/2009(H1N1)),1,1,749906
+750046,Influenza A virus (A/Hubei-Jiangan/117/2009(H1N1)),1,1,749906
+750047,Influenza A virus (A/Jiangsu-Gulou/11/2009(H1N1)),1,1,749906
+750048,Influenza A virus (A/Hebei-Xinshi/117/2009(H1N1)),1,1,749906
+750049,Influenza A virus (A/Shandong-Taishan/126/2009(H1N1)),1,1,749906
+750051,Influenza A virus (A/Ningxia-Zhongning/17/2009(H1N1)),1,1,749906
+750052,Influenza A virus (A/Henan-Zhongyuan/111/2009(H1N1)),1,1,749906
+750053,Influenza A virus (A/Hunan-Furong/112/2009(H1N1)),1,1,749906
+750054,Influenza A virus (A/Shandong-HuaiYin/162/2009(H1N1)),1,1,749906
+750055,Influenza A virus (A/Beijing-Xuanwu/141/2009(H1N1)),1,1,749906
+750057,Influenza A virus (A/Jilin-Chuanying/121/2009(H1N1)),1,1,749906
+750058,Influenza A virus (A/Shandong-HuaiYin/148/2009(H1N1)),1,1,749906
+750059,Influenza A virus (A/Shanxi-Taigu/118/2009(H1N1)),1,1,749906
+750061,Influenza A virus (A/Heilongjiang-Daoli/112/2009(H1N1)),1,1,749906
+750062,Influenza A virus (A/Shandong-HuaiYin/19/2009(H1N1)),1,1,749906
+750063,Influenza A virus (A/Xinjiang-Hutubi/11/2009(H1N1)),1,1,749906
+750067,Influenza A virus (A/Henan-Jinshui/51/2009(H1N1)),1,1,749906
+750068,Influenza A virus (A/Henan-Xigong/18/2009(H1N1)),1,1,749906
+750069,Influenza A virus (A/Jiangxi-Yuanzhou/14/2009(H1N1)),1,1,749906
+750070,Influenza A virus (A/Jilin-Chaoyang/111/2009(H1N1)),1,1,749906
+750071,Influenza A virus (A/Shandong-HuaiYin/11/2009(H1N1)),1,1,749906
+750074,Influenza A virus (A/Tianjin-Jinnan/15/2009(H1N1)),1,1,749906
+750075,Influenza A virus (A/Heilongjiang-Hailin/15/2009(H1N1)),1,1,749906
+1195647,Drosera tomentosa,1,1,1195467
+1670607,Pseudomonas sp. PO283,1,1,1670606
+1670609,Glutinoglossum australasicum,1,1,1670606
+1670610,Glutinoglossum exiguum,1,1,1670606
+1670611,Glutinoglossum methvenii,1,1,1670606
+1670612,Matasia sp. AV1,1,1,1670606
+1670613,Fasciola sp. Wuh9-1,1,1,1670606
+3183357,Dentimargo crassidens,1,1,3183356
+3183358,Dentimargo cruzmoralai,1,1,3183356
+3183359,Dentimargo debruini,1,1,3183356
+3183360,Dentimargo dianae,1,1,3183356
+3183361,Dentimargo didieri,1,1,3183356
+3183362,Dentimargo dimidia,1,1,3183356
+3183363,Dentimargo dispoliata,1,1,3183356
+3183364,Dentimargo eburneola,1,1,3183356
+3183365,Dentimargo elainae,1,1,3183356
+3183366,Dentimargo elata,1,1,3183356
+3183367,Dentimargo elpilar,1,1,3183356
+3183368,Dentimargo eos,1,1,3183356
+3183369,Dentimargo epacrodonta,1,1,3183356
+3183370,Dentimargo eremus,1,1,3183356

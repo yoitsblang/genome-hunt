@@ -1,0 +1,9 @@
+import json
+from PIL import Image,ImageDraw,ImageFont
+PH=json.load(open('ph/ph.json')); T=[('Nothofagus gunnii',2,'Tasmanian beech','Salmonella'),('Macaca leonina',0,'Pig-tailed macaque','Salmonella'),('Craseonycteris thonglongyai',2,'Bumblebee bat','Hospital germ Pseudomonas'),('Tangara callophrys',2,'Opal-crowned tanager','A mix of microbes'),('Pachyseris rugosa',0,'Serpent coral','Malaria mosquito'),('Drosera tomentosa',2,'Red sundew','Cattle tuberculosis'),('Ercolania felina',1,'Sea slug','Microbes from a baby\'s gut'),('Amytornis merrotsyi',0,'Short-tailed grasswren','Microbes from fresh water mud')]
+S=560;g=14;cap=132;top=170; W=4*S+5*g;H=top+2*(S+cap)+3*g+60; I=Image.new('RGB',(W,H),'#0b0d12'); d=ImageDraw.Draw(I); f=lambda n,b=0: ImageFont.truetype('FONTS/'+('segoeuib.ttf' if b else 'segoeui.ttf'),n)
+d.text((g+6,24),'What the label says, and what the sample really is',font=f(62,1),fill='#e8eaf0'); d.text((g+8,104),'Eight DNA samples in the world\'s public archives whose species number slipped by a few digits',font=f(36),fill='#aab0bf'); cr=[]
+for i,(w,k,a,b) in enumerate(T):
+    l=PH[w]['L'][k]; im=Image.open(l['fn'].replace('.jpg','_L.jpg')).convert('RGB'); s=min(im.size); cx,cy=im.width//2,im.height//2; im=im.crop((cx-s//2,cy-s//2,cx-s//2+s,cy-s//2+s)).resize((S,S),Image.LANCZOS); x=g+i%4*(S+g); y=top+i//4*(S+cap+g); I.paste(im,(x,y))
+    d.text((x+4,y+S+8),'Label: '+a,font=f(33,1),fill='#e8eaf0'); d.text((x+4,y+S+56),'Really: '+b,font=f(33),fill='#f79a66'); n=l['by'].replace('(c) ','').split(',')[0].replace('&amp;','&'); cr.append((w,n if 'no rights' not in n else 'public domain',l['lic'].upper()))
+d.text((g+6,H-50),'Photos show the species on the label. iNaturalist: '+'; '.join(f'{n} ({c})' for w,n,c in cr),font=f(21),fill='#8a91a3'); I.save('fig/labels.jpg',quality=90); print(I.size,cr)
